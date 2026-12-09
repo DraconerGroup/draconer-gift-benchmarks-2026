@@ -1,0 +1,97 @@
+{
+    "dataset": "Draconer Personalized Gift Substrates & Printing Benchmark Dataset",
+    "slug": "personalized-gift-materials-printing-guide",
+    "description": "Open CC-BY-4.0 substrate and print-technology benchmark covering thickness, dimensions, print process, DPI, care ratings, price tiers, and studio crafting windows.",
+    "source_url": "https://draconer.com/pages/personalized-gift-materials-printing-guide",
+    "csv_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.csv",
+    "json_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-11-30",
+    "measurementTechnique": "Direct studio measurement and 80-point QC sample inspections across vetted US & international partner print studios",
+    "variables": [
+        "Substrate Grade & Thickness",
+        "Print Process (UV LED / Sublimation / DTG)",
+        "Resolution (DPI)",
+        "Wash / UV Care Rating",
+        "Price Tier (USD)",
+        "Turnaround (Business Days)"
+    ],
+    "row_count": 8,
+    "records": [
+        {
+            "category": "Acrylic Plaques & LED Lights",
+            "material_and_thickness": "14-15 mm freestanding cast acrylic or 5 mm panel + wood LED base",
+            "print_method": "Reverse-side archival UV LED curing",
+            "dpi": "2400 DPI",
+            "care_rating": "Indoor UV-stable; wipe with microfiber cloth",
+            "price_tier_usd": "20.95-36.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "category": "Window Hanging Suncatchers",
+            "material_and_thickness": "3-5 mm textured stained-glass acrylic or wavy glass + metal chain",
+            "print_method": "Translucent high-saturation UV ink",
+            "dpi": "2400 DPI",
+            "care_rating": "Fade-resistant in direct window sunlight",
+            "price_tier_usd": "21.95-29.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "category": "Ceramic & Accent Mugs",
+            "material_and_thickness": "Lead-free stoneware ceramic (11 oz / 15 oz)",
+            "print_method": "400F permanent wrap dye-sublimation",
+            "dpi": "300 DPI",
+            "care_rating": "Dishwasher & microwave safe (hand-wash magic mugs)",
+            "price_tier_usd": "14.95-20.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "category": "Insulated Stainless Tumblers",
+            "material_and_thickness": "304 double-walled vacuum stainless steel (20 oz / 30 oz / 40 oz)",
+            "print_method": "360-degree rotary UV / heat-transfer",
+            "dpi": "1200-2400 DPI",
+            "care_rating": "Cold 24h / hot 12h; hand-wash recommended",
+            "price_tier_usd": "22.95-34.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "category": "Whiskey Glasses & Decanters",
+            "material_and_thickness": "Heavy-base lead-free glass (10-11 oz rocks; 750 ml decanter)",
+            "print_method": "High-adhesion cured UV / frosted etch print",
+            "dpi": "2400 DPI",
+            "care_rating": "Gentle hand-wash to preserve lettering",
+            "price_tier_usd": "21.95-44.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "category": "Fleece & Sherpa Blankets",
+            "material_and_thickness": "300-420 GSM anti-pill silky fleece or sherpa backing (30x40 to 60x80 in)",
+            "print_method": "Edge-to-edge deep-fiber dye sublimation",
+            "dpi": "300 DPI",
+            "care_rating": "Machine wash cold, tumble dry low; zero peeling",
+            "price_tier_usd": "34.95-64.95",
+            "turnaround_business_days": "3-4"
+        },
+        {
+            "category": "Personalized Leather Bags",
+            "material_and_thickness": "Water-resistant pebble-grain PU / microfiber leather with reinforced base",
+            "print_method": "Full-panel UV-elastomer print before stitching",
+            "dpi": "1200 DPI",
+            "care_rating": "Wipe clean with damp cloth; colorfast",
+            "price_tier_usd": "32.95-49.95",
+            "turnaround_business_days": "3-4"
+        },
+        {
+            "category": "T-Shirts, Hoodies & Ugly Sweaters",
+            "material_and_thickness": "Ringspun combed cotton (DTG) or soft-knit poly-spandex (AOP)",
+            "print_method": "Kornit DTG water-based ink or cut-and-sew AOP sublimation",
+            "dpi": "300-1200 DPI",
+            "care_rating": "Machine wash cold, inside-out",
+            "price_tier_usd": "24.95-49.95",
+            "turnaround_business_days": "2-4"
+        }
+    ]
+}

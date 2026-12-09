@@ -1,0 +1,8 @@
+market_region,iso_codes,std_rate_usd,free_std_threshold_usd,express_rate_usd,express_vip_69plus_usd,std_transit_days,express_transit_days,incoterm_and_carriers
+"United States (50 States + DC)",US,4.99,69.00,14.99,14.99,"4-6 (7-10 sewn/bags)","2-4 (4-6 sewn/bags)","Domestic US | USPS, UPS, FedEx, DHL eCommerce"
+"US Domestic Territories (Puerto Rico, USVI, Guam, AS, MP)","PR, VI, GU, AS, MP",4.99,69.00,14.99,14.99,5-8,3-5,"Domestic USPS Priority / Ground Advantage"
+Canada,CA,6.99,69.00,14.99,9.99,6-9,3-5,"DDU | Canada Post Expedited, UniUni, DHL"
+"United Kingdom",GB,6.99,69.00,14.99,9.99,6-9,3-5,"DDU | Royal Mail Tracked 48/24, Evri, DPD UK"
+"Western & Central Europe (DE, FR, IT, ES, PT, NL, BE, AT, CH, IE)","DE, FR, IT, ES, PT, NL, BE, AT, CH, IE",6.99,69.00,14.99,9.99,7-10,3-5,"DDU | DHL Paket, La Poste, PostNL, Correos, An Post"
+"Nordics (SE, NO, DK, FI)","SE, NO, DK, FI",6.99,69.00,14.99,9.99,7-10,3-5,"DDU | PostNord, Bring, Posti"
+"Australia & New Zealand","AU, NZ",6.99,69.00,14.99,9.99,7-10,3-5,"DDU | Australia Post eParcel, StarTrack, NZ Post"

@@ -1,0 +1,115 @@
+{
+    "dataset": "2026 Personalized Gift Stores 9-Brand Feature & Landed Cost Benchmark Dataset",
+    "slug": "personalized-gift-stores-comparison-guide",
+    "description": "Open CC-BY-4.0 9-brand comparison of Draconer vs. Personalization Mall, Etsy, Shutterfly, Callie, Macorner, Wander Prints, PersonalFury, and Uncommon Goods on live preview, AI photo art, personalization fees, multi-name bulk discounts, 4-item US shipping, checkout add-ons, edit windows, and defect policies.",
+    "source_url": "https://draconer.com/pages/personalized-gift-stores-comparison-guide",
+    "csv_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.csv",
+    "json_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-12-02",
+    "measurementTechnique": "Verified 2026 structured checkout, shipping-cart, and customizer audit across 9 named US personalized gift retailers and Draconer partner-studio fulfillment policies",
+    "variables": [
+        "Real-Time Live Preview & AI Art",
+        "Personalization Surcharge",
+        "Auto Multi-Name Bulk Discount",
+        "4-Item US Shipping & Threshold",
+        "Checkout Add-Ons / Membership",
+        "Post-Checkout Edit Window"
+    ],
+    "row_count": 9,
+    "records": [
+        {
+            "brand": "Draconer",
+            "live_preview_and_ai_art": "<1s live browser preview + $0 AI photo-to-art (watercolor, stained glass, Toile de Jouy, cartoon)",
+            "personalization_fee_usd": "0.00",
+            "auto_mixed_name_bulk_discount": "Automatic 10% (2), 15% (3), 20% (4+) across mixed names + 15% VIP ($89+)",
+            "us_shipping_4_items_usd": "0.00 FREE at $69+ gross ($4.99 flat under $69)",
+            "checkout_addons_membership": "$0.00 pre-checked add-ons; $0 membership required",
+            "typo_edit_cancel_window": "2-hour self-service online edit & cancel (/pages/track-order)",
+            "turnaround_and_defect_policy": "2-3d US crafting (3-4d sewn); 30-day $0-return free replacement/refund"
+        },
+        {
+            "brand": "Personalization Mall",
+            "live_preview_and_ai_art": "Standard text/monogram preview; no AI photo-to-art engine",
+            "personalization_fee_usd": "0.00 (select gift-wrap/monogram upgrades extra)",
+            "auto_mixed_name_bulk_discount": "0% automatic mixed-name cart tier (promo-code dependent)",
+            "us_shipping_4_items_usd": "12.99-20.99 sliding order-value US shipping",
+            "checkout_addons_membership": "$19.99-$29.99/yr Celebrations Passport required for free shipping",
+            "typo_edit_cancel_window": "0-minute automated edit/cancel lock once submitted",
+            "turnaround_and_defect_policy": "2-5d US crafting; damaged/error replacement via support"
+        },
+        {
+            "brand": "Etsy (Multi-Shop)",
+            "live_preview_and_ai_art": "Blind text box on most listings; 24-72h manual seller proofs",
+            "personalization_fee_usd": "0.00-8.00+ extra per name, side, or proof",
+            "auto_mixed_name_bulk_discount": "0% cross-shop automatic bulk discount",
+            "us_shipping_4_items_usd": "19.96-35.96 stacked across 4 separate seller checkouts",
+            "checkout_addons_membership": "Per-shop handling/rush fees vary by seller",
+            "typo_edit_cancel_window": "Depends on individual seller message turnaround",
+            "turnaround_and_defect_policy": "3-14d varying seller turnaround; shop-by-shop policy + Etsy Purchase Protection"
+        },
+        {
+            "brand": "Shutterfly",
+            "live_preview_and_ai_art": "Static photo cropper; no AI photo-to-art portrait engine",
+            "personalization_fee_usd": "0.00 (extra pages/trim upgrades extra)",
+            "auto_mixed_name_bulk_discount": "0% automatic mixed-name cart tier; non-stackable promo codes",
+            "us_shipping_4_items_usd": "15.99-24.99+ stacked per-item category shipping on 4 mixed gifts",
+            "checkout_addons_membership": "Non-stackable promo exclusions; 18-month photo archive inactivity deletion",
+            "typo_edit_cancel_window": "30-minute post-order cancel cutoff",
+            "turnaround_and_defect_policy": "3-7d printing; 100% satisfaction reprint/refund via support"
+        },
+        {
+            "brand": "Callie",
+            "live_preview_and_ai_art": "Select SKU text/photo preview; limited AI art styles",
+            "personalization_fee_usd": "0.00 base (select gift box/engraving add-ons extra)",
+            "auto_mixed_name_bulk_discount": "Promo-code or tier-event dependent (not universal mixed-name auto-tier)",
+            "us_shipping_4_items_usd": "6.95 standard under $79 (0.00 at $79+); express/rush extra",
+            "checkout_addons_membership": "Optional $3.95-$5.95 gift box / rush protection add-ons",
+            "typo_edit_cancel_window": "Email/support ticket modification request",
+            "turnaround_and_defect_policy": "10-18d international shipping window; 30-day defect claim"
+        },
+        {
+            "brand": "Macorner",
+            "live_preview_and_ai_art": "SKU-dependent browser preview; slower heavy templates",
+            "personalization_fee_usd": "0.00 base",
+            "auto_mixed_name_bulk_discount": "Promo-gated bulk (not universal mixed-name auto-tier)",
+            "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
+            "checkout_addons_membership": "$2.95-$4.95+ upsold shipping protection at checkout",
+            "typo_edit_cancel_window": "2-hour email-only support edit ticket",
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+        },
+        {
+            "brand": "Wander Prints",
+            "live_preview_and_ai_art": "3-8s heavy customizer lag on multi-slot templates",
+            "personalization_fee_usd": "0.00 base",
+            "auto_mixed_name_bulk_discount": "Promo-code dependent (not universal mixed-name auto-tier)",
+            "us_shipping_4_items_usd": "11.96-14.96 stacked per-item ($5.99 + $1.99-$2.99/extra)",
+            "checkout_addons_membership": "$2.95-$4.95 optional shipping protection upsell",
+            "typo_edit_cancel_window": "0-hour cancel lock (immediate production lock policy)",
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect claim via email"
+        },
+        {
+            "brand": "PersonalFury",
+            "live_preview_and_ai_art": "SKU-dependent preview on select mugs, pillows & plaques",
+            "personalization_fee_usd": "0.00 base",
+            "auto_mixed_name_bulk_discount": "Promo-code dependent (not universal mixed-name auto-tier)",
+            "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
+            "checkout_addons_membership": "$2.95-$6.95 pre-checked/upsold shipping protection & priority fees",
+            "typo_edit_cancel_window": "Email/ticket-only modification request",
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+        },
+        {
+            "brand": "Uncommon Goods",
+            "live_preview_and_ai_art": "Text-only or non-custom artisan inventory; no AI photo-to-art engine",
+            "personalization_fee_usd": "0.00-15.00+ artisan custom markup",
+            "auto_mixed_name_bulk_discount": "0% automatic mixed-name bulk discount",
+            "us_shipping_4_items_usd": "9.95-17.95+ tiered order-value shipping",
+            "checkout_addons_membership": "$19.90/yr Uncommon Perks membership required for free shipping",
+            "typo_edit_cancel_window": "Limited window on custom maker items; custom final-sale",
+            "turnaround_and_defect_policy": "1-2+ week artisan maker turnaround; standard return on non-custom items"
+        }
+    ]
+}

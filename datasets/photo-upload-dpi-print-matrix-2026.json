@@ -1,0 +1,88 @@
+{
+    "dataset": "Draconer Photo Upload Minimum Pixel & 300 DPI Print Area Matrix (2026)",
+    "slug": "photo-upload-dpi-print-matrix-2026",
+    "description": "Open CC-BY-4.0 prepress photo-upload matrix specifying recommended pixel dimensions, print areas in inches/cm, and 300 DPI targets across mugs, plaques, ornaments, blankets, shirts, tumblers, pillows, and canvas.",
+    "source_url": "https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide",
+    "csv_url": "https://draconer.com/datasets/photo-upload-dpi-print-matrix-2026.csv",
+    "json_url": "https://draconer.com/datasets/photo-upload-dpi-print-matrix-2026.json",
+    "jsonl_url": "https://draconer.com/datasets/photo-upload-dpi-print-matrix-2026.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-05",
+    "measurementTechnique": "Automated prepress rasterizer thresholds and <1s live preview canvas crop-margin calibration on draconer.com",
+    "variables": [
+        "Product Format",
+        "Print Area (in)",
+        "Minimum Recommended Pixels",
+        "Optimal Pixels (300 DPI)",
+        "Accepted Formats & Safe Bleed"
+    ],
+    "row_count": 8,
+    "records": [
+        {
+            "product_format": "Ceramic & Accent Mugs (11oz / 15oz)",
+            "print_area_in": "8.2x3.5 in / 8.5x4.0 in",
+            "min_recommended_px": "1500x1000 px",
+            "optimal_300dpi_px": "2550x1200 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Keep faces centered inside middle 60% away from handle seam"
+        },
+        {
+            "product_format": "Optical Cast Acrylic Plaques (4x6 / 6x8)",
+            "print_area_in": "4x6 in / 6x8 in",
+            "min_recommended_px": "1200x1800 px",
+            "optimal_300dpi_px": "1800x2400 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Leave 0.35 in clean perimeter margin for edge polishing"
+        },
+        {
+            "product_format": "Custom Ornaments (3.5-4 in)",
+            "print_area_in": "3.5x3.5 in",
+            "min_recommended_px": "1000x1000 px",
+            "optimal_300dpi_px": "1200x1200 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Keep 15% top clearance for ribbon hole & contour die-cut"
+        },
+        {
+            "product_format": "Photo Blankets (50x60 / 60x80 in)",
+            "print_area_in": "50x60 in / 60x80 in",
+            "min_recommended_px": "2400x3000 px",
+            "optimal_300dpi_px": "3600x4800 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Upload original camera-roll JPEG/PNG; avoid messaging screenshots"
+        },
+        {
+            "product_format": "DTG T-Shirts & Hoodies (Chest Print)",
+            "print_area_in": "12x16 in",
+            "min_recommended_px": "1800x2400 px",
+            "optimal_300dpi_px": "3600x4800 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Even front daylight; transparent PNG or auto AI background removal"
+        },
+        {
+            "product_format": "Insulated 20oz-40oz Tumblers",
+            "print_area_in": "9.3x8.2 in",
+            "min_recommended_px": "1800x1600 px",
+            "optimal_300dpi_px": "2790x2460 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Avoid placing critical eyes or text on the vertical back seam"
+        },
+        {
+            "product_format": "Custom Throw Pillows (16x16 / 18x18)",
+            "print_area_in": "18x18 in",
+            "min_recommended_px": "2000x2000 px",
+            "optimal_300dpi_px": "3600x3600 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Keep key faces 1.5 in inside edge seam allowance"
+        },
+        {
+            "product_format": "Gallery-Wrapped Canvas Art (12x16 / 16x24)",
+            "print_area_in": "16x24 in",
+            "min_recommended_px": "2400x3600 px",
+            "optimal_300dpi_px": "4800x7200 px",
+            "max_file_mb": "25 MB",
+            "safe_margin_guidance": "Reserve 1.25 in outer border for gallery stretcher-bar wrap"
+        }
+    ]
+}

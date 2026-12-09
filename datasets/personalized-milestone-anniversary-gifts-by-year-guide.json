@@ -1,0 +1,70 @@
+{
+    "dataset": "Draconer Milestone Anniversary Gifts by Year (1st-50th) Dataset",
+    "slug": "personalized-milestone-anniversary-gifts-by-year-guide",
+    "description": "Open CC-BY-4.0 anniversary gifting matrix mapping traditional milestone materials (1st Paper through 50th Gold) to custom substrates, print specs, price tiers, and crafting turnarounds.",
+    "source_url": "https://draconer.com/pages/personalized-milestone-anniversary-gifts-by-year-guide",
+    "csv_url": "https://draconer.com/datasets/personalized-milestone-anniversary-gifts-by-year-guide.csv",
+    "json_url": "https://draconer.com/datasets/personalized-milestone-anniversary-gifts-by-year-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/personalized-milestone-anniversary-gifts-by-year-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-03",
+    "measurementTechnique": "Curated milestone material pairing benchmark backed by catalog pricing and 80-point QC specs from vetted US & international partner print studios",
+    "variables": [
+        "Milestone Year",
+        "Traditional Material",
+        "Recommended Custom Substrate",
+        "Print Method & DPI",
+        "Price Tier (USD)",
+        "Turnaround (Business Days)"
+    ],
+    "row_count": 5,
+    "records": [
+        {
+            "milestone_year": "1st Anniversary",
+            "traditional_material": "Paper",
+            "recommended_keepsake": "Custom Star Map Poster, Wrapped Canvas, or First-Year Acrylic Plaque",
+            "substrate_and_print": "Archival pigment canvas or 14 mm cast acrylic UV LED",
+            "dpi": "300-2400 DPI",
+            "price_tier_usd": "20.95-44.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "milestone_year": "5th Anniversary",
+            "traditional_material": "Wood",
+            "recommended_keepsake": "2-Layered Wooden Sign, Engraved-Look Cutting Board, or Wood Visor Clip",
+            "substrate_and_print": "CO2 laser-cut birch/basswood with matte UV cure",
+            "dpi": "2400 DPI",
+            "price_tier_usd": "18.95-39.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "milestone_year": "10th Anniversary",
+            "traditional_material": "Tin / Aluminum",
+            "recommended_keepsake": "Personalized Heavy-Gauge Metal Wall or Patio Sign with Family Est. Year",
+            "substrate_and_print": "Powder-coated metal with weather-resistant UV print",
+            "dpi": "1200-2400 DPI",
+            "price_tier_usd": "24.95-49.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "milestone_year": "25th Anniversary",
+            "traditional_material": "Silver",
+            "recommended_keepsake": "Diamond-Polished 14 mm Optical Acrylic Plaque, Star Map Night Light & Wine Glasses",
+            "substrate_and_print": "14 mm cast acrylic UV LED and heavy-base lead-free glass",
+            "dpi": "2400 DPI",
+            "price_tier_usd": "21.95-42.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "milestone_year": "50th Anniversary",
+            "traditional_material": "Gold",
+            "recommended_keepsake": "Growing Old Together Stained-Glass Suncatcher, 750 ml Whiskey Decanter & Sherpa Blanket",
+            "substrate_and_print": "3-5 mm translucent UV acrylic, lead-free glass, or 300-420 GSM dye-sub fleece",
+            "dpi": "300-2400 DPI",
+            "price_tier_usd": "21.95-59.95",
+            "turnaround_business_days": "2-3"
+        }
+    ]
+}

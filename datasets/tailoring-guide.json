@@ -1,0 +1,65 @@
+{
+    "dataset": "Draconer Apparel, Bags, Drinkware & Keepsakes Sizing & Production Specs Dataset",
+    "slug": "tailoring-guide",
+    "description": "Verified product dimensions, ounce capacities, garment sizing measurements, and turnaround windows across Draconer personalized gifts.",
+    "source_url": "https://draconer.com/pages/tailoring-guide",
+    "csv_url": "https://draconer.com/datasets/tailoring-guide.csv",
+    "json_url": "https://draconer.com/datasets/tailoring-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/tailoring-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-06-20",
+    "dateModified": "2026-12-03",
+    "measurementTechnique": "Pattern tolerances and dimensional 80-point QC checks across vetted US & international partner print studios",
+    "variables": [
+        "Garment Chest & Length (in)",
+        "Drinkware Capacity (oz)",
+        "Substrate Thickness (mm)",
+        "Crafting Window (Business Days)"
+    ],
+    "row_count": 6,
+    "records": [
+        {
+            "product_category": "Unisex T-Shirts & Sweatshirts",
+            "size_or_capacity": "S-5XL",
+            "dimensions_in": "Chest 18-32 in; Length 28-35 in",
+            "substrate_or_fabric": "Combed ringspun cotton / poly-cotton blend",
+            "crafting_business_days": "2-4"
+        },
+        {
+            "product_category": "Coffee & Pottery Mugs",
+            "size_or_capacity": "11 oz / 15 oz",
+            "dimensions_in": "3.74x3.15 in (11oz); 4.61x3.35 in (15oz)",
+            "substrate_or_fabric": "Lead-free glazed stoneware ceramic",
+            "crafting_business_days": "2-3"
+        },
+        {
+            "product_category": "Insulated Stainless Tumblers",
+            "size_or_capacity": "20 oz / 30 oz / 40 oz",
+            "dimensions_in": "2.95 in cup-holder base",
+            "substrate_or_fabric": "Double-wall 304 stainless steel",
+            "crafting_business_days": "2-3"
+        },
+        {
+            "product_category": "Fleece & Sherpa Blankets",
+            "size_or_capacity": "30x40 / 50x60 / 60x80 in",
+            "dimensions_in": "30x40 to 60x80 in",
+            "substrate_or_fabric": "300-420 GSM anti-pill fleece or sherpa",
+            "crafting_business_days": "3-4"
+        },
+        {
+            "product_category": "Personalized Leather Handbags",
+            "size_or_capacity": "Medium / Large",
+            "dimensions_in": "11x15 in to 13x17 in",
+            "substrate_or_fabric": "Water-resistant pebbled PU / microfiber leather",
+            "crafting_business_days": "3-4"
+        },
+        {
+            "product_category": "Ornaments & Acrylic Plaques",
+            "size_or_capacity": "3.5-5 in / 4x6-6x8 in",
+            "dimensions_in": "3 mm acrylic / 6 mm 2-layer wood / 14 mm freestanding plaque",
+            "substrate_or_fabric": "Cast optical acrylic or CO2-cut birch wood",
+            "crafting_business_days": "2-3"
+        }
+    ]
+}

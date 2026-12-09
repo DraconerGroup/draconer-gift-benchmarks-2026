@@ -1,0 +1,70 @@
+{
+    "dataset": "Draconer Memorial & Sympathy Keepsake Indoor vs Outdoor Materials Dataset (2026)",
+    "slug": "memorial-sympathy-keepsake-materials-2026",
+    "description": "Open CC-BY-4.0 bereavement and pet-memorial material specification dataset comparing indoor optical acrylic, stained-glass suncatchers, outdoor weatherproof garden stones, and memorial wind chimes.",
+    "source_url": "https://draconer.com/pages/best-personalized-sympathy-bereavement-gifts-guide",
+    "csv_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.csv",
+    "json_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.json",
+    "jsonl_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-05",
+    "measurementTechnique": "UV fade resistance, moisture seal, and 80-point QC inspection data across Draconer sympathy and pet-memorial keepsakes",
+    "variables": [
+        "Memorial Keepsake Type",
+        "Placement (Indoor / Outdoor)",
+        "Material & Weather Rating",
+        "UV / Fade Resistance",
+        "Price Tier (USD)",
+        "Price-Free Gift Packing"
+    ],
+    "row_count": 5,
+    "records": [
+        {
+            "keepsake_type": "14 mm Freestanding Acrylic Memorial Plaque",
+            "placement": "Indoor (shelf / mantel)",
+            "substrate_material": "14 mm diamond-polished optical cast acrylic",
+            "weather_and_uv_rating": "Indoor UV-stable reverse-cured 2400 DPI print",
+            "recommended_inscription_chars": "Name + dates + 60-90 char quote",
+            "price_tier_usd": "20.95-34.95",
+            "price_free_gift_slip": "Yes ($0 prices on packing slip)"
+        },
+        {
+            "keepsake_type": "Stained-Glass Window Suncatcher",
+            "placement": "Indoor sunny window",
+            "substrate_material": "3-5 mm textured stained-glass acrylic / glass + metal chain",
+            "weather_and_uv_rating": "Direct window sunlight fade-resistant dual-layer UV ink",
+            "recommended_inscription_chars": "Name + dates (up to 40 chars)",
+            "price_tier_usd": "18.95-29.95",
+            "price_free_gift_slip": "Yes ($0 prices on packing slip)"
+        },
+        {
+            "keepsake_type": "Memorial Cardinal & Pet Wind Chime",
+            "placement": "Outdoor covered porch / garden",
+            "substrate_material": "Anodized aluminum tubes + sealed hardwood wind catcher",
+            "weather_and_uv_rating": "Weather-resistant UV-cured medallion & rust-resistant tubes",
+            "recommended_inscription_chars": "Name + dates + short tribute",
+            "price_tier_usd": "24.95-36.95",
+            "price_free_gift_slip": "Yes ($0 prices on packing slip)"
+        },
+        {
+            "keepsake_type": "Weatherproof Memorial Garden Stone / Stake",
+            "placement": "Outdoor garden / yard",
+            "substrate_material": "Cast resin stone or powder-coated steel marker",
+            "weather_and_uv_rating": "Rain, frost & outdoor UV weather-sealed finish",
+            "recommended_inscription_chars": "Name + dates + 40-70 char verse",
+            "price_tier_usd": "24.95-42.95",
+            "price_free_gift_slip": "Yes ($0 prices on packing slip)"
+        },
+        {
+            "keepsake_type": "Flameless LED Memorial Candle Lantern",
+            "placement": "Indoor tabletop / bedside",
+            "substrate_material": "Wood-frame or acrylic lantern with warm LED module",
+            "weather_and_uv_rating": "Indoor shatter-safe warm glow; battery/USB powered",
+            "recommended_inscription_chars": "Name + dates + 50-80 char tribute",
+            "price_tier_usd": "29.95-44.95",
+            "price_free_gift_slip": "Yes ($0 prices on packing slip)"
+        }
+    ]
+}

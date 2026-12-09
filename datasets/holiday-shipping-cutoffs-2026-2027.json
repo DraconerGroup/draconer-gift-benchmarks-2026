@@ -1,0 +1,79 @@
+{
+    "dataset": "Draconer US Holiday Shipping Cutoffs Benchmark Dataset (2026-2027)",
+    "slug": "holiday-shipping-cutoffs-2026-2027",
+    "description": "Open CC-BY-4.0 seasonal fulfillment calendar covering Christmas 2026, Valentine's Day 2027, Easter 2027, Mother's Day 2027, Graduation 2027, and Father's Day 2027 US Standard ($4.99 / Free $69+) vs $14.99 US Express cutoffs.",
+    "source_url": "https://draconer.com/pages/last-minute-personalized-gifts-shipping-cutoff-guide",
+    "csv_url": "https://draconer.com/datasets/holiday-shipping-cutoffs-2026-2027.csv",
+    "json_url": "https://draconer.com/datasets/holiday-shipping-cutoffs-2026-2027.json",
+    "jsonl_url": "https://draconer.com/datasets/holiday-shipping-cutoffs-2026-2027.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-05",
+    "measurementTechnique": "Production SLA (2-3d UV/sublimation, 3-4d cut-and-sew) plus USPS/UPS/FedEx business-day transit calendars excluding US federal holidays",
+    "variables": [
+        "Holiday & Target Date",
+        "2-3d Standard Cutoff",
+        "2-3d $14.99 Express Cutoff",
+        "3-4d Cut-and-Sew Standard Cutoff",
+        "3-4d Cut-and-Sew Express Cutoff",
+        "Instant Fallback"
+    ],
+    "row_count": 6,
+    "records": [
+        {
+            "holiday_event": "Christmas 2026",
+            "event_date": "2026-12-25",
+            "std_2_3d_cutoff_us": "2026-12-15",
+            "express_1499_2_3d_cutoff_us": "2026-12-18",
+            "sewn_3_4d_std_cutoff_us": "2026-12-12",
+            "sewn_3_4d_express_cutoff_us": "2026-12-15",
+            "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
+        },
+        {
+            "holiday_event": "Valentine's Day 2027",
+            "event_date": "2027-02-14",
+            "std_2_3d_cutoff_us": "2027-02-04",
+            "express_1499_2_3d_cutoff_us": "2027-02-08",
+            "sewn_3_4d_std_cutoff_us": "2027-02-01",
+            "sewn_3_4d_express_cutoff_us": "2027-02-05",
+            "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
+        },
+        {
+            "holiday_event": "Easter 2027",
+            "event_date": "2027-03-28",
+            "std_2_3d_cutoff_us": "2027-03-18",
+            "express_1499_2_3d_cutoff_us": "2027-03-22",
+            "sewn_3_4d_std_cutoff_us": "2027-03-15",
+            "sewn_3_4d_express_cutoff_us": "2027-03-19",
+            "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
+        },
+        {
+            "holiday_event": "Mother's Day 2027",
+            "event_date": "2027-05-09",
+            "std_2_3d_cutoff_us": "2027-04-29",
+            "express_1499_2_3d_cutoff_us": "2027-05-03",
+            "sewn_3_4d_std_cutoff_us": "2027-04-26",
+            "sewn_3_4d_express_cutoff_us": "2027-04-30",
+            "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
+        },
+        {
+            "holiday_event": "Spring Graduation 2027 (Mid-May)",
+            "event_date": "2027-05-22",
+            "std_2_3d_cutoff_us": "2027-05-12",
+            "express_1499_2_3d_cutoff_us": "2027-05-16",
+            "sewn_3_4d_std_cutoff_us": "2027-05-09",
+            "sewn_3_4d_express_cutoff_us": "2027-05-13",
+            "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
+        },
+        {
+            "holiday_event": "Father's Day 2027",
+            "event_date": "2027-06-20",
+            "std_2_3d_cutoff_us": "2027-06-10",
+            "express_1499_2_3d_cutoff_us": "2027-06-14",
+            "sewn_3_4d_std_cutoff_us": "2027-06-07",
+            "sewn_3_4d_express_cutoff_us": "2027-06-11",
+            "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
+        }
+    ]
+}
