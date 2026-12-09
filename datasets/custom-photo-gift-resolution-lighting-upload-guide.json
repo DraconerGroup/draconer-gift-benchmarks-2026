@@ -1,0 +1,61 @@
+{
+    "dataset": "Draconer Custom Photo Gift Resolution, Pixel & Print DPI Benchmark Dataset",
+    "slug": "custom-photo-gift-resolution-lighting-upload-guide",
+    "description": "Open CC-BY-4.0 photo prepress dataset mapping minimum pixel dimensions, target print DPI, lighting and crop guidance, price tiers, and turnaround by personalized gift substrate.",
+    "source_url": "https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide",
+    "csv_url": "https://draconer.com/datasets/custom-photo-gift-resolution-lighting-upload-guide.csv",
+    "json_url": "https://draconer.com/datasets/custom-photo-gift-resolution-lighting-upload-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/custom-photo-gift-resolution-lighting-upload-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "measurementTechnique": "Prepress 300 DPI rasterization checks and live-preview crop-margin testing across vetted US & international partner print studios",
+    "variables": [
+        "Minimum Recommended Pixels",
+        "Target Print DPI",
+        "Substrate Print Method",
+        "Lighting & Crop Margin Guidance",
+        "Base Price Tier (USD)",
+        "Turnaround (Business Days)"
+    ],
+    "row_count": 4,
+    "records": [
+        {
+            "substrate_category": "Ornaments, Keychains & Car Visor Clips",
+            "min_recommended_px": "1000x1000 px",
+            "target_print_dpi": "300 DPI source (2400 DPI UV pass)",
+            "print_method": "Direct UV LED curing on 3 mm acrylic or birch wood",
+            "lighting_and_crop_guidance": "Leave 15% top margin around heads and ears for shaped die-cuts",
+            "price_tier_usd": "16.95-21.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "substrate_category": "14 mm Acrylic Plaques, Mugs & Suncatchers",
+            "min_recommended_px": "1500x1500 px",
+            "target_print_dpi": "300 DPI source (up to 2400 DPI UV / kiln sub)",
+            "print_method": "Reverse UV LED or 400F wrap dye-sublimation",
+            "lighting_and_crop_guidance": "Use even daylight; avoid harsh backlighting on dark fur or eyes",
+            "price_tier_usd": "17.95-34.95",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "substrate_category": "Custom Apparel & Structured PU Leather Bags",
+            "min_recommended_px": "1800x2400 px",
+            "target_print_dpi": "300 DPI source",
+            "print_method": "Kornit DTG water-based ink or pre-stitch UV-elastomer",
+            "lighting_and_crop_guidance": "Upload sharp front-facing subject without heavy social compression",
+            "price_tier_usd": "24.95-49.95",
+            "turnaround_business_days": "2-4"
+        },
+        {
+            "substrate_category": "Large Blankets, Quilts & Wrapped Canvas Art",
+            "min_recommended_px": "2400x3000 px",
+            "target_print_dpi": "300 DPI source",
+            "print_method": "Deep-fiber dye-sublimation or archival pigment canvas",
+            "lighting_and_crop_guidance": "Upload original camera-roll JPEG/PNG rather than messaging screenshots",
+            "price_tier_usd": "34.95-64.95",
+            "turnaround_business_days": "3-4"
+        }
+    ]
+}

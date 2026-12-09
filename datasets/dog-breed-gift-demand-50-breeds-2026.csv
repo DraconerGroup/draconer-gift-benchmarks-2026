@@ -1,0 +1,51 @@
+rank,breed_name,size_group,coat_variants_supported,top_gift_formats,hub_slug
+1,"Golden Retriever","Large Sporting","Light Cream, Golden, Dark Red","Ornaments, Suncatchers, Mugs, Blankets, Plaques",personalized-golden-retriever-gifts
+2,"French Bulldog","Small Non-Sporting","Fawn, Brindle, Pied, Blue, Cream","Mugs, Ornaments, Doormats, Tote Bags, Sweaters",personalized-french-bulldog-gifts
+3,"Labrador Retriever","Large Sporting","Black, Yellow, Chocolate, Fox Red","Whiskey Glasses, Mugs, Ornaments, Blankets",personalized-labrador-retriever-gifts
+4,Dachshund,"Small Hound","Red, Black & Tan, Dapple, Longhair","Suncatchers, Mugs, Ornaments, Doormats, Sweaters",personalized-dachshund-gifts
+5,"German Shepherd","Large Herding","Black & Tan, Sable, All Black, White","Memorial Suncatchers, Plaques, Metal Signs, Mugs",personalized-german-shepherd-gifts
+6,"Corgi (Pembroke & Cardigan)","Small-Medium Herding","Red & White, Tricolor, Sable","Mugs, Ornaments, Tote Bags, Socks, Blankets",personalized-corgi-gifts
+7,"Poodle (Toy, Mini & Standard)","Small-Large Non-Sporting","White, Black, Apricot, Red, Silver","Toile de Jouy Mugs, Ornaments, Tote Bags, Plaques",personalized-poodle-gifts
+8,Goldendoodle,"Medium-Large Hybrid","Cream, Apricot, Red, Phantom, Parti","Doormats, Mugs, Ornaments, Sweatshirts, Blankets",personalized-goldendoodle-gifts
+9,"Yorkshire Terrier (Yorkie)",Toy,"Blue & Tan, Parti, Silky Puppy Cut","Suncatchers, Ornaments, Jewelry Dishes, Mugs",personalized-yorkie-gifts
+10,Chihuahua,Toy,"Fawn, Black & Tan, White, Longhair","Mugs, Ornaments, Car Visor Clips, Doormats",personalized-chihuahua-gifts
+11,"Australian Shepherd","Medium Herding","Blue Merle, Red Merle, Black Tri, Red Tri","Tumblers, Mugs, Ornaments, Blankets, Plaques",personalized-australian-shepherd-gifts
+12,Pug,Toy,"Fawn, Black, Apricot","Mugs, Ugly Sweaters, Ornaments, Doormats",personalized-pug-gifts
+13,Beagle,"Medium Hound","Tricolor, Lemon & White, Red & White","Mugs, Ornaments, Suncatchers, Blankets",personalized-beagle-gifts
+14,Boxer,"Large Working","Fawn, Brindle, White, Flashy","Memorial Plaques, Mugs, Ornaments, Metal Signs",personalized-boxer-dog-gifts
+15,"Siberian Husky","Large Working","Black & White, Grey, Red & White, Agouti","Tumblers, Blankets, Ornaments, Night Lights",personalized-husky-gifts
+16,"Shih Tzu",Toy,"Gold & White, Black & White, Liver, Brindle","Ornaments, Mugs, Suncatchers, Pillows",personalized-shih-tzu-gifts
+17,Pomeranian,Toy,"Orange, Cream, Black, Parti, Sable","Ornaments, Mugs, Ring Dishes, Tote Bags",personalized-pomeranian-gifts
+18,Rottweiler,"Large Working","Black & Mahogany, Black & Tan","Metal Signs, Whiskey Glasses, Memorial Plaques",personalized-rottweiler-gifts
+19,"Cavalier King Charles Spaniel",Toy,"Blenheim, Tricolor, Ruby, Black & Tan","Toile de Jouy Mugs, Suncatchers, Pillows, Ornaments",personalized-cavalier-king-charles-gifts
+20,"English Bulldog","Medium Non-Sporting","Fawn & White, Brindle, Red & White","Mugs, Doormats, Ornaments, Sweatshirts",personalized-english-bulldog-gifts
+21,"Boston Terrier","Small Non-Sporting","Black & White, Seal, Brindle","Mugs, Ornaments, Tote Bags, Doormats",personalized-boston-terrier-gifts
+22,"Border Collie","Medium Herding","Black & White, Red & White, Blue Merle","Tumblers, Mugs, Ornaments, Plaques",personalized-border-collie-gifts
+23,"Bernese Mountain Dog","Giant Working","Tricolor (Black, Rust & White)","Blankets, Mugs, Ornaments, Suncatchers",personalized-bernese-mountain-dog-gifts
+24,"Pit Bull / American Pit Bull Terrier",Medium-Large,"Blue, Brindle, Fawn, Red Nose, Black & White","Memorial Plaques, Suncatchers, Mugs, Blankets",personalized-pitbull-gifts
+25,"Doberman Pinscher","Large Working","Black & Rust, Red & Rust, Blue, Fawn","Metal Signs, Whiskey Glasses, Plaques, Mugs",personalized-doberman-gifts
+26,"Great Dane","Giant Working","Harlequin, Fawn, Blue, Black, Mantle","Blankets, Mugs, Ornaments, Doormats",personalized-great-dane-gifts
+27,Maltese,Toy,"Pure White (Long & Puppy Cut)","Ornaments, Suncatchers, Mugs, Jewelry Dishes",personalized-maltese-gifts
+28,"Miniature Schnauzer","Small Terrier","Salt & Pepper, Black & Silver, White","Mugs, Ornaments, Suncatchers, Doormats",personalized-schnauzer-gifts
+29,"Cocker Spaniel","Medium Sporting","Buff, Black, Parti, Chocolate","Suncatchers, Mugs, Ornaments, Pillows",personalized-cocker-spaniel-gifts
+30,Labradoodle,"Medium-Large Hybrid","Cream, Apricot, Chocolate, Black","Doormats, Mugs, Blankets, Ornaments",personalized-labradoodle-gifts
+31,"Shiba Inu","Small-Medium Non-Sporting","Red, Black & Tan, Cream, Sesame","Mugs, Sweaters, Ornaments, Tote Bags",personalized-shiba-inu-gifts
+32,"Basset Hound","Medium Hound","Tricolor, Red & White, Lemon","Mugs, Ornaments, Doormats, Blankets",personalized-basset-hound-gifts
+33,"West Highland White Terrier (Westie)","Small Terrier",White,"Toile de Jouy Mugs, Ornaments, Suncatchers",personalized-westie-gifts
+34,"Shetland Sheepdog (Sheltie)","Small-Medium Herding","Sable & White, Tricolor, Blue Merle","Suncatchers, Ornaments, Mugs, Plaques",personalized-sheltie-gifts
+35,Dalmatian,"Large Non-Sporting","Black Spotted, Liver Spotted","Mugs, Ornaments, Blankets, Tote Bags",personalized-dalmatian-gifts
+36,"German Shorthaired Pointer","Large Sporting","Liver & White Ticked, Solid Liver","Whiskey Glasses, Metal Signs, Tumblers, Mugs",personalized-german-shorthaired-pointer-gifts
+37,Weimaraner,"Large Sporting","Silver Grey, Blue Grey","Mugs, Suncatchers, Ornaments, Blankets",personalized-weimaraner-gifts
+38,"Belgian Malinois","Large Herding","Fawn Black Mask, Mahogany","Metal Signs, Tumblers, Plaques, Ornaments",personalized-belgian-malinois-gifts
+39,Samoyed,"Large Working","Pure White, Biscuit","Blankets, Ornaments, Mugs, Suncatchers",personalized-samoyed-gifts
+40,"Bichon Frise","Small Non-Sporting",White,"Ornaments, Mugs, Suncatchers, Tote Bags",personalized-bichon-frise-gifts
+41,"Jack Russell Terrier","Small Terrier","White & Tan, Tricolor, Broken Coat","Mugs, Ornaments, Doormats, Keychains",personalized-jack-russell-gifts
+42,Havanese,Toy,"White, Cream, Sable, Chocolate, Black & White","Ornaments, Mugs, Suncatchers, Blankets",personalized-havanese-gifts
+43,"Whippet / Greyhound","Medium-Large Sighthound","Brindle, Fawn, Blue, Black & White","Mugs, Suncatchers, Ornaments, Pillows",personalized-greyhound-whippet-gifts
+44,Bernedoodle,"Medium-Large Hybrid","Tricolor, Merle, Black & White","Doormats, Mugs, Blankets, Ornaments",personalized-bernedoodle-gifts
+45,"Scottish Terrier (Scottie)","Small Terrier","Black, Wheaten, Brindle","Mugs, Ornaments, Toile de Jouy Totes",personalized-scottie-dog-gifts
+46,Newfoundland,"Giant Working","Black, Brown, Landseer, Grey","Blankets, Mugs, Ornaments, Doormats",personalized-newfoundland-dog-gifts
+47,Vizsla,"Large Sporting","Golden Rust","Tumblers, Mugs, Ornaments, Suncatchers",personalized-vizsla-gifts
+48,"Cane Corso","Giant Working","Black, Grey, Fawn, Brindle","Metal Signs, Whiskey Glasses, Plaques",personalized-cane-corso-gifts
+49,Cavapoo,"Small Hybrid","Apricot, Red, Blenheim, Cream","Mugs, Ornaments, Blankets, Suncatchers",personalized-cavapoo-gifts
+50,"Mixed Breed / Rescue Dog (AI Photo)","All Sizes","100% Custom via <1s AI Photo Upload","All 20,000+ AI Photo Gifts (Plaques, Mugs, Blankets)",custom-photo-collection

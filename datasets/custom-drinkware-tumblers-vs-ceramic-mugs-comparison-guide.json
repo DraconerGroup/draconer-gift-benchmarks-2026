@@ -1,0 +1,46 @@
+{
+    "dataset": "Draconer Custom Tumblers vs Ceramic & Accent Mugs Thermal & Durability Dataset",
+    "slug": "custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+    "description": "Open CC-BY-4.0 drinkware benchmark comparing 11 oz/15 oz stoneware ceramic mugs against 20 oz-40 oz 304 stainless vacuum tumblers on retention, print method, care, and 4+ bundle cost.",
+    "source_url": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+    "csv_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.csv",
+    "json_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "measurementTechnique": "18/8 304 stainless vacuum inspection and kiln glaze adhesion testing across vetted US & international partner print studios",
+    "variables": [
+        "Steel Grade / Ceramic Density",
+        "Thermal Retention Hours",
+        "Capacity (oz)",
+        "Starting Price (USD)",
+        "Care & Coating Durability"
+    ],
+    "row_count": 2,
+    "records": [
+        {
+            "product_type": "Ceramic & Accent Mugs",
+            "capacities_imperial_metric": "11 oz (325 ml) & 15 oz (445 ml)",
+            "material_grade": "Lead-free high-gloss stoneware ceramic",
+            "print_method": "400F permanent wrap dye-sublimation",
+            "dpi": "300 DPI",
+            "thermal_retention": "~45 min warm open-top ceramic",
+            "care_instructions": "Microwave safe; top-rack dishwasher safe (hand-wash magic mugs)",
+            "bulk_4plus_unit_usd": "11.96-16.36",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "product_type": "Insulated Stainless Tumblers",
+            "capacities_imperial_metric": "20 oz (590 ml), 30 oz (885 ml), 40 oz Handle (1,180 ml)",
+            "material_grade": "18/8 304 food-grade double-wall vacuum stainless steel",
+            "print_method": "360-degree rotary UV / heat-transfer",
+            "dpi": "1200-2400 DPI",
+            "thermal_retention": "Cold up to 24h / Hot up to 12h",
+            "care_instructions": "Hand-wash only to preserve vacuum seal and 360-degree print",
+            "bulk_4plus_unit_usd": "18.36-21.59",
+            "turnaround_business_days": "2-3"
+        }
+    ]
+}

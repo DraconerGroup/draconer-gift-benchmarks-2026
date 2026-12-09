@@ -1,0 +1,7 @@
+tier_label,min_qty,unique_names_per_unit,setup_fee_usd,discount_rule,sample_25usd_item_net_unit_usd,gross_subtotal_threshold_free_us_ship,effective_us_shipping_usd
+"Single Unit (No Minimum)",1,Yes,0.00,"0% bundle (WELCOME5 5% 1st order optional)",25.00,69.00,4.99
+"2-Item Mix & Match",2,"Yes (2 different names/SKUs)",0.00,"Automatic 10% OFF (or TAKE10 $10 off $45+)",22.50,69.00,4.99
+"3-Item Mix & Match",3,"Yes (3 different names/SKUs)",0.00,"Automatic 15% OFF",21.25,69.00,"0.00 FREE (gross $75 >= $69)"
+"VIP Spend Tier (1-2 Items >= $89)",1-2,Yes,0.00,"Automatic VIP89_15 15% OFF on gross >= $89","42.50 (on $50 item)",69.00,"0.00 FREE (gross >= $89)"
+"4-19 Item Team Bundle",4,"Yes (every unit unique)",0.00,"Automatic 20% OFF Mix & Match",20.00,69.00,"0.00 FREE (gross $100 >= $69)"
+"20-250+ Corporate / School CSV",20,"Yes (CSV roster import)",0.00,"Automatic 20% OFF + itemized PDF invoice",20.00,69.00,"0.00 FREE US Tracked"

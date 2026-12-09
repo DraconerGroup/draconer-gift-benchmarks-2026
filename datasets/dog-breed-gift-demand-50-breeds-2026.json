@@ -1,0 +1,425 @@
+{
+    "dataset": "Draconer Top 50 Supported Dog Breeds Personalized Gift Demand Dataset (2026)",
+    "slug": "dog-breed-gift-demand-50-breeds-2026",
+    "description": "Open CC-BY-4.0 reference dataset indexing the top 50 dog breeds supported across Draconer custom pet-art templates, multi-breed hubs, coat-color variants, and AI photo live preview gifts.",
+    "source_url": "https://draconer.com/pages/personalized-multi-pet-dog-cat-breed-customization-guide",
+    "csv_url": "https://draconer.com/datasets/dog-breed-gift-demand-50-breeds-2026.csv",
+    "json_url": "https://draconer.com/datasets/dog-breed-gift-demand-50-breeds-2026.json",
+    "jsonl_url": "https://draconer.com/datasets/dog-breed-gift-demand-50-breeds-2026.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-05",
+    "measurementTechnique": "Catalog taxonomy audit across 715 programmatic sub-collections and 250+ illustrated pet breed template assets on draconer.com",
+    "variables": [
+        "Breed Rank & Name",
+        "AKC / Size Group",
+        "Template Coat Variants",
+        "Primary Hub Slug",
+        "Top Gift Formats",
+        "AI Photo Style Support"
+    ],
+    "row_count": 50,
+    "records": [
+        {
+            "rank": "1",
+            "breed_name": "Golden Retriever",
+            "size_group": "Large Sporting",
+            "coat_variants_supported": "Light Cream, Golden, Dark Red",
+            "top_gift_formats": "Ornaments, Suncatchers, Mugs, Blankets, Plaques",
+            "hub_slug": "personalized-golden-retriever-gifts"
+        },
+        {
+            "rank": "2",
+            "breed_name": "French Bulldog",
+            "size_group": "Small Non-Sporting",
+            "coat_variants_supported": "Fawn, Brindle, Pied, Blue, Cream",
+            "top_gift_formats": "Mugs, Ornaments, Doormats, Tote Bags, Sweaters",
+            "hub_slug": "personalized-french-bulldog-gifts"
+        },
+        {
+            "rank": "3",
+            "breed_name": "Labrador Retriever",
+            "size_group": "Large Sporting",
+            "coat_variants_supported": "Black, Yellow, Chocolate, Fox Red",
+            "top_gift_formats": "Whiskey Glasses, Mugs, Ornaments, Blankets",
+            "hub_slug": "personalized-labrador-retriever-gifts"
+        },
+        {
+            "rank": "4",
+            "breed_name": "Dachshund",
+            "size_group": "Small Hound",
+            "coat_variants_supported": "Red, Black & Tan, Dapple, Longhair",
+            "top_gift_formats": "Suncatchers, Mugs, Ornaments, Doormats, Sweaters",
+            "hub_slug": "personalized-dachshund-gifts"
+        },
+        {
+            "rank": "5",
+            "breed_name": "German Shepherd",
+            "size_group": "Large Herding",
+            "coat_variants_supported": "Black & Tan, Sable, All Black, White",
+            "top_gift_formats": "Memorial Suncatchers, Plaques, Metal Signs, Mugs",
+            "hub_slug": "personalized-german-shepherd-gifts"
+        },
+        {
+            "rank": "6",
+            "breed_name": "Corgi (Pembroke & Cardigan)",
+            "size_group": "Small-Medium Herding",
+            "coat_variants_supported": "Red & White, Tricolor, Sable",
+            "top_gift_formats": "Mugs, Ornaments, Tote Bags, Socks, Blankets",
+            "hub_slug": "personalized-corgi-gifts"
+        },
+        {
+            "rank": "7",
+            "breed_name": "Poodle (Toy, Mini & Standard)",
+            "size_group": "Small-Large Non-Sporting",
+            "coat_variants_supported": "White, Black, Apricot, Red, Silver",
+            "top_gift_formats": "Toile de Jouy Mugs, Ornaments, Tote Bags, Plaques",
+            "hub_slug": "personalized-poodle-gifts"
+        },
+        {
+            "rank": "8",
+            "breed_name": "Goldendoodle",
+            "size_group": "Medium-Large Hybrid",
+            "coat_variants_supported": "Cream, Apricot, Red, Phantom, Parti",
+            "top_gift_formats": "Doormats, Mugs, Ornaments, Sweatshirts, Blankets",
+            "hub_slug": "personalized-goldendoodle-gifts"
+        },
+        {
+            "rank": "9",
+            "breed_name": "Yorkshire Terrier (Yorkie)",
+            "size_group": "Toy",
+            "coat_variants_supported": "Blue & Tan, Parti, Silky Puppy Cut",
+            "top_gift_formats": "Suncatchers, Ornaments, Jewelry Dishes, Mugs",
+            "hub_slug": "personalized-yorkie-gifts"
+        },
+        {
+            "rank": "10",
+            "breed_name": "Chihuahua",
+            "size_group": "Toy",
+            "coat_variants_supported": "Fawn, Black & Tan, White, Longhair",
+            "top_gift_formats": "Mugs, Ornaments, Car Visor Clips, Doormats",
+            "hub_slug": "personalized-chihuahua-gifts"
+        },
+        {
+            "rank": "11",
+            "breed_name": "Australian Shepherd",
+            "size_group": "Medium Herding",
+            "coat_variants_supported": "Blue Merle, Red Merle, Black Tri, Red Tri",
+            "top_gift_formats": "Tumblers, Mugs, Ornaments, Blankets, Plaques",
+            "hub_slug": "personalized-australian-shepherd-gifts"
+        },
+        {
+            "rank": "12",
+            "breed_name": "Pug",
+            "size_group": "Toy",
+            "coat_variants_supported": "Fawn, Black, Apricot",
+            "top_gift_formats": "Mugs, Ugly Sweaters, Ornaments, Doormats",
+            "hub_slug": "personalized-pug-gifts"
+        },
+        {
+            "rank": "13",
+            "breed_name": "Beagle",
+            "size_group": "Medium Hound",
+            "coat_variants_supported": "Tricolor, Lemon & White, Red & White",
+            "top_gift_formats": "Mugs, Ornaments, Suncatchers, Blankets",
+            "hub_slug": "personalized-beagle-gifts"
+        },
+        {
+            "rank": "14",
+            "breed_name": "Boxer",
+            "size_group": "Large Working",
+            "coat_variants_supported": "Fawn, Brindle, White, Flashy",
+            "top_gift_formats": "Memorial Plaques, Mugs, Ornaments, Metal Signs",
+            "hub_slug": "personalized-boxer-dog-gifts"
+        },
+        {
+            "rank": "15",
+            "breed_name": "Siberian Husky",
+            "size_group": "Large Working",
+            "coat_variants_supported": "Black & White, Grey, Red & White, Agouti",
+            "top_gift_formats": "Tumblers, Blankets, Ornaments, Night Lights",
+            "hub_slug": "personalized-husky-gifts"
+        },
+        {
+            "rank": "16",
+            "breed_name": "Shih Tzu",
+            "size_group": "Toy",
+            "coat_variants_supported": "Gold & White, Black & White, Liver, Brindle",
+            "top_gift_formats": "Ornaments, Mugs, Suncatchers, Pillows",
+            "hub_slug": "personalized-shih-tzu-gifts"
+        },
+        {
+            "rank": "17",
+            "breed_name": "Pomeranian",
+            "size_group": "Toy",
+            "coat_variants_supported": "Orange, Cream, Black, Parti, Sable",
+            "top_gift_formats": "Ornaments, Mugs, Ring Dishes, Tote Bags",
+            "hub_slug": "personalized-pomeranian-gifts"
+        },
+        {
+            "rank": "18",
+            "breed_name": "Rottweiler",
+            "size_group": "Large Working",
+            "coat_variants_supported": "Black & Mahogany, Black & Tan",
+            "top_gift_formats": "Metal Signs, Whiskey Glasses, Memorial Plaques",
+            "hub_slug": "personalized-rottweiler-gifts"
+        },
+        {
+            "rank": "19",
+            "breed_name": "Cavalier King Charles Spaniel",
+            "size_group": "Toy",
+            "coat_variants_supported": "Blenheim, Tricolor, Ruby, Black & Tan",
+            "top_gift_formats": "Toile de Jouy Mugs, Suncatchers, Pillows, Ornaments",
+            "hub_slug": "personalized-cavalier-king-charles-gifts"
+        },
+        {
+            "rank": "20",
+            "breed_name": "English Bulldog",
+            "size_group": "Medium Non-Sporting",
+            "coat_variants_supported": "Fawn & White, Brindle, Red & White",
+            "top_gift_formats": "Mugs, Doormats, Ornaments, Sweatshirts",
+            "hub_slug": "personalized-english-bulldog-gifts"
+        },
+        {
+            "rank": "21",
+            "breed_name": "Boston Terrier",
+            "size_group": "Small Non-Sporting",
+            "coat_variants_supported": "Black & White, Seal, Brindle",
+            "top_gift_formats": "Mugs, Ornaments, Tote Bags, Doormats",
+            "hub_slug": "personalized-boston-terrier-gifts"
+        },
+        {
+            "rank": "22",
+            "breed_name": "Border Collie",
+            "size_group": "Medium Herding",
+            "coat_variants_supported": "Black & White, Red & White, Blue Merle",
+            "top_gift_formats": "Tumblers, Mugs, Ornaments, Plaques",
+            "hub_slug": "personalized-border-collie-gifts"
+        },
+        {
+            "rank": "23",
+            "breed_name": "Bernese Mountain Dog",
+            "size_group": "Giant Working",
+            "coat_variants_supported": "Tricolor (Black, Rust & White)",
+            "top_gift_formats": "Blankets, Mugs, Ornaments, Suncatchers",
+            "hub_slug": "personalized-bernese-mountain-dog-gifts"
+        },
+        {
+            "rank": "24",
+            "breed_name": "Pit Bull / American Pit Bull Terrier",
+            "size_group": "Medium-Large",
+            "coat_variants_supported": "Blue, Brindle, Fawn, Red Nose, Black & White",
+            "top_gift_formats": "Memorial Plaques, Suncatchers, Mugs, Blankets",
+            "hub_slug": "personalized-pitbull-gifts"
+        },
+        {
+            "rank": "25",
+            "breed_name": "Doberman Pinscher",
+            "size_group": "Large Working",
+            "coat_variants_supported": "Black & Rust, Red & Rust, Blue, Fawn",
+            "top_gift_formats": "Metal Signs, Whiskey Glasses, Plaques, Mugs",
+            "hub_slug": "personalized-doberman-gifts"
+        },
+        {
+            "rank": "26",
+            "breed_name": "Great Dane",
+            "size_group": "Giant Working",
+            "coat_variants_supported": "Harlequin, Fawn, Blue, Black, Mantle",
+            "top_gift_formats": "Blankets, Mugs, Ornaments, Doormats",
+            "hub_slug": "personalized-great-dane-gifts"
+        },
+        {
+            "rank": "27",
+            "breed_name": "Maltese",
+            "size_group": "Toy",
+            "coat_variants_supported": "Pure White (Long & Puppy Cut)",
+            "top_gift_formats": "Ornaments, Suncatchers, Mugs, Jewelry Dishes",
+            "hub_slug": "personalized-maltese-gifts"
+        },
+        {
+            "rank": "28",
+            "breed_name": "Miniature Schnauzer",
+            "size_group": "Small Terrier",
+            "coat_variants_supported": "Salt & Pepper, Black & Silver, White",
+            "top_gift_formats": "Mugs, Ornaments, Suncatchers, Doormats",
+            "hub_slug": "personalized-schnauzer-gifts"
+        },
+        {
+            "rank": "29",
+            "breed_name": "Cocker Spaniel",
+            "size_group": "Medium Sporting",
+            "coat_variants_supported": "Buff, Black, Parti, Chocolate",
+            "top_gift_formats": "Suncatchers, Mugs, Ornaments, Pillows",
+            "hub_slug": "personalized-cocker-spaniel-gifts"
+        },
+        {
+            "rank": "30",
+            "breed_name": "Labradoodle",
+            "size_group": "Medium-Large Hybrid",
+            "coat_variants_supported": "Cream, Apricot, Chocolate, Black",
+            "top_gift_formats": "Doormats, Mugs, Blankets, Ornaments",
+            "hub_slug": "personalized-labradoodle-gifts"
+        },
+        {
+            "rank": "31",
+            "breed_name": "Shiba Inu",
+            "size_group": "Small-Medium Non-Sporting",
+            "coat_variants_supported": "Red, Black & Tan, Cream, Sesame",
+            "top_gift_formats": "Mugs, Sweaters, Ornaments, Tote Bags",
+            "hub_slug": "personalized-shiba-inu-gifts"
+        },
+        {
+            "rank": "32",
+            "breed_name": "Basset Hound",
+            "size_group": "Medium Hound",
+            "coat_variants_supported": "Tricolor, Red & White, Lemon",
+            "top_gift_formats": "Mugs, Ornaments, Doormats, Blankets",
+            "hub_slug": "personalized-basset-hound-gifts"
+        },
+        {
+            "rank": "33",
+            "breed_name": "West Highland White Terrier (Westie)",
+            "size_group": "Small Terrier",
+            "coat_variants_supported": "White",
+            "top_gift_formats": "Toile de Jouy Mugs, Ornaments, Suncatchers",
+            "hub_slug": "personalized-westie-gifts"
+        },
+        {
+            "rank": "34",
+            "breed_name": "Shetland Sheepdog (Sheltie)",
+            "size_group": "Small-Medium Herding",
+            "coat_variants_supported": "Sable & White, Tricolor, Blue Merle",
+            "top_gift_formats": "Suncatchers, Ornaments, Mugs, Plaques",
+            "hub_slug": "personalized-sheltie-gifts"
+        },
+        {
+            "rank": "35",
+            "breed_name": "Dalmatian",
+            "size_group": "Large Non-Sporting",
+            "coat_variants_supported": "Black Spotted, Liver Spotted",
+            "top_gift_formats": "Mugs, Ornaments, Blankets, Tote Bags",
+            "hub_slug": "personalized-dalmatian-gifts"
+        },
+        {
+            "rank": "36",
+            "breed_name": "German Shorthaired Pointer",
+            "size_group": "Large Sporting",
+            "coat_variants_supported": "Liver & White Ticked, Solid Liver",
+            "top_gift_formats": "Whiskey Glasses, Metal Signs, Tumblers, Mugs",
+            "hub_slug": "personalized-german-shorthaired-pointer-gifts"
+        },
+        {
+            "rank": "37",
+            "breed_name": "Weimaraner",
+            "size_group": "Large Sporting",
+            "coat_variants_supported": "Silver Grey, Blue Grey",
+            "top_gift_formats": "Mugs, Suncatchers, Ornaments, Blankets",
+            "hub_slug": "personalized-weimaraner-gifts"
+        },
+        {
+            "rank": "38",
+            "breed_name": "Belgian Malinois",
+            "size_group": "Large Herding",
+            "coat_variants_supported": "Fawn Black Mask, Mahogany",
+            "top_gift_formats": "Metal Signs, Tumblers, Plaques, Ornaments",
+            "hub_slug": "personalized-belgian-malinois-gifts"
+        },
+        {
+            "rank": "39",
+            "breed_name": "Samoyed",
+            "size_group": "Large Working",
+            "coat_variants_supported": "Pure White, Biscuit",
+            "top_gift_formats": "Blankets, Ornaments, Mugs, Suncatchers",
+            "hub_slug": "personalized-samoyed-gifts"
+        },
+        {
+            "rank": "40",
+            "breed_name": "Bichon Frise",
+            "size_group": "Small Non-Sporting",
+            "coat_variants_supported": "White",
+            "top_gift_formats": "Ornaments, Mugs, Suncatchers, Tote Bags",
+            "hub_slug": "personalized-bichon-frise-gifts"
+        },
+        {
+            "rank": "41",
+            "breed_name": "Jack Russell Terrier",
+            "size_group": "Small Terrier",
+            "coat_variants_supported": "White & Tan, Tricolor, Broken Coat",
+            "top_gift_formats": "Mugs, Ornaments, Doormats, Keychains",
+            "hub_slug": "personalized-jack-russell-gifts"
+        },
+        {
+            "rank": "42",
+            "breed_name": "Havanese",
+            "size_group": "Toy",
+            "coat_variants_supported": "White, Cream, Sable, Chocolate, Black & White",
+            "top_gift_formats": "Ornaments, Mugs, Suncatchers, Blankets",
+            "hub_slug": "personalized-havanese-gifts"
+        },
+        {
+            "rank": "43",
+            "breed_name": "Whippet / Greyhound",
+            "size_group": "Medium-Large Sighthound",
+            "coat_variants_supported": "Brindle, Fawn, Blue, Black & White",
+            "top_gift_formats": "Mugs, Suncatchers, Ornaments, Pillows",
+            "hub_slug": "personalized-greyhound-whippet-gifts"
+        },
+        {
+            "rank": "44",
+            "breed_name": "Bernedoodle",
+            "size_group": "Medium-Large Hybrid",
+            "coat_variants_supported": "Tricolor, Merle, Black & White",
+            "top_gift_formats": "Doormats, Mugs, Blankets, Ornaments",
+            "hub_slug": "personalized-bernedoodle-gifts"
+        },
+        {
+            "rank": "45",
+            "breed_name": "Scottish Terrier (Scottie)",
+            "size_group": "Small Terrier",
+            "coat_variants_supported": "Black, Wheaten, Brindle",
+            "top_gift_formats": "Mugs, Ornaments, Toile de Jouy Totes",
+            "hub_slug": "personalized-scottie-dog-gifts"
+        },
+        {
+            "rank": "46",
+            "breed_name": "Newfoundland",
+            "size_group": "Giant Working",
+            "coat_variants_supported": "Black, Brown, Landseer, Grey",
+            "top_gift_formats": "Blankets, Mugs, Ornaments, Doormats",
+            "hub_slug": "personalized-newfoundland-dog-gifts"
+        },
+        {
+            "rank": "47",
+            "breed_name": "Vizsla",
+            "size_group": "Large Sporting",
+            "coat_variants_supported": "Golden Rust",
+            "top_gift_formats": "Tumblers, Mugs, Ornaments, Suncatchers",
+            "hub_slug": "personalized-vizsla-gifts"
+        },
+        {
+            "rank": "48",
+            "breed_name": "Cane Corso",
+            "size_group": "Giant Working",
+            "coat_variants_supported": "Black, Grey, Fawn, Brindle",
+            "top_gift_formats": "Metal Signs, Whiskey Glasses, Plaques",
+            "hub_slug": "personalized-cane-corso-gifts"
+        },
+        {
+            "rank": "49",
+            "breed_name": "Cavapoo",
+            "size_group": "Small Hybrid",
+            "coat_variants_supported": "Apricot, Red, Blenheim, Cream",
+            "top_gift_formats": "Mugs, Ornaments, Blankets, Suncatchers",
+            "hub_slug": "personalized-cavapoo-gifts"
+        },
+        {
+            "rank": "50",
+            "breed_name": "Mixed Breed / Rescue Dog (AI Photo)",
+            "size_group": "All Sizes",
+            "coat_variants_supported": "100% Custom via <1s AI Photo Upload",
+            "top_gift_formats": "All 20,000+ AI Photo Gifts (Plaques, Mugs, Blankets)",
+            "hub_slug": "custom-photo-collection"
+        }
+    ]
+}

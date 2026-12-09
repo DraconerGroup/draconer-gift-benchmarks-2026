@@ -1,0 +1,164 @@
+{
+    "dataset": "Draconer Traditional & Modern Anniversary Gift Milestones Dataset (Year 1-60)",
+    "slug": "anniversary-gift-milestones-1-60",
+    "description": "Open CC-BY-4.0 structured anniversary reference mapping traditional and modern milestone materials from Year 1 (Paper) through Year 60 (Diamond) to custom Draconer keepsake pairings.",
+    "source_url": "https://draconer.com/pages/anniversary-gift-finder-by-year",
+    "csv_url": "https://draconer.com/datasets/anniversary-gift-milestones-1-60.csv",
+    "json_url": "https://draconer.com/datasets/anniversary-gift-milestones-1-60.json",
+    "jsonl_url": "https://draconer.com/datasets/anniversary-gift-milestones-1-60.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-05",
+    "measurementTechnique": "Curated traditional and modern anniversary gift-material index paired with live Draconer catalog substrates and pricing",
+    "variables": [
+        "Milestone Year",
+        "Traditional Material",
+        "Modern Material",
+        "Recommended Custom Draconer Keepsake",
+        "Typical Price Tier (USD)"
+    ],
+    "row_count": 20,
+    "records": [
+        {
+            "year": "Year 1",
+            "traditional_material": "Paper",
+            "modern_material": "Clocks",
+            "recommended_draconer_pairing": "Custom Star Map Poster, Photo Canvas, or First-Year Acrylic Plaque",
+            "price_tier_usd": "20.95-44.95"
+        },
+        {
+            "year": "Year 2",
+            "traditional_material": "Cotton",
+            "modern_material": "China",
+            "recommended_draconer_pairing": "Custom Embroidered-Look Pillow, Woven Blanket, or Ceramic Mug Set",
+            "price_tier_usd": "16.95-54.95"
+        },
+        {
+            "year": "Year 3",
+            "traditional_material": "Leather",
+            "modern_material": "Crystal / Glass",
+            "recommended_draconer_pairing": "Engraved Leather Belt, Custom Leather Journal, or Crystal Rocks Glass",
+            "price_tier_usd": "24.95-49.95"
+        },
+        {
+            "year": "Year 4",
+            "traditional_material": "Fruit / Flowers",
+            "modern_material": "Appliances",
+            "recommended_draconer_pairing": "Birth-Month Flower Acrylic Plaque, Ceramic Plant Pot, or Suncatcher",
+            "price_tier_usd": "20.95-36.95"
+        },
+        {
+            "year": "Year 5",
+            "traditional_material": "Wood",
+            "modern_material": "Silverware",
+            "recommended_draconer_pairing": "2-Layered Birch Wood Wall Sign, Recipe Cutting Board, or Wood Visor Clip",
+            "price_tier_usd": "18.95-39.95"
+        },
+        {
+            "year": "Year 6",
+            "traditional_material": "Candy / Iron",
+            "modern_material": "Wood",
+            "recommended_draconer_pairing": "Custom Heavy-Gauge Metal Patio Sign or Couple Wooden Desk Block",
+            "price_tier_usd": "22.95-44.95"
+        },
+        {
+            "year": "Year 7",
+            "traditional_material": "Wool / Copper",
+            "modern_material": "Desk Sets",
+            "recommended_draconer_pairing": "Cozy 420 GSM Sherpa Photo Blanket or Warm Beechwood LED Night Light",
+            "price_tier_usd": "32.95-64.95"
+        },
+        {
+            "year": "Year 8",
+            "traditional_material": "Bronze / Pottery",
+            "modern_material": "Linens / Lace",
+            "recommended_draconer_pairing": "Custom Pottery Stoneware Mug Pair or Couple Quilt Bedding Set",
+            "price_tier_usd": "19.95-69.95"
+        },
+        {
+            "year": "Year 9",
+            "traditional_material": "Pottery / Willow",
+            "modern_material": "Leather",
+            "recommended_draconer_pairing": "Personalized Pebbled Leather Tote Bag, Wallet, or Stoneware Mugs",
+            "price_tier_usd": "26.95-54.95"
+        },
+        {
+            "year": "Year 10",
+            "traditional_material": "Tin / Aluminum",
+            "modern_material": "Diamond Jewelry",
+            "recommended_draconer_pairing": "Weatherproof Powder-Coated Metal Family Est. Sign or Birthstone Necklace",
+            "price_tier_usd": "24.95-49.95"
+        },
+        {
+            "year": "Year 15",
+            "traditional_material": "Crystal",
+            "modern_material": "Watches",
+            "recommended_draconer_pairing": "Engraved Men's Watch, Pocket Watch, or 14 mm Optical Acrylic Plaque",
+            "price_tier_usd": "26.95-59.95"
+        },
+        {
+            "year": "Year 20",
+            "traditional_material": "China",
+            "modern_material": "Platinum",
+            "recommended_draconer_pairing": "Ceramic Keepsake Ring Dish, Couple Accent Mugs, or Star Map Night Light",
+            "price_tier_usd": "18.95-38.95"
+        },
+        {
+            "year": "Year 25",
+            "traditional_material": "Silver",
+            "modern_material": "Silver",
+            "recommended_draconer_pairing": "Diamond-Polished 14 mm Cast Acrylic Plaque & Custom Couple Wine Glasses",
+            "price_tier_usd": "21.95-44.95"
+        },
+        {
+            "year": "Year 30",
+            "traditional_material": "Pearl",
+            "modern_material": "Diamond",
+            "recommended_draconer_pairing": "Growing Old Together Stained-Glass Suncatcher & Birthstone Jewelry Keepsake",
+            "price_tier_usd": "21.95-46.95"
+        },
+        {
+            "year": "Year 35",
+            "traditional_material": "Coral",
+            "modern_material": "Jade",
+            "recommended_draconer_pairing": "Custom Coastal Sunset Canvas, Couple Beach Towel, or Suncatcher",
+            "price_tier_usd": "24.95-49.95"
+        },
+        {
+            "year": "Year 40",
+            "traditional_material": "Ruby",
+            "modern_material": "Ruby",
+            "recommended_draconer_pairing": "Custom Family Tree Acrylic Light Box & Ruby-Accent Photo Blanket",
+            "price_tier_usd": "34.95-64.95"
+        },
+        {
+            "year": "Year 45",
+            "traditional_material": "Sapphire",
+            "modern_material": "Sapphire",
+            "recommended_draconer_pairing": "Toile de Jouy Blue Couple Plaque, Throw Pillow, or Ceramic Keepsake Mug",
+            "price_tier_usd": "18.95-42.95"
+        },
+        {
+            "year": "Year 50",
+            "traditional_material": "Gold",
+            "modern_material": "Gold",
+            "recommended_draconer_pairing": "50th Golden Anniversary Suncatcher, 750 ml Whiskey Decanter & Sherpa Blanket",
+            "price_tier_usd": "24.95-64.95"
+        },
+        {
+            "year": "Year 55",
+            "traditional_material": "Emerald",
+            "modern_material": "Emerald",
+            "recommended_draconer_pairing": "Family Crossword Multi-Name Wood Sign & Garden Memorial Stone",
+            "price_tier_usd": "24.95-49.95"
+        },
+        {
+            "year": "Year 60",
+            "traditional_material": "Diamond",
+            "modern_material": "Diamond",
+            "recommended_draconer_pairing": "Heirloom 60th Diamond Anniversary 14 mm Optical Plaque & Multi-Gen Family Blanket",
+            "price_tier_usd": "29.95-69.95"
+        }
+    ]
+}

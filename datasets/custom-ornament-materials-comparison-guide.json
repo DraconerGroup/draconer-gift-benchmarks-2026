@@ -1,0 +1,85 @@
+{
+    "dataset": "Draconer Custom Ornament Materials Benchmark Dataset",
+    "slug": "custom-ornament-materials-comparison-guide",
+    "description": "Open CC-BY-4.0 material benchmark comparing thickness, weight, print resolution, shatter resistance, care, pricing tiers, and turnaround across custom ornament substrates.",
+    "source_url": "https://draconer.com/pages/custom-ornament-materials-comparison-guide",
+    "csv_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.csv",
+    "json_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.json",
+    "jsonl_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-11-30",
+    "measurementTechnique": "80-point optical caliper, weight scale, and accelerated UV inspection across vetted US & international partner print studios for acrylic, birch wood, ceramic, glass, and shaker ornaments",
+    "variables": [
+        "Substrate Thickness (mm)",
+        "Weight (oz)",
+        "Print Method & DPI",
+        "Shatter Safety",
+        "Base & 4+ Unit Price (USD)",
+        "Turnaround (Business Days)"
+    ],
+    "row_count": 5,
+    "records": [
+        {
+            "material": "Optical Cast Acrylic",
+            "thickness_mm": "3.0 mm (0.12 in)",
+            "weight_oz": "0.9-1.3 oz",
+            "print_method": "UV LED + white backing layer (gloss)",
+            "dpi": "2400 DPI",
+            "shatter_resistance": "Very High (kid & pet safe)",
+            "care_instructions": "Wipe gently with dry microfiber cloth",
+            "base_price_usd": "16.95",
+            "bulk_4plus_price_usd": "13.56",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "material": "Natural Birch / Basswood",
+            "thickness_mm": "3.0 mm single / 6.0 mm 2-layer",
+            "weight_oz": "0.8-1.5 oz",
+            "print_method": "CO2 laser cut + matte UV cure",
+            "dpi": "2400 DPI",
+            "shatter_resistance": "Very High (unbreakable)",
+            "care_instructions": "Keep dry; dust with soft cloth",
+            "base_price_usd": "16.95-18.95",
+            "bulk_4plus_price_usd": "13.56-15.16",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "material": "Glazed White Ceramic",
+            "thickness_mm": "3.5 mm (0.14 in)",
+            "weight_oz": "1.8-2.3 oz",
+            "print_method": "400F kiln dye-sublimation",
+            "dpi": "300 DPI",
+            "shatter_resistance": "Moderate (rigid ceramic)",
+            "care_instructions": "Wipe with damp soft cloth; store padded",
+            "base_price_usd": "17.95-19.95",
+            "bulk_4plus_price_usd": "14.36-15.96",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "material": "Beveled Tempered Glass",
+            "thickness_mm": "4.0 mm (0.16 in)",
+            "weight_oz": "2.2-2.8 oz",
+            "print_method": "Reverse archival UV print",
+            "dpi": "2400 DPI",
+            "shatter_resistance": "Moderate-High (tempered edge)",
+            "care_instructions": "Clean with alcohol-free glass cloth",
+            "base_price_usd": "19.95-21.95",
+            "bulk_4plus_price_usd": "15.96-17.56",
+            "turnaround_business_days": "2-3"
+        },
+        {
+            "material": "Sea-Glass Style & 3D Shaker",
+            "thickness_mm": "3.0-7.0 mm",
+            "weight_oz": "1.2-2.1 oz",
+            "print_method": "Frosted UV or multi-layer shaker chamber",
+            "dpi": "2400 DPI",
+            "shatter_resistance": "High",
+            "care_instructions": "Wipe dry; avoid soaking sealed chamber",
+            "base_price_usd": "17.95-22.95",
+            "bulk_4plus_price_usd": "14.36-18.36",
+            "turnaround_business_days": "2-3"
+        }
+    ]
+}

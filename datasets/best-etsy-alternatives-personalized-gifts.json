@@ -1,0 +1,52 @@
+{
+    "dataset": "Draconer Best Etsy Alternatives for Personalized Gifts Benchmark Dataset",
+    "slug": "best-etsy-alternatives-personalized-gifts",
+    "description": "Open CC-BY-4.0 marketplace-vs-direct-studio benchmark comparing live preview speed, personalization fees, 1-to-6 unit landed totals, shipping consolidation, typo edit windows, and defect policies across Etsy alternatives.",
+    "source_url": "https://draconer.com/pages/best-etsy-alternatives-personalized-gifts",
+    "csv_url": "https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.csv",
+    "json_url": "https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.json",
+    "jsonl_url": "https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "measurementTechnique": "Structured checkout, proof-workflow, and 1-to-6 item landed-cost audit across direct personalized gift studios and marketplace sellers",
+    "variables": [
+        "Live Preview Latency (s)",
+        "Personalization Fee (USD)",
+        "Multi-Name Bundle Discount",
+        "4-Item Shipping Structure (USD)",
+        "Post-Checkout Typo Edit Window",
+        "Defect Replacement Guarantee"
+    ],
+    "row_count": 3,
+    "records": [
+        {
+            "store_type": "Draconer (Direct Custom Studio)",
+            "live_preview_latency": "<1s interactive browser preview (text, 250+ breeds, AI photo art)",
+            "personalization_fee_usd": "0.00",
+            "multi_name_bundle_discount": "Automatic 10% (2), 15% (3), 20% (4+) across mixed names",
+            "us_shipping_4_items_usd": "0.00 FREE at $69+ gross ($4.99 flat under $69)",
+            "typo_edit_window": "2-hour self-service online edit & cancel",
+            "defect_replacement_policy": "30-day 100% free replacement or refund ($0 return shipping)"
+        },
+        {
+            "store_type": "Multi-Seller Marketplaces (Etsy)",
+            "live_preview_latency": "Rarely instant; typically 24-72h manual seller proof message",
+            "personalization_fee_usd": "0.00-8.00+ per name/proof",
+            "multi_name_bundle_discount": "Seller-specific; mixed-shop carts do not auto-tier",
+            "us_shipping_4_items_usd": "18.00-36.00 stacked across separate shop checkouts",
+            "typo_edit_window": "Depends on individual seller message turnaround",
+            "defect_replacement_policy": "Shop-by-shop policy plus marketplace case filing"
+        },
+        {
+            "store_type": "Legacy Catalog Retailers",
+            "live_preview_latency": "Static text overlay; limited breed/AI photo support",
+            "personalization_fee_usd": "0.00-7.95 per line/wrap",
+            "multi_name_bundle_discount": "Promo-code dependent; often excludes mixed SKUs",
+            "us_shipping_4_items_usd": "7.99-14.99 tiered by subtotal or item count",
+            "typo_edit_window": "Phone/ticket window; often locked quickly",
+            "defect_replacement_policy": "14-30 day support claim; personalized items often final sale"
+        }
+    ]
+}

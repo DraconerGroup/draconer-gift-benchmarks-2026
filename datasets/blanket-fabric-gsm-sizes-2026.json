@@ -1,0 +1,69 @@
+{
+    "dataset": "Draconer Custom Blanket Fabric GSM, Sizes & Care Specs Dataset (2026)",
+    "slug": "blanket-fabric-gsm-sizes-2026",
+    "description": "Open CC-BY-4.0 custom photo blanket benchmark comparing Fleece, Sherpa, and Woven Jacquard GSM weight, 30x40 / 50x60 / 60x80 inch sizes, target print DPI, care instructions, and 4+ Mix & Match pricing.",
+    "source_url": "https://draconer.com/pages/custom-photo-blankets-guide-fleece-sherpa-woven",
+    "csv_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.csv",
+    "json_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.json",
+    "jsonl_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-05",
+    "measurementTechnique": "GSM textile gram-scale checks, wash-cycle colorfastness tests, and 300 DPI prepress calibration across vetted US & international partner studios",
+    "variables": [
+        "Fabric Type & GSM Weight",
+        "Available Dimensions (in / cm)",
+        "Print or Weave Resolution (DPI)",
+        "Care & Wash Rating",
+        "Base & 4+ Unit Price (USD)",
+        "Turnaround (Business Days)"
+    ],
+    "row_count": 4,
+    "records": [
+        {
+            "fabric_type": "Anti-Pill Silky Flannel Fleece",
+            "gsm_weight": "300 GSM",
+            "sizes_in": "30x40 / 50x60 / 60x80 in",
+            "sizes_cm": "76x102 / 127x152 / 152x203 cm",
+            "print_method_and_dpi": "Deep-fiber Eco-PASSPORT dye-sublimation (300 DPI)",
+            "care_instructions": "Machine wash cold, tumble dry low; do not iron or bleach",
+            "base_price_usd": "34.95-54.95",
+            "bulk_4plus_unit_usd": "27.96-43.96",
+            "turnaround_business_days": "3-4"
+        },
+        {
+            "fabric_type": "Plush Fleece + Cream Sherpa Backing",
+            "gsm_weight": "420 GSM combined",
+            "sizes_in": "30x40 / 50x60 / 60x80 in",
+            "sizes_cm": "76x102 / 127x152 / 152x203 cm",
+            "print_method_and_dpi": "Edge-to-edge front-face dye-sublimation (300 DPI)",
+            "care_instructions": "Machine wash cold gentle cycle, tumble dry low; zero peeling",
+            "base_price_usd": "39.95-64.95",
+            "bulk_4plus_unit_usd": "31.96-51.96",
+            "turnaround_business_days": "3-4"
+        },
+        {
+            "fabric_type": "Heirloom Woven Cotton-Poly Jacquard",
+            "gsm_weight": "380-410 GSM",
+            "sizes_in": "37x52 / 50x60 / 60x80 in",
+            "sizes_cm": "94x132 / 127x152 / 152x203 cm",
+            "print_method_and_dpi": "Multi-yarn woven tapestry loom (2400x3000 px source)",
+            "care_instructions": "Machine wash cold gentle, line dry or low tumble; fringed trim",
+            "base_price_usd": "49.95-69.95",
+            "bulk_4plus_unit_usd": "39.96-55.96",
+            "turnaround_business_days": "3-4"
+        },
+        {
+            "fabric_type": "Lightweight Baby Milestone Swaddle Fleece",
+            "gsm_weight": "260-300 GSM",
+            "sizes_in": "30x40 in",
+            "sizes_cm": "76x102 cm",
+            "print_method_and_dpi": "Water-based deep-fiber dye-sublimation (300 DPI)",
+            "care_instructions": "Machine wash cold with mild baby detergent, tumble dry low",
+            "base_price_usd": "29.95-36.95",
+            "bulk_4plus_unit_usd": "23.96-29.56",
+            "turnaround_business_days": "3-4"
+        }
+    ]
+}

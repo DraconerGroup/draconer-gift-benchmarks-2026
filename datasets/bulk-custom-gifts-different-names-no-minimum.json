@@ -1,0 +1,75 @@
+{
+    "dataset": "Draconer Bulk Custom Gifts With Different Names (No Minimum) Pricing Dataset",
+    "slug": "bulk-custom-gifts-different-names-no-minimum",
+    "description": "Open CC-BY-4.0 multi-name bulk pricing benchmark detailing unit costs, automatic Mix & Match tier savings (2=10%, 3=15%, 4+=20% OFF), $0 per-name setup fees, and $69+ Free US Shipping across team and corporate gift categories.",
+    "source_url": "https://draconer.com/pages/bulk-custom-gifts-different-names-no-minimum",
+    "csv_url": "https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.csv",
+    "json_url": "https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.json",
+    "jsonl_url": "https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "measurementTechnique": "Verified storefront Mix & Match tier calculations and non-compounding promo math across 24,000+ customizable Draconer products",
+    "variables": [
+        "Order Quantity Tier",
+        "Automatic Mix & Match Discount (%)",
+        "Per-Name Setup Fee (USD)",
+        "Ornament / Mug Unit Cost (USD)",
+        "Tumbler / Plaque Unit Cost (USD)",
+        "US Shipping Cost (USD)"
+    ],
+    "row_count": 5,
+    "records": [
+        {
+            "quantity_tier": "1 Item (No Minimum)",
+            "different_names_allowed": "Yes (1 unique name/photo)",
+            "setup_fee_per_name_usd": "0.00",
+            "auto_discount_pct": "0%",
+            "example_ornament_unit_usd": "16.95",
+            "example_mug_unit_usd": "17.95",
+            "example_tumbler_unit_usd": "24.95",
+            "us_shipping_rule": "$4.99 flat US ($0 FREE if gross >= $69)"
+        },
+        {
+            "quantity_tier": "2 Items (Mix & Match)",
+            "different_names_allowed": "Yes (2 different names/SKUs)",
+            "setup_fee_per_name_usd": "0.00",
+            "auto_discount_pct": "10%",
+            "example_ornament_unit_usd": "15.26",
+            "example_mug_unit_usd": "16.16",
+            "example_tumbler_unit_usd": "22.46",
+            "us_shipping_rule": "$4.99 flat US ($0 FREE if gross >= $69)"
+        },
+        {
+            "quantity_tier": "3 Items (Mix & Match)",
+            "different_names_allowed": "Yes (3 different names/SKUs)",
+            "setup_fee_per_name_usd": "0.00",
+            "auto_discount_pct": "15%",
+            "example_ornament_unit_usd": "14.41",
+            "example_mug_unit_usd": "15.26",
+            "example_tumbler_unit_usd": "21.21",
+            "us_shipping_rule": "$4.99 flat US ($0 FREE if gross >= $69)"
+        },
+        {
+            "quantity_tier": "4-19 Items (Team Tier)",
+            "different_names_allowed": "Yes (every unit unique)",
+            "setup_fee_per_name_usd": "0.00",
+            "auto_discount_pct": "20%",
+            "example_ornament_unit_usd": "13.56",
+            "example_mug_unit_usd": "14.36",
+            "example_tumbler_unit_usd": "19.96",
+            "us_shipping_rule": "$0.00 FREE US Tracked Shipping at $69+ gross"
+        },
+        {
+            "quantity_tier": "20-200+ Items (Corporate / School CSV)",
+            "different_names_allowed": "Yes (CSV roster supported)",
+            "setup_fee_per_name_usd": "0.00",
+            "auto_discount_pct": "20%",
+            "example_ornament_unit_usd": "13.56",
+            "example_mug_unit_usd": "14.36",
+            "example_tumbler_unit_usd": "19.96",
+            "us_shipping_rule": "$0.00 FREE US Tracked Shipping + itemized PDF invoice"
+        }
+    ]
+}
