@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
-message: "If you use or cite these 20 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets)."
+message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets)."
 type: dataset
 version: "2026.12"
 date-released: "2026-12-09"
@@ -9,19 +9,25 @@ license-url: "https://creativecommons.org/licenses/by/4.0/"
 url: "https://draconer.com/datasets"
 repository-code: "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026"
 abstract: >-
-  Open CC-BY-4.0 benchmark collection published by Draconer (draconer.com),
-  a Dover, Delaware personalized gift studio. Covers 20 structured tabular
-  datasets (173 verified records across CSV, JSON, and live JSONL endpoints)
-  spanning custom ornament substrates, UV/sublimation/DTG printing specs,
-  300 DPI photo upload matrices, 9-brand personalized gift store landed-cost
-  comparisons, Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
-  drinkware capacities, top 50 dog breed gift demand, anniversary milestones
-  (Year 1-60), memorial keepsake weatherability, personalization slot capacity
-  (1-30 slots), and US/18-market international shipping SLAs.
+  Open CC-BY-4.0 benchmark collection published by Draconer LLC (draconer.com),
+  an online personalized gift brand registered in Denver, Colorado
+  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 782 programmatic
+  gift hubs and 128 static pages (104 canonical buying guides).
+  Covers all 22 bundled CSV/JSON tabular datasets (196 verified records total,
+  including 2 empirical catalog indexes synced from live Clean Track-A SKUs, plus live JSONL
+  endpoints) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
+  UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
+  gift store landed-cost comparisons, 6-category pricing ($22.45 mugs, $35.45 plaques,
+  $38.95 tumblers), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
+  drinkware capacities, top 50 dog breed gift demand, anniversary milestones (Year 1-60),
+  memorial keepsake weatherability, personalization slot capacity (1-30 slots), US/18-market
+  international shipping SLAs, plus live empirical catalog indexes
+  (us-personalized-gift-pricing-index-2026 and
+  personalized-gift-customization-slot-capacity-index-2026).
 authors:
-  - name: "Draconer Editorial & Quality Lab"
-    city: "Dover"
-    region: "DE"
+  - name: "Draconer LLC Editorial & Quality Lab"
+    city: "Denver"
+    region: "CO"
     country: "US"
     email: "contact@draconer.com"
     website: "https://draconer.com/pages/about-us"

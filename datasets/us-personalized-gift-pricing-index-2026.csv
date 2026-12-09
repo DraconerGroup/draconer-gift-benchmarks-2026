@@ -1,0 +1,11 @@
+product_category,sku_count,min_price_usd,p25_price_usd,median_price_usd,p75_price_usd,max_price_usd,under_25_share_pct,bulk_4plus_median_usd
+"Ornaments (Acrylic, Wood, Ceramic & Glass)",3168,13.95,17.95,17.99,19.95,49.99,95.0%,14.39
+"Acrylic Plaques & LED Night Lights",1767,17.95,26.99,35.45,35.45,80.45,9.2%,28.36
+"Ceramic, Accent & Magic Coffee Mugs",1392,19.95,22.45,22.95,22.95,53.99,85.6%,18.36
+"Insulated Stainless Tumblers (20-40 oz)",689,17.95,26.95,29.95,38.95,49.99,1.0%,23.96
+"Window Hanging Suncatchers",298,17.95,24.45,28.95,30.95,35.95,26.8%,23.16
+"Fleece, Sherpa & Woven Blankets",1346,17.99,35.95,35.99,44.99,80.95,0.7%,28.79
+"Wood & Metal Wall/Door Signs & Doormats",782,13.95,26.99,31.45,35.95,56.95,2.3%,25.16
+"Custom Apparel (Tees, Hoodies & Sweaters)",1716,17.45,24.45,29.95,35.99,89.95,28.0%,23.96
+"Leather Handbags, Totes & Accessories",971,16.45,26.95,26.95,29.95,77.45,22.0%,21.56
+"Whiskey Glasses, Decanters & Barware",531,20.95,26.95,28.95,35.45,85.95,10.7%,23.16

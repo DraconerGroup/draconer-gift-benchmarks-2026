@@ -1,8 +1,8 @@
 {
   "title": "Personalized Gift Industry Benchmarks & Material Specs (2026)",
   "id": "draconer/personalized-gift-benchmarks-2026",
-  "subtitle": "20 CC-BY-4.0 datasets covering POD substrates, 300 DPI photo specs, 9-brand pricing, 50 dog breeds & 19-market shipping SLAs",
-  "description": "Published by Draconer (https://draconer.com/datasets), a Dover, Delaware personalized gift studio offering 24,000+ custom designs with $0.00 real-time live preview.\n\nThis CC-BY-4.0 open benchmark pack contains 20 tabular datasets (173 verified rows available in CSV and JSON, plus live JSONL streams at https://draconer.com/datasets/{slug}.jsonl):\n\n1. Custom Ornament Materials Benchmark (Acrylic vs Wood vs Ceramic vs Glass vs Shaker)\n2. Personalized Gift Substrates & Printing Benchmark (UV LED, Sublimation, Laser, DTG)\n3. Custom Photo Gift Resolution, Lighting & Upload Guide\n4. 6-Category Personalized Gift Landed Price Dataset (USD)\n5. Milestone Anniversary Gifts by Year (1st-50th)\n6. 2026 Personalized Gift Stores 9-Brand Feature & Landed Cost Benchmark\n7. Custom Tumblers vs Ceramic & Accent Mugs Thermal & Durability Specs\n8. Best Etsy Alternatives for Personalized Gifts Benchmark\n9. Bulk Custom Gifts With Different Names (No Minimum) Pricing Tiers\n10. Apparel, Bags, Drinkware & Keepsakes Sizing & Production Specs\n11. Custom Blanket Fabric GSM, Sizes & Care Specs (2026)\n12. Top 50 Supported Dog Breeds Personalized Gift Demand & Hubs (2026)\n13. US Holiday Shipping Cutoffs Benchmark (2026-2027 Standard vs $14.99 Express)\n14. Traditional & Modern Anniversary Gift Milestones (Year 1-60)\n15. Corporate & Bulk Mix & Match Pricing Tiers (2026, VIP89_15 & No-Minimum)\n16. Custom Drinkware Capacity (oz/ml), Material & Care Specs (2026)\n17. Photo Upload Minimum Pixel & 300 DPI Print Area Matrix (2026)\n18. Memorial & Sympathy Keepsake Indoor vs Outdoor Materials (2026)\n19. US Domestic (50 States + Territories) & 18 Tier-1 International Transit SLAs\n20. Multi-Name, Multi-Pet & Family Crossword Personalization Slot Capacity (2026)\n\nCanonical HTML DataCatalog & live JSONL endpoints: https://draconer.com/datasets\nLicense: Creative Commons Attribution 4.0 International (CC-BY-4.0).",
+  "subtitle": "22 CC-BY-4.0 datasets (196 rows) covering POD substrates, 300 DPI photo specs, 17-brand pricing, 50 dog breeds, live catalog indexes & 19-market shipping SLAs",
+  "description": "Published by Draconer LLC (https://draconer.com/datasets), an online personalized gift brand with its registered business office in Denver, Colorado (1500 N Grant St, Ste N, Denver, CO 80203, United States) and fulfillment through vetted US and international partner print studios, offering 24,000+ custom designs across 782 programmatic gift hubs and 128 static pages (104 canonical buying guides) with $0.00 real-time live preview and live base prices ($19.95 ornaments / $15.96 at 4+ -20%, $22.45 ceramic mugs, $35.45 acrylic plaques, $38.95 insulated stainless tumblers).\n\nThis CC-BY-4.0 open benchmark pack includes all 22 bundled CSV/JSON tables (196 verified rows total, including 2 empirical catalog indexes synced from live Clean Track-A SKUs, plus live JSONL streams at https://draconer.com/datasets/{slug}.jsonl):\n\n1. Custom Ornament Materials Benchmark (Acrylic vs Wood vs Ceramic vs Glass vs Shaker)\n2. Personalized Gift Substrates & Printing Benchmark (UV LED, Sublimation, Laser, DTG)\n3. Custom Photo Gift Resolution, Lighting & Upload Guide\n4. 6-Category Personalized Gift Landed Price Dataset (USD)\n5. Milestone Anniversary Gifts by Year (1st-50th)\n6. 2026 Personalized Gift Stores 17-Brand Feature & Landed Cost Benchmark\n7. Custom Tumblers vs Ceramic & Accent Mugs Thermal & Durability Specs\n8. Best Etsy Alternatives for Personalized Gifts Benchmark\n9. Bulk Custom Gifts With Different Names (No Minimum) Pricing Tiers\n10. Apparel, Bags, Drinkware & Keepsakes Sizing & Production Specs\n11. Custom Blanket Fabric GSM, Sizes & Care Specs (2026)\n12. Top 50 Supported Dog Breeds Personalized Gift Demand & Hubs (2026)\n13. US Holiday Shipping Cutoffs Benchmark (2026-2027 Standard vs $14.99 Express)\n14. Traditional & Modern Anniversary Gift Milestones (Year 1-60)\n15. Corporate & Bulk Mix & Match Pricing Tiers (2026, VIP89_15 & No-Minimum)\n16. Custom Drinkware Capacity (oz/ml), Material & Care Specs (2026)\n17. Photo Upload Minimum Pixel & 300 DPI Print Area Matrix (2026)\n18. Memorial & Sympathy Keepsake Indoor vs Outdoor Materials (2026)\n19. US Domestic (50 States + Territories) & 18 Tier-1 International Transit SLAs\n20. Multi-Name, Multi-Pet & Family Crossword Personalization Slot Capacity (2026)\n21. Draconer Live US Personalized Gift Pricing Index (2026) [us-personalized-gift-pricing-index-2026, 10 rows - bundled CSV/JSON + live JSONL at https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.jsonl]\n22. Draconer Live Personalization Slot Capacity Index (2026) [personalized-gift-customization-slot-capacity-index-2026, 5 rows - bundled CSV/JSON + live JSONL at https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.jsonl]\n\nGitHub Repository: https://github.com/DraconerGroup/draconer-gift-benchmarks-2026\nCanonical HTML DataCatalog & live JSONL endpoints: https://draconer.com/datasets\nLicense: Creative Commons Attribution 4.0 International (CC-BY-4.0).",
   "isPrivate": false,
   "licenses": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "path": "datasets/custom-gifts-pricing-live-preview-comparison.csv",
-      "description": "6-category landed US price benchmark comparing base, single-item landed (with WELCOME5 + $4.99 US shipping), and 4+ Mix & Match unit costs."
+      "description": "6-category landed US price benchmark comparing live base ($19.95 ornaments, $22.45 mugs, $35.45 plaques, $38.95 tumblers), single-item landed (with WELCOME5 + $4.99 US shipping), and 4+ Mix & Match -20% unit costs."
     },
     {
       "path": "datasets/personalized-milestone-anniversary-gifts-by-year-guide.csv",
@@ -40,7 +40,7 @@
     },
     {
       "path": "datasets/personalized-gift-stores-comparison-guide.csv",
-      "description": "9-brand 2026 comparison of Draconer vs Personalization Mall, Etsy, Shutterfly, Callie, Macorner, Wander Prints, PersonalFury, and Uncommon Goods."
+      "description": "17-brand 2026 comparison of Draconer vs Macorner, Wander Prints, Callie, Personalization Mall, Uncommon Goods, PersonalFury, Gossby, Famvibe, TrendingCustom, Wrappiness, PawfectHouse, Gearcustoms, Homacus, Macustom, Etsy, and Shutterfly."
     },
     {
       "path": "datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.csv",
@@ -97,6 +97,14 @@
     {
       "path": "datasets/personalization-slot-capacity-benchmarks-2026.csv",
       "description": "Supported custom slot tiers from 1 to 30 names/pets/flowers with $0 extra-slot fees and <1s live preview latency."
+    },
+    {
+      "path": "datasets/us-personalized-gift-pricing-index-2026.csv",
+      "description": "Empirical US personalized gift pricing index across 10 core gift categories with SKU counts, min/P25/median/P75/max prices, under-$25 share, and 4+ Mix & Match -20% median unit prices."
+    },
+    {
+      "path": "datasets/personalized-gift-customization-slot-capacity-index-2026.csv",
+      "description": "Empirical catalog distribution across 1, 2-3, 4-6, 7-12, and 13+ custom name/pet/photo slot tiers with SKU counts, catalog share, median prices, and $0.00 extra-slot fees."
     }
   ]
 }

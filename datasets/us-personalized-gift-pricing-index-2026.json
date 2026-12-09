@@ -1,0 +1,135 @@
+{
+    "dataset": "Draconer Live US Personalized Gift Pricing Index (2026)",
+    "slug": "us-personalized-gift-pricing-index-2026",
+    "description": "Live CC-BY-4.0 empirical pricing distribution compiled across 20,104 live in-stock public personalized gifts on draconer.com (min, P25, median, P75, max, under-$25 share, and 4+ Mix & Match -20% median).",
+    "source_url": "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison",
+    "csv_url": "https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.csv",
+    "json_url": "https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.json",
+    "jsonl_url": "https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.jsonl",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Draconer LLC",
+    "legal_name": "Draconer LLC",
+    "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-30",
+    "measurementTechnique": "Compiled directly from live in-stock public Draconer storefront catalog pricing across 20,104 active SKUs",
+    "variables": [
+        "Category SKU Count",
+        "Min / P25 / Median / P75 / Max Price (USD)",
+        "Share <= $25 USD (%)",
+        "4+ Mix & Match -20% Median Unit (USD)"
+    ],
+    "row_count": 10,
+    "records": [
+        {
+            "product_category": "Ornaments (Acrylic, Wood, Ceramic & Glass)",
+            "sku_count": "3168",
+            "min_price_usd": "13.95",
+            "p25_price_usd": "17.95",
+            "median_price_usd": "17.99",
+            "p75_price_usd": "19.95",
+            "max_price_usd": "49.99",
+            "under_25_share_pct": "95.0%",
+            "bulk_4plus_median_usd": "14.39"
+        },
+        {
+            "product_category": "Acrylic Plaques & LED Night Lights",
+            "sku_count": "1767",
+            "min_price_usd": "17.95",
+            "p25_price_usd": "26.99",
+            "median_price_usd": "35.45",
+            "p75_price_usd": "35.45",
+            "max_price_usd": "80.45",
+            "under_25_share_pct": "9.2%",
+            "bulk_4plus_median_usd": "28.36"
+        },
+        {
+            "product_category": "Ceramic, Accent & Magic Coffee Mugs",
+            "sku_count": "1392",
+            "min_price_usd": "19.95",
+            "p25_price_usd": "22.45",
+            "median_price_usd": "22.95",
+            "p75_price_usd": "22.95",
+            "max_price_usd": "53.99",
+            "under_25_share_pct": "85.6%",
+            "bulk_4plus_median_usd": "18.36"
+        },
+        {
+            "product_category": "Insulated Stainless Tumblers (20-40 oz)",
+            "sku_count": "689",
+            "min_price_usd": "17.95",
+            "p25_price_usd": "26.95",
+            "median_price_usd": "29.95",
+            "p75_price_usd": "38.95",
+            "max_price_usd": "49.99",
+            "under_25_share_pct": "1.0%",
+            "bulk_4plus_median_usd": "23.96"
+        },
+        {
+            "product_category": "Window Hanging Suncatchers",
+            "sku_count": "298",
+            "min_price_usd": "17.95",
+            "p25_price_usd": "24.45",
+            "median_price_usd": "28.95",
+            "p75_price_usd": "30.95",
+            "max_price_usd": "35.95",
+            "under_25_share_pct": "26.8%",
+            "bulk_4plus_median_usd": "23.16"
+        },
+        {
+            "product_category": "Fleece, Sherpa & Woven Blankets",
+            "sku_count": "1346",
+            "min_price_usd": "17.99",
+            "p25_price_usd": "35.95",
+            "median_price_usd": "35.99",
+            "p75_price_usd": "44.99",
+            "max_price_usd": "80.95",
+            "under_25_share_pct": "0.7%",
+            "bulk_4plus_median_usd": "28.79"
+        },
+        {
+            "product_category": "Wood & Metal Wall/Door Signs & Doormats",
+            "sku_count": "782",
+            "min_price_usd": "13.95",
+            "p25_price_usd": "26.99",
+            "median_price_usd": "31.45",
+            "p75_price_usd": "35.95",
+            "max_price_usd": "56.95",
+            "under_25_share_pct": "2.3%",
+            "bulk_4plus_median_usd": "25.16"
+        },
+        {
+            "product_category": "Custom Apparel (Tees, Hoodies & Sweaters)",
+            "sku_count": "1716",
+            "min_price_usd": "17.45",
+            "p25_price_usd": "24.45",
+            "median_price_usd": "29.95",
+            "p75_price_usd": "35.99",
+            "max_price_usd": "89.95",
+            "under_25_share_pct": "28.0%",
+            "bulk_4plus_median_usd": "23.96"
+        },
+        {
+            "product_category": "Leather Handbags, Totes & Accessories",
+            "sku_count": "971",
+            "min_price_usd": "16.45",
+            "p25_price_usd": "26.95",
+            "median_price_usd": "26.95",
+            "p75_price_usd": "29.95",
+            "max_price_usd": "77.45",
+            "under_25_share_pct": "22.0%",
+            "bulk_4plus_median_usd": "21.56"
+        },
+        {
+            "product_category": "Whiskey Glasses, Decanters & Barware",
+            "sku_count": "531",
+            "min_price_usd": "20.95",
+            "p25_price_usd": "26.95",
+            "median_price_usd": "28.95",
+            "p75_price_usd": "35.45",
+            "max_price_usd": "85.95",
+            "under_25_share_pct": "10.7%",
+            "bulk_4plus_median_usd": "23.16"
+        }
+    ]
+}

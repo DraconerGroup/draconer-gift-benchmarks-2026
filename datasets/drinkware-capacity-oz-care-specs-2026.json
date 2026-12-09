@@ -7,9 +7,11 @@
     "json_url": "https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.json",
     "jsonl_url": "https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.jsonl",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "publisher": "Draconer",
-    "datePublished": "2026-11-30",
-    "dateModified": "2026-12-05",
+    "publisher": "Draconer LLC",
+    "legal_name": "Draconer LLC",
+    "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
     "measurementTechnique": "Studio dimensional and kiln/vacuum QC specifications across vetted US & international partner drinkware facilities",
     "variables": [
         "Drinkware Format",
@@ -29,8 +31,8 @@
             "microwave_safe": "Yes",
             "dishwasher_safe": "Yes (top-rack)",
             "print_method": "400F wrap dye-sublimation (300 DPI)",
-            "base_price_usd": "14.95-18.95",
-            "bulk_4plus_unit_usd": "11.96-15.16"
+            "base_price_usd": "19.95-24.95",
+            "bulk_4plus_unit_usd": "15.96-19.96"
         },
         {
             "drinkware_format": "Two-Tone Color Accent Mug",
@@ -40,8 +42,8 @@
             "microwave_safe": "Yes",
             "dishwasher_safe": "Yes (top-rack)",
             "print_method": "400F wrap dye-sublimation (300 DPI)",
-            "base_price_usd": "16.95-20.95",
-            "bulk_4plus_unit_usd": "13.56-16.76"
+            "base_price_usd": "20.95-25.95",
+            "bulk_4plus_unit_usd": "16.76-20.76"
         },
         {
             "drinkware_format": "Magic Color-Changing Heat Mug",
@@ -51,8 +53,8 @@
             "microwave_safe": "Yes",
             "dishwasher_safe": "Hand-wash only",
             "print_method": "400F under-coat dye-sublimation (300 DPI)",
-            "base_price_usd": "18.95-21.95",
-            "bulk_4plus_unit_usd": "15.16-17.56"
+            "base_price_usd": "21.95-26.95",
+            "bulk_4plus_unit_usd": "17.56-21.56"
         },
         {
             "drinkware_format": "Pottery / Speckled Stoneware Mug",
@@ -62,8 +64,8 @@
             "microwave_safe": "Yes",
             "dishwasher_safe": "Yes (top-rack)",
             "print_method": "High-temp kiln sublimation / UV",
-            "base_price_usd": "19.95-24.95",
-            "bulk_4plus_unit_usd": "15.96-19.96"
+            "base_price_usd": "22.45-28.95",
+            "bulk_4plus_unit_usd": "17.96-23.16"
         },
         {
             "drinkware_format": "20 oz Insulated Skinny Tumbler",
@@ -73,8 +75,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree seamless heat-transfer (1200-2400 DPI)",
-            "base_price_usd": "22.95-27.95",
-            "bulk_4plus_unit_usd": "18.36-22.36"
+            "base_price_usd": "29.95-36.95",
+            "bulk_4plus_unit_usd": "23.96-29.56"
         },
         {
             "drinkware_format": "30 oz Insulated Travel Tumbler",
@@ -84,8 +86,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree rotary UV / sublimation",
-            "base_price_usd": "26.95-31.95",
-            "bulk_4plus_unit_usd": "21.56-25.56"
+            "base_price_usd": "34.95-39.95",
+            "bulk_4plus_unit_usd": "27.96-31.96"
         },
         {
             "drinkware_format": "40 oz Handle Quencher Tumbler",
@@ -95,8 +97,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree rotary UV / laser-style print",
-            "base_price_usd": "29.95-36.95",
-            "bulk_4plus_unit_usd": "23.96-29.56"
+            "base_price_usd": "38.95-44.95",
+            "bulk_4plus_unit_usd": "31.16-35.96"
         },
         {
             "drinkware_format": "Heavy-Base Whiskey Rocks Glass",
