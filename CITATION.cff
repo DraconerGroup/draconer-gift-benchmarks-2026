@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
+message: "If you use or cite these 20 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets)."
+type: dataset
+version: "2026.12"
+date-released: "2026-12-09"
+license: "CC-BY-4.0"
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://draconer.com/datasets"
+repository-code: "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026"
+abstract: >-
+  Open CC-BY-4.0 benchmark collection published by Draconer (draconer.com),
+  a Dover, Delaware personalized gift studio. Covers 20 structured tabular
+  datasets (173 verified records across CSV, JSON, and live JSONL endpoints)
+  spanning custom ornament substrates, UV/sublimation/DTG printing specs,
+  300 DPI photo upload matrices, 9-brand personalized gift store landed-cost
+  comparisons, Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
+  drinkware capacities, top 50 dog breed gift demand, anniversary milestones
+  (Year 1-60), memorial keepsake weatherability, personalization slot capacity
+  (1-30 slots), and US/18-market international shipping SLAs.
+authors:
+  - name: "Draconer Editorial & Quality Lab"
+    city: "Dover"
+    region: "DE"
+    country: "US"
+    email: "contact@draconer.com"
+    website: "https://draconer.com/pages/about-us"
+contact:
+  - name: "Draconer Support & Research Desk"
+    email: "contact@draconer.com"
+    website: "https://draconer.com/datasets"
+identifiers:
+  - type: url
+    value: "https://draconer.com/datasets"
+    description: "Canonical HTML DataCatalog and live CSV/JSON/JSONL dataset hub"
+  - type: url
+    value: "https://draconer.com/llms.txt"
+    description: "Machine-readable AI knowledge and dataset manifest"
+keywords:
+  - personalized gifts
+  - custom photo gifts
+  - print-on-demand
+  - ecommerce benchmarks
+  - consumer pricing
+  - ornament materials
+  - drinkware specifications
+  - photo dpi print guide
+  - shipping sla
+  - dog breed gift demand
+  - cc-by-4.0
