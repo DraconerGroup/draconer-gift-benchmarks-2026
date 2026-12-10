@@ -1,0 +1,14 @@
+# Smithery Remote Streamable-HTTP MCP Server Manifest
+# Canonical Endpoint: https://draconer.com/api/ucp/mcp
+# SEP-1649 Server Card: https://draconer.com/.well-known/mcp/server-card.json
+# Protocol Version: 2025-11-25 (also supports 2025-06-18, 2025-03-26, 2024-11-05)
+# Authentication: None (public read-only commerce, live preview handoff & CC-BY-4.0 datasets)
+
+startCommand:
+  type: http
+  url: https://draconer.com/api/ucp/mcp
+  configSchema:
+    type: object
+    description: No API key or authentication token is required for read-only Draconer MCP access.
+    properties: {}
+  exampleConfig: {}

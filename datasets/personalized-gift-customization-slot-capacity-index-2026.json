@@ -1,7 +1,7 @@
 {
     "dataset": "Draconer Live Personalization Slot Capacity Index (2026)",
     "slug": "personalized-gift-customization-slot-capacity-index-2026",
-    "description": "Live CC-BY-4.0 distribution of personalization slot capacities (1, 2-3, 4-6, 7-12, 13+ custom names/pets/photos) across 20,104 public Draconer SKUs with $0.00 extra-slot fees.",
+    "description": "Live CC-BY-4.0 distribution of personalization slot capacities (1, 2-3, 4-6, 7-12, 13+ custom names/pets/photos) across 22,167 public Draconer SKUs with $0.00 extra-slot fees.",
     "source_url": "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide",
     "csv_url": "https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
@@ -25,8 +25,8 @@
         {
             "slot_tier": "1",
             "tier_description": "1 Slot (Solo Name / Photo)",
-            "sku_count": "14777",
-            "catalog_share_pct": "73.5%",
+            "sku_count": "15928",
+            "catalog_share_pct": "71.9%",
             "median_price_usd": "26.95",
             "extra_slot_fee_usd": "0.00",
             "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Custom Apparel (Tees, Hoodies & Sweaters); Acrylic Plaques & LED Night Lights"
@@ -34,36 +34,36 @@
         {
             "slot_tier": "2-3",
             "tier_description": "2-3 Slots (Couple / Small Trio)",
-            "sku_count": "2672",
+            "sku_count": "2950",
             "catalog_share_pct": "13.3%",
             "median_price_usd": "26.95",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Ceramic, Accent & Magic Coffee Mugs"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Custom Apparel (Tees, Hoodies & Sweaters)"
         },
         {
             "slot_tier": "4-6",
             "tier_description": "4-6 Slots (Family / Multi-Pet)",
-            "sku_count": "2149",
-            "catalog_share_pct": "10.7%",
-            "median_price_usd": "26.95",
+            "sku_count": "2743",
+            "catalog_share_pct": "12.4%",
+            "median_price_usd": "23.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Ceramic, Accent & Magic Coffee Mugs"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Leather Handbags, Totes & Accessories"
         },
         {
             "slot_tier": "7-12",
             "tier_description": "7-12 Slots (Grandma Garden / Extended Family)",
-            "sku_count": "406",
-            "catalog_share_pct": "2.0%",
-            "median_price_usd": "25.70",
+            "sku_count": "466",
+            "catalog_share_pct": "2.1%",
+            "median_price_usd": "24.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Fleece, Sherpa & Woven Blankets; Acrylic Plaques & LED Night Lights"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Fleece, Sherpa & Woven Blankets"
         },
         {
             "slot_tier": "13+",
             "tier_description": "13+ Slots (Large Crossword / Class Roster)",
-            "sku_count": "100",
-            "catalog_share_pct": "0.5%",
-            "median_price_usd": "25.95",
+            "sku_count": "80",
+            "catalog_share_pct": "0.4%",
+            "median_price_usd": "26.95",
             "extra_slot_fee_usd": "0.00",
             "top_categories": "Wood & Metal Wall/Door Signs & Doormats; Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights"
         }

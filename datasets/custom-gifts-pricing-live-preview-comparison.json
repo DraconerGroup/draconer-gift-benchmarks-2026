@@ -1,7 +1,7 @@
 {
     "dataset": "Draconer 6-Category Personalized Gift Landed Price Dataset (USD)",
     "slug": "custom-gifts-pricing-live-preview-comparison",
-    "description": "Open CC-BY-4.0 landed-cost benchmark comparing single-unit and 4+ Mix & Match bundle unit pricing (with $0 personalization fee and $69+ Free US Shipping) across 6 core custom gift categories.",
+    "description": "Open CC-BY-4.0 landed-cost benchmark comparing single-unit (with 5% WELCOME5 first-order code + $4.99 US ship) and 4+ Mix & Match bundle unit pricing ($0 personalization fee and $69+ Free US Shipping) across 6 core custom gift categories.",
     "source_url": "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison",
     "csv_url": "https://draconer.com/datasets/custom-gifts-pricing-live-preview-comparison.csv",
     "json_url": "https://draconer.com/datasets/custom-gifts-pricing-live-preview-comparison.json",
@@ -11,11 +11,11 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-30",
-    "measurementTechnique": "Live storefront SKU price audit across 20,000+ public Draconer products with tier-pricing verification and vetted US & international partner print studio SLAs",
+    "dateModified": "2026-12-09",
+    "measurementTechnique": "Live storefront SKU price audit across 22,500+ public Draconer products with tier-pricing verification and vetted US & international partner print studio SLAs",
     "variables": [
         "Base Unit Price (USD)",
-        "1-Item Landed Price (USD)",
+        "1-Item Landed Price w/ WELCOME5 (USD)",
         "4+ Mix & Match Unit Price (USD)",
         "Personalization Fee ($0)",
         "Live Preview Latency (s)",
@@ -75,10 +75,10 @@
         },
         {
             "gift_category": "Structured Custom PU Leather Handbags",
-            "base_price_usd": "44.95",
+            "base_price_usd": "35.95",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "47.69",
-            "bulk_4plus_unit_price_usd": "35.96",
+            "single_item_landed_us_usd": "39.14",
+            "bulk_4plus_unit_price_usd": "28.76",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "3-4"

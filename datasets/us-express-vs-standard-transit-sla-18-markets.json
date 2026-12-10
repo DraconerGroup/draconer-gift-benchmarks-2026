@@ -1,7 +1,7 @@
 {
-    "dataset": "Draconer US Domestic (50 States + Territories) & 18 Tier-1 International Transit SLA Dataset",
+    "dataset": "Draconer US Domestic (50 States + Territories) & 19 Tier-1 International Transit SLA Dataset",
     "slug": "us-express-vs-standard-transit-sla-18-markets",
-    "description": "Open CC-BY-4.0 global shipping benchmark detailing Standard ($4.99 US / $6.99 Intl; FREE $69+ gross) and Express ($14.99 flat US; $14.99 / $9.99 VIP Intl) transit SLAs across the US 50 states, PR/VI/GU/AS/MP, and 18 Tier-1 international markets.",
+    "description": "Open CC-BY-4.0 global shipping benchmark detailing Standard ($4.99 US / $6.99 Intl; FREE $69+ gross) and Express ($14.99 flat US; $14.99 / $9.99 VIP Intl) transit SLAs across the US 50 states, PR/VI/GU/AS/MP, and 19 Tier-1 international markets (20 markets total including US).",
     "source_url": "https://draconer.com/pages/shipping-policy",
     "csv_url": "https://draconer.com/datasets/us-express-vs-standard-transit-sla-18-markets.csv",
     "json_url": "https://draconer.com/datasets/us-express-vs-standard-transit-sla-18-markets.json",
@@ -12,7 +12,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-09",
     "dateModified": "2026-11-15",
-    "measurementTechnique": "Direct parity against Drv_Shipping_Tax_Terms rate engine and Schema.org OfferShippingDetails across all 19 supported shipping markets",
+    "measurementTechnique": "Direct parity against Drv_Shipping_Tax_Terms rate engine and Schema.org OfferShippingDetails across all 20 supported shipping markets",
     "variables": [
         "Destination Market & ISO Codes",
         "Standard Rate & Free Threshold (USD)",
@@ -24,26 +24,26 @@
     "row_count": 7,
     "records": [
         {
-            "market_region": "United States (50 States + DC)",
+            "market_region": "United States (Contiguous 48 States + DC)",
             "iso_codes": "US",
             "std_rate_usd": "4.99",
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "14.99",
-            "std_transit_days": "4-6 (7-10 sewn/bags)",
-            "express_transit_days": "2-4 (4-6 sewn/bags)",
-            "incoterm_and_carriers": "Domestic US | USPS, UPS, FedEx, DHL eCommerce"
+            "std_transit_days": "4-6 (6-11 plaques/sewn/bags; +1-2d Q4 peak)",
+            "express_transit_days": "2-3 (3-6 plaques/sewn/bags)",
+            "incoterm_and_carriers": "Domestic US | USPS Ground Advantage / Priority, UPS, FedEx"
         },
         {
-            "market_region": "US Domestic Territories (Puerto Rico, USVI, Guam, AS, MP)",
-            "iso_codes": "PR, VI, GU, AS, MP",
+            "market_region": "Alaska, Hawaii & US Territories (AK, HI, PR, VI, GU, AS, MP)",
+            "iso_codes": "AK, HI, PR, VI, GU, AS, MP",
             "std_rate_usd": "4.99",
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "14.99",
-            "std_transit_days": "5-8",
-            "express_transit_days": "3-5",
-            "incoterm_and_carriers": "Domestic USPS Priority / Ground Advantage"
+            "std_transit_days": "8-11 surface (9-13 sewn/bags)",
+            "express_transit_days": "3-4 air (4-7 sewn/bags)",
+            "incoterm_and_carriers": "USPS Ground Advantage (Surface) / USPS Priority Mail (Express Air)"
         },
         {
             "market_region": "Canada",
@@ -52,8 +52,8 @@
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "9.99",
-            "std_transit_days": "6-9",
-            "express_transit_days": "3-5",
+            "std_transit_days": "6-10 (7-12 sewn/bags)",
+            "express_transit_days": "3-4 (4-7 sewn/bags)",
             "incoterm_and_carriers": "DDU | Canada Post Expedited, UniUni, DHL"
         },
         {
@@ -63,20 +63,20 @@
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "9.99",
-            "std_transit_days": "6-9",
-            "express_transit_days": "3-5",
+            "std_transit_days": "6-10 (7-12 sewn/bags)",
+            "express_transit_days": "3-4 (4-7 sewn/bags)",
             "incoterm_and_carriers": "DDU | Royal Mail Tracked 48/24, Evri, DPD UK"
         },
         {
-            "market_region": "Western & Central Europe (DE, FR, IT, ES, PT, NL, BE, AT, CH, IE)",
-            "iso_codes": "DE, FR, IT, ES, PT, NL, BE, AT, CH, IE",
+            "market_region": "Western & Central Europe (DE, FR, IT, ES, PT, NL, BE, AT, CH, IE, PL)",
+            "iso_codes": "DE, FR, IT, ES, PT, NL, BE, AT, CH, IE, PL",
             "std_rate_usd": "6.99",
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "9.99",
-            "std_transit_days": "7-10",
-            "express_transit_days": "3-5",
-            "incoterm_and_carriers": "DDU | DHL Paket, La Poste, PostNL, Correos, An Post"
+            "std_transit_days": "7-11 (8-12 sewn/bags)",
+            "express_transit_days": "3-5 (4-7 sewn/bags)",
+            "incoterm_and_carriers": "DDU | DHL Paket, La Poste, PostNL, Correos, An Post, Poczta Polska"
         },
         {
             "market_region": "Nordics (SE, NO, DK, FI)",
@@ -85,8 +85,8 @@
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "9.99",
-            "std_transit_days": "7-10",
-            "express_transit_days": "3-5",
+            "std_transit_days": "7-11 (8-12 sewn/bags)",
+            "express_transit_days": "3-5 (4-7 sewn/bags)",
             "incoterm_and_carriers": "DDU | PostNord, Bring, Posti"
         },
         {
@@ -96,8 +96,8 @@
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99",
             "express_vip_69plus_usd": "9.99",
-            "std_transit_days": "7-10",
-            "express_transit_days": "3-5",
+            "std_transit_days": "7-11 (8-12 sewn/bags)",
+            "express_transit_days": "3-5 (4-7 sewn/bags)",
             "incoterm_and_carriers": "DDU | Australia Post eParcel, StarTrack, NZ Post"
         }
     ]

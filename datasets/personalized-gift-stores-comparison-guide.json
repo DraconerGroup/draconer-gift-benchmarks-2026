@@ -11,7 +11,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-27",
-    "dateModified": "2026-12-02",
+    "dateModified": "2026-12-10",
     "measurementTechnique": "Verified 2026 structured checkout, shipping-cart, and customizer audit across 16 named personalized gift retailers and Draconer partner-studio fulfillment policies",
     "variables": [
         "Real-Time Live Preview & AI Art",
@@ -31,7 +31,8 @@
             "us_shipping_4_items_usd": "0.00 FREE at $69+ gross ($4.99 flat under $69)",
             "checkout_addons_membership": "$0.00 pre-checked add-ons; $0 membership required",
             "typo_edit_cancel_window": "2-hour self-service online edit & cancel (/pages/track-order)",
-            "turnaround_and_defect_policy": "2-3d US crafting (3-4d sewn); 30-day $0-return free replacement/refund"
+            "turnaround_and_defect_policy": "2-3d US crafting (3-4d sewn); 30-day $0-return free replacement/refund",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item $23.94 ($19.95 w/ WELCOME5 + $4.99) | 4-item $63.84 ($15.96/ea, $0 ship)"
         },
         {
             "brand": "Macorner",
@@ -41,7 +42,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$4.95+ upsold shipping protection at checkout",
             "typo_edit_cancel_window": "2-hour email-only support edit ticket",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$30.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$111.76"
         },
         {
             "brand": "Wander Prints",
@@ -51,7 +53,8 @@
             "us_shipping_4_items_usd": "11.96-14.96 stacked per-item ($5.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection upsell",
             "typo_edit_cancel_window": "0-hour cancel lock (immediate production lock policy)",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect claim via email"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect claim via email",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$29.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$110.76"
         },
         {
             "brand": "Callie",
@@ -61,7 +64,8 @@
             "us_shipping_4_items_usd": "6.95 standard under $79 (0.00 at $79+); express/rush extra",
             "checkout_addons_membership": "Optional $3.95-$5.95 gift box / rush protection add-ons",
             "typo_edit_cancel_window": "Email/support ticket modification request",
-            "turnaround_and_defect_policy": "10-18d international shipping window; 30-day defect claim"
+            "turnaround_and_defect_policy": "10-18d international shipping window; 30-day defect claim",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$26.90-$32.90 ($19.95-$25.95 + $6.95) | 4-item ~$79.80-$103.80"
         },
         {
             "brand": "Personalization Mall",
@@ -71,7 +75,8 @@
             "us_shipping_4_items_usd": "12.99-20.99 sliding order-value US shipping",
             "checkout_addons_membership": "$19.99-$29.99/yr Celebrations Passport required for free shipping",
             "typo_edit_cancel_window": "0-minute automated edit/cancel lock once submitted",
-            "turnaround_and_defect_policy": "2-5d US crafting; damaged/error replacement via support"
+            "turnaround_and_defect_policy": "2-5d US crafting; damaged/error replacement via support",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$29.98-$34.98 ($19.99-$24.99 + $9.99) | 4-item ~$95.95-$115.95"
         },
         {
             "brand": "Uncommon Goods",
@@ -81,7 +86,8 @@
             "us_shipping_4_items_usd": "9.95-17.95+ tiered order-value shipping",
             "checkout_addons_membership": "$19.90/yr Uncommon Perks membership required for free shipping",
             "typo_edit_cancel_window": "Limited window on custom maker items; custom final-sale",
-            "turnaround_and_defect_policy": "1-2+ week artisan maker turnaround; standard return on non-custom items"
+            "turnaround_and_defect_policy": "1-2+ week artisan maker turnaround; standard return on non-custom items",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$33.95-$45.95 ($28-$40 + ship) | 4-item ~$125.95-$177.95"
         },
         {
             "brand": "PersonalFury",
@@ -91,7 +97,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$6.95 pre-checked/upsold shipping protection & priority fees",
             "typo_edit_cancel_window": "Email/ticket-only modification request",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$26.94-$31.94 ($19.95-$24.95 + ship) | 4-item ~$91.76-$115.76"
         },
         {
             "brand": "Gossby",
@@ -101,7 +108,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 stacked per-item ($5.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional priority/shipping protection upsells",
             "typo_edit_cancel_window": "Email support ticket modification request",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$30.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$111.76"
         },
         {
             "brand": "Famvibe",
@@ -111,7 +119,8 @@
             "us_shipping_4_items_usd": "11.96-16.96 tiered per-item ($5.99-$6.99 + $1.99-$3.49/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection / rush add-ons",
             "typo_edit_cancel_window": "Email-only support ticket modification request",
-            "turnaround_and_defect_policy": "3-7d crafting + shipping; 30-day defect claim via support"
+            "turnaround_and_defect_policy": "3-7d crafting + shipping; 30-day defect claim via support",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$26.94-$31.94 ($19.95-$24.95 + ship) | 4-item ~$91.76-$116.76"
         },
         {
             "brand": "TrendingCustom",
@@ -121,7 +130,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$5.95 upsold shipping protection & priority processing",
             "typo_edit_cancel_window": "Email/ticket modification within short post-order window",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect claim via ticket"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect claim via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$30.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$111.76"
         },
         {
             "brand": "Wrappiness",
@@ -131,7 +141,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection add-ons",
             "typo_edit_cancel_window": "Email/ticket modification request",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$30.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$111.76"
         },
         {
             "brand": "PawfectHouse",
@@ -141,7 +152,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection / tip add-ons",
             "typo_edit_cancel_window": "Email/ticket modification request (no self-service portal)",
-            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket"
+            "turnaround_and_defect_policy": "3-5d crafting + shipping; 30-day defect replacement via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$30.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$111.76"
         },
         {
             "brand": "Gearcustoms",
@@ -151,7 +163,8 @@
             "us_shipping_4_items_usd": "11.96-16.96 tiered per-item ($5.99-$6.99 + $1.99-$3.49/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection upsells",
             "typo_edit_cancel_window": "Email-only support ticket edit request",
-            "turnaround_and_defect_policy": "3-7d crafting + shipping; 30-day defect claim via ticket"
+            "turnaround_and_defect_policy": "3-7d crafting + shipping; 30-day defect claim via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$26.94-$31.94 ($19.95-$24.95 + ship) | 4-item ~$91.76-$116.76"
         },
         {
             "brand": "Homacus",
@@ -161,7 +174,8 @@
             "us_shipping_4_items_usd": "11.96-16.96 tiered per-item ($5.99-$6.99 + $1.99-$3.49/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection / priority add-ons",
             "typo_edit_cancel_window": "Email-only support ticket modification request",
-            "turnaround_and_defect_policy": "3-7d crafting + shipping; 30-day defect replacement via ticket"
+            "turnaround_and_defect_policy": "3-7d crafting + shipping; 30-day defect replacement via ticket",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$26.94-$31.94 ($19.95-$24.95 + ship) | 4-item ~$91.76-$116.76"
         },
         {
             "brand": "Macustom",
@@ -171,7 +185,8 @@
             "us_shipping_4_items_usd": "11.96-15.96 tiered per-item ($5.99-$6.99 + $1.99-$2.99/extra)",
             "checkout_addons_membership": "$2.95-$4.95 optional shipping protection upsells",
             "typo_edit_cancel_window": "Email-only support ticket modification request",
-            "turnaround_and_defect_policy": "3-6d crafting + shipping; 30-day defect claim via support"
+            "turnaround_and_defect_policy": "3-6d crafting + shipping; 30-day defect claim via support",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.94-$30.94 ($19.95-$23.95 + ship) | 4-item ~$91.76-$111.76"
         },
         {
             "brand": "Etsy (Multi-Shop)",
@@ -181,7 +196,8 @@
             "us_shipping_4_items_usd": "19.96-35.96 stacked across 4 separate seller checkouts",
             "checkout_addons_membership": "Per-shop handling/rush fees vary by seller",
             "typo_edit_cancel_window": "Depends on individual seller message turnaround",
-            "turnaround_and_defect_policy": "3-14d varying seller turnaround; shop-by-shop policy + Etsy Purchase Protection"
+            "turnaround_and_defect_policy": "3-14d varying seller turnaround; shop-by-shop policy + Etsy Purchase Protection",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$24.95-$32.90 ($18-$24 + proof/ship) | 4-item ~$99.80-$131.60"
         },
         {
             "brand": "Shutterfly",
@@ -191,7 +207,8 @@
             "us_shipping_4_items_usd": "15.99-24.99+ stacked per-item category shipping on 4 mixed gifts",
             "checkout_addons_membership": "Non-stackable promo exclusions; 18-month photo archive inactivity deletion",
             "typo_edit_cancel_window": "30-minute post-order cancel cutoff",
-            "turnaround_and_defect_policy": "3-7d printing; 100% satisfaction reprint/refund via support"
+            "turnaround_and_defect_policy": "3-7d printing; 100% satisfaction reprint/refund via support",
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$27.98-$33.98 ($19.99-$24.99 + ship) | 4-item ~$95.95-$124.95"
         }
     ]
 }
