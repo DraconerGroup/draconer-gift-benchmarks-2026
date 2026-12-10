@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.draconer/ucp-mcp",
+  "title": "Draconer Personalized Gifts & Live Preview MCP",
+  "description": "Read-only catalog, 1s live preview, Mix & Match pricing & 22 CC-BY-4.0 gift datasets (17 tools).",
+  "version": "1.4.0",
+  "websiteUrl": "https://draconer.com",
+  "icons": [
+    {
+      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
+    "source": "github",
+    "id": "1489617384"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://draconer.com/api/ucp/mcp"
+    }
+  ]
+}
