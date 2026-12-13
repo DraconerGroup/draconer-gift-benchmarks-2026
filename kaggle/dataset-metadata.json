@@ -1,8 +1,8 @@
 {
   "title": "Personalized Gift Industry Benchmarks & Material Specs (2026)",
-  "id": "draconer/personalized-gift-benchmarks-2026",
-  "subtitle": "22 CC-BY-4.0 datasets (196 rows) covering POD substrates, 300 DPI photo specs, 17-brand pricing, 50 dog breeds, live catalog indexes & 19-market shipping SLAs",
-  "description": "Published by Draconer LLC (https://draconer.com/datasets), an online personalized gift brand with its registered business office in Denver, Colorado (1500 N Grant St, Ste N, Denver, CO 80203, United States) and fulfillment through vetted US and international partner print studios, offering 24,000+ custom designs across 782 programmatic gift hubs and 128 static pages (104 canonical buying guides) with $0.00 real-time live preview and live base prices ($19.95 ornaments / $15.96 at 4+ -20%, $22.45 ceramic mugs, $35.45 acrylic plaques, $38.95 insulated stainless tumblers).\n\nThis CC-BY-4.0 open benchmark pack includes all 22 bundled CSV/JSON tables (196 verified rows total, including 2 empirical catalog indexes synced from live Clean Track-A SKUs, plus live JSONL streams at https://draconer.com/datasets/{slug}.jsonl):\n\n1. Custom Ornament Materials Benchmark (Acrylic vs Wood vs Ceramic vs Glass vs Shaker)\n2. Personalized Gift Substrates & Printing Benchmark (UV LED, Sublimation, Laser, DTG)\n3. Custom Photo Gift Resolution, Lighting & Upload Guide\n4. 6-Category Personalized Gift Landed Price Dataset (USD)\n5. Milestone Anniversary Gifts by Year (1st-50th)\n6. 2026 Personalized Gift Stores 17-Brand Feature & Landed Cost Benchmark\n7. Custom Tumblers vs Ceramic & Accent Mugs Thermal & Durability Specs\n8. Best Etsy Alternatives for Personalized Gifts Benchmark\n9. Bulk Custom Gifts With Different Names (No Minimum) Pricing Tiers\n10. Apparel, Bags, Drinkware & Keepsakes Sizing & Production Specs\n11. Custom Blanket Fabric GSM, Sizes & Care Specs (2026)\n12. Top 50 Supported Dog Breeds Personalized Gift Demand & Hubs (2026)\n13. US Holiday Shipping Cutoffs Benchmark (2026-2027 Standard vs $14.99 Express)\n14. Traditional & Modern Anniversary Gift Milestones (Year 1-60)\n15. Corporate & Bulk Mix & Match Pricing Tiers (2026, VIP89_15 & No-Minimum)\n16. Custom Drinkware Capacity (oz/ml), Material & Care Specs (2026)\n17. Photo Upload Minimum Pixel & 300 DPI Print Area Matrix (2026)\n18. Memorial & Sympathy Keepsake Indoor vs Outdoor Materials (2026)\n19. US Domestic (50 States + Territories) & 18 Tier-1 International Transit SLAs\n20. Multi-Name, Multi-Pet & Family Crossword Personalization Slot Capacity (2026)\n21. Draconer Live US Personalized Gift Pricing Index (2026) [us-personalized-gift-pricing-index-2026, 10 rows - bundled CSV/JSON + live JSONL at https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.jsonl]\n22. Draconer Live Personalization Slot Capacity Index (2026) [personalized-gift-customization-slot-capacity-index-2026, 5 rows - bundled CSV/JSON + live JSONL at https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.jsonl]\n\nGitHub Repository: https://github.com/DraconerGroup/draconer-gift-benchmarks-2026\nCanonical HTML DataCatalog & live JSONL endpoints: https://draconer.com/datasets\nLicense: Creative Commons Attribution 4.0 International (CC-BY-4.0).",
+  "id": "draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+  "subtitle": "22 CC-BY-4.0 datasets (201 rows): POD, 300 DPI, 17-brand pricing & shipping SLAs",
+  "description": "Published by Draconer LLC (https://draconer.com/datasets, Colorado SOS Entity ID #20268487639, Good Standing #19335840), an online personalized gift brand with its registered business office in Denver, Colorado (1500 N Grant St, Ste N, Denver, CO 80203, United States) and fulfillment through vetted US and international studios. The catalog spans 21,000+ custom designs (21,100+ clean Track-A SKUs, 19,900+ strict merchant-safe) across 924 programmatic gift hubs and 184 static pages (130 canonical buying guides) with $0.00 real-time live preview and verified base prices ($19.95 ornaments / $15.96 at 4+ -20%, $22.45 ceramic mugs, $35.45 acrylic plaques, $38.95 insulated stainless tumblers, $35.95 leather bags).\n\n# Contents\n\nThis CC-BY-4.0 open benchmark suite packages 22 structured tables totaling 201 verified rows (bundled as CSV, JSON, and JSONL files, with live streaming JSONL endpoints at https://draconer.com/datasets/{slug}.jsonl), including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs (19,900+ strict merchant-safe). Live catalog, pricing, shipping SLA, and dataset lookup is also available through 17 read-only MCP tools at https://draconer.com/api/ucp/mcp (Server Card: https://draconer.com/.well-known/mcp/server-card.json).\n\n1. Custom Ornament Materials Benchmark (5 rows) - Acrylic vs Wood vs Ceramic vs Glass vs Shaker\n2. Personalized Gift Substrates & Printing Benchmark (8 rows) - UV LED, Sublimation, Laser, DTG\n3. Custom Photo Gift Resolution, Lighting & Upload Guide (4 rows)\n4. 6-Category Personalized Gift Landed Price Dataset (6 rows, USD)\n5. Milestone Anniversary Gifts by Year (5 rows, 1st-50th)\n6. 2026 Personalized Gift Stores 17-Brand Feature & Landed Cost Benchmark (17 rows)\n7. Custom Tumblers vs Ceramic & Accent Mugs Thermal & Durability Specs (2 rows)\n8. Best Etsy Alternatives for Personalized Gifts Benchmark (3 rows)\n9. Bulk Custom Gifts With Different Names (No Minimum) Pricing Tiers (5 rows)\n10. Apparel, Bags, Drinkware & Keepsakes Sizing & Production Specs (6 rows)\n11. Custom Blanket Fabric GSM, Sizes & Care Specs (4 rows, 2026)\n12. Top 50 Supported Dog Breeds Personalized Gift Demand & Hubs (50 rows, 2026)\n13. US Holiday Shipping Cutoffs Benchmark (11 rows, 2026-2027 Standard vs $14.99 Express)\n14. Traditional & Modern Anniversary Gift Milestones (20 rows, Year 1-60)\n15. Corporate & Bulk Mix & Match Pricing Tiers (6 rows, 2026, VIP89_15 & No-Minimum)\n16. Custom Drinkware Capacity (oz/ml), Material & Care Specs (9 rows, 2026)\n17. Photo Upload Minimum Pixel & 300 DPI Print Area Matrix (8 rows, 2026)\n18. Memorial & Sympathy Keepsake Indoor vs Outdoor Materials (5 rows, 2026)\n19. US Domestic (50 States + Territories) & 19 Tier-1 International Transit SLAs (7 rows, 20 Markets)\n20. Multi-Name, Multi-Pet & Family Crossword Personalization Slot Capacity (5 rows, 2026)\n21. Draconer Live US Personalized Gift Pricing Index (10 rows, us-personalized-gift-pricing-index-2026)\n22. Draconer Live Personalization Slot Capacity Index (5 rows, personalized-gift-customization-slot-capacity-index-2026)\n\n# Access, Mirrors & Attribution\n\n- Canonical HTML DataCatalog & live CSV/JSON/JSONL endpoints: https://draconer.com/datasets\n- Live MCP Endpoint (17 MCP tools): https://draconer.com/api/ucp/mcp\n- MCP Server Card: https://draconer.com/.well-known/mcp/server-card.json\n- GitHub Repository: https://github.com/DraconerGroup/draconer-gift-benchmarks-2026\n- Hugging Face Hub Mirror: https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026\n- Kaggle Mirror: https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc\n- Publisher: Draconer LLC, 1500 N Grant St, Ste N, Denver, CO 80203, United States\n- License: Creative Commons Attribution 4.0 International (CC-BY-4.0)",
   "isPrivate": false,
   "licenses": [
     {
@@ -10,101 +10,1045 @@
     }
   ],
   "keywords": [
-    "ecommerce",
-    "personalized-gifts",
-    "print-on-demand",
-    "consumer-pricing",
-    "shipping-sla"
+    "business",
+    "retail and shopping",
+    "marketing",
+    "holidays and cultural events",
+    "tabular",
+    "e-commerce"
   ],
   "collaborators": [],
-  "data": [
+  "resources": [
     {
       "path": "datasets/custom-ornament-materials-comparison-guide.csv",
-      "description": "Material thickness, weight, print method, DPI, shatter resistance, care, base/4+ pricing, and turnaround across 5 custom ornament substrates."
+      "description": "Material thickness, weight, print method, DPI, shatter resistance, care, base/4+ pricing, and turnaround across 5 custom ornament substrates.",
+      "schema": {
+        "fields": [
+          {
+            "name": "material",
+            "description": "Material benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "thickness_mm",
+            "description": "Thickness mm benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "weight_oz",
+            "description": "Weight oz benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "description": "Print method benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "description": "Dpi benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "shatter_resistance",
+            "description": "Shatter resistance benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "care_instructions",
+            "description": "Care instructions benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "description": "Base price usd benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_price_usd",
+            "description": "Bulk 4plus price usd benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for custom ornament materials comparison guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/personalized-gift-materials-printing-guide.csv",
-      "description": "Substrate specs, print process, DPI, care rating, price tiers, and turnaround across 8 personalized gift categories."
+      "description": "Substrate specs, print process, DPI, care rating, price tiers, and turnaround across 8 personalized gift categories.",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "description": "Category benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          },
+          {
+            "name": "material_and_thickness",
+            "description": "Material and thickness benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "description": "Print method benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "description": "Dpi benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          },
+          {
+            "name": "care_rating",
+            "description": "Care rating benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "description": "Price tier usd benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for personalized gift materials printing guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/custom-photo-gift-resolution-lighting-upload-guide.csv",
-      "description": "Prepress minimum pixel thresholds, 300 DPI targets, lighting and crop margin guidance by substrate category."
+      "description": "Prepress minimum pixel thresholds, 300 DPI targets, lighting and crop margin guidance by substrate category.",
+      "schema": {
+        "fields": [
+          {
+            "name": "substrate_category",
+            "description": "Substrate category benchmark attribute for custom photo gift resolution lighting upload guide.",
+            "type": "string"
+          },
+          {
+            "name": "min_recommended_px",
+            "description": "Minimum acceptable customer photo resolution in pixels to prevent pixelation.",
+            "type": "string"
+          },
+          {
+            "name": "target_print_dpi",
+            "description": "Target print dpi benchmark attribute for custom photo gift resolution lighting upload guide.",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "description": "Print method benchmark attribute for custom photo gift resolution lighting upload guide.",
+            "type": "string"
+          },
+          {
+            "name": "lighting_and_crop_guidance",
+            "description": "Lighting and crop guidance benchmark attribute for custom photo gift resolution lighting upload guide.",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "description": "Price tier usd benchmark attribute for custom photo gift resolution lighting upload guide.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for custom photo gift resolution lighting upload guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/custom-gifts-pricing-live-preview-comparison.csv",
-      "description": "6-category landed US price benchmark comparing live base ($19.95 ornaments, $22.45 mugs, $35.45 plaques, $38.95 tumblers), single-item landed (with WELCOME5 + $4.99 US shipping), and 4+ Mix & Match -20% unit costs."
+      "description": "6-category landed US price benchmark comparing live base ($19.95 ornaments, $22.45 mugs, $35.45 plaques, $38.95 tumblers), single-item landed (with WELCOME5 + $4.99 US shipping), and 4+ Mix & Match -20% unit costs.",
+      "schema": {
+        "fields": [
+          {
+            "name": "gift_category",
+            "description": "Gift category benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "description": "Base price usd benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "number"
+          },
+          {
+            "name": "personalization_fee_usd",
+            "description": "Personalization fee usd benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "number"
+          },
+          {
+            "name": "single_item_landed_us_usd",
+            "description": "Single item landed us usd benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "number"
+          },
+          {
+            "name": "bulk_4plus_unit_price_usd",
+            "description": "Bulk 4plus unit price usd benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "number"
+          },
+          {
+            "name": "free_shipping_threshold_usd",
+            "description": "Free shipping threshold usd benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "number"
+          },
+          {
+            "name": "live_preview_latency_sec",
+            "description": "Live preview latency sec benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for custom gifts pricing live preview comparison.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/personalized-milestone-anniversary-gifts-by-year-guide.csv",
-      "description": "Traditional milestone anniversary materials (1st through 50th) mapped to custom substrates, print methods, and price tiers."
+      "description": "Traditional milestone anniversary materials (1st through 50th) mapped to custom substrates, print methods, and price tiers.",
+      "schema": {
+        "fields": [
+          {
+            "name": "milestone_year",
+            "description": "Milestone year benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          },
+          {
+            "name": "traditional_material",
+            "description": "Traditional material benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          },
+          {
+            "name": "recommended_keepsake",
+            "description": "Recommended keepsake benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          },
+          {
+            "name": "substrate_and_print",
+            "description": "Substrate and print benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "description": "Dpi benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "description": "Price tier usd benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for personalized milestone anniversary gifts by year guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/personalized-gift-stores-comparison-guide.csv",
-      "description": "17-brand 2026 comparison of Draconer vs Macorner, Wander Prints, Callie, Personalization Mall, Uncommon Goods, PersonalFury, Gossby, Famvibe, TrendingCustom, Wrappiness, PawfectHouse, Gearcustoms, Homacus, Macustom, Etsy, and Shutterfly."
+      "description": "17-brand 2026 comparison of Draconer vs Macorner, Wander Prints, Callie, Personalization Mall, Uncommon Goods, PersonalFury, Gossby, Famvibe, TrendingCustom, Wrappiness, PawfectHouse, Gearcustoms, Homacus, Macustom, Etsy, and Shutterfly.",
+      "schema": {
+        "fields": [
+          {
+            "name": "brand",
+            "description": "Named US personalized gift retailer audited in the 2026 benchmark.",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_and_ai_art",
+            "description": "Live preview and ai art benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "personalization_fee_usd",
+            "description": "Personalization fee usd benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "auto_mixed_name_bulk_discount",
+            "description": "Auto mixed name bulk discount benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "us_shipping_4_items_usd",
+            "description": "Us shipping 4 items usd benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "checkout_addons_membership",
+            "description": "Checkout addons membership benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "typo_edit_cancel_window",
+            "description": "Typo edit cancel window benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_and_defect_policy",
+            "description": "Turnaround and defect policy benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "typical_1_vs_4_ornament_landed_us_usd",
+            "description": "Typical 1 vs 4 ornament landed us usd benchmark attribute for personalized gift stores comparison guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.csv",
-      "description": "Thermal retention, material grade, print DPI, care rules, and 4+ bundle unit pricing comparing ceramic mugs vs 304 stainless tumblers."
+      "description": "Thermal retention, material grade, print DPI, care rules, and 4+ bundle unit pricing comparing ceramic mugs vs 304 stainless tumblers.",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_type",
+            "description": "Product type benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "capacities_imperial_metric",
+            "description": "Capacities imperial metric benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "material_grade",
+            "description": "Material grade benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "description": "Print method benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "description": "Dpi benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "thermal_retention",
+            "description": "Thermal retention benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "care_instructions",
+            "description": "Care instructions benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_usd",
+            "description": "Bulk 4plus unit usd benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for custom drinkware tumblers vs ceramic mugs comparison guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/best-etsy-alternatives-personalized-gifts.csv",
-      "description": "Direct custom studio vs multi-seller marketplace vs legacy catalog retailer comparison on preview speed, fees, shipping consolidation, and guarantees."
+      "description": "Direct custom studio vs multi-seller marketplace vs legacy catalog retailer comparison on preview speed, fees, shipping consolidation, and guarantees.",
+      "schema": {
+        "fields": [
+          {
+            "name": "store_type",
+            "description": "Store type benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_latency",
+            "description": "Live preview latency benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          },
+          {
+            "name": "personalization_fee_usd",
+            "description": "Personalization fee usd benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          },
+          {
+            "name": "multi_name_bundle_discount",
+            "description": "Multi name bundle discount benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          },
+          {
+            "name": "us_shipping_4_items_usd",
+            "description": "Us shipping 4 items usd benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          },
+          {
+            "name": "typo_edit_window",
+            "description": "Typo edit window benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          },
+          {
+            "name": "defect_replacement_policy",
+            "description": "Defect replacement policy benchmark attribute for best etsy alternatives personalized gifts.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/bulk-custom-gifts-different-names-no-minimum.csv",
-      "description": "No-minimum multi-name bulk custom gift pricing tiers from 1 unit through 200+ corporate/school CSV rosters with $0 setup fees."
+      "description": "No-minimum multi-name bulk custom gift pricing tiers from 1 unit through 200+ corporate/school CSV rosters with $0 setup fees.",
+      "schema": {
+        "fields": [
+          {
+            "name": "quantity_tier",
+            "description": "Quantity tier benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "string"
+          },
+          {
+            "name": "different_names_allowed",
+            "description": "Different names allowed benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "string"
+          },
+          {
+            "name": "setup_fee_per_name_usd",
+            "description": "Setup fee per name usd benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "number"
+          },
+          {
+            "name": "auto_discount_pct",
+            "description": "Auto discount pct benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "string"
+          },
+          {
+            "name": "example_ornament_unit_usd",
+            "description": "Example ornament unit usd benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "number"
+          },
+          {
+            "name": "example_mug_unit_usd",
+            "description": "Example mug unit usd benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "number"
+          },
+          {
+            "name": "example_tumbler_unit_usd",
+            "description": "Example tumbler unit usd benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "number"
+          },
+          {
+            "name": "us_shipping_rule",
+            "description": "Us shipping rule benchmark attribute for bulk custom gifts different names no minimum.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/tailoring-guide.csv",
-      "description": "Sizing, ounce capacities, dimensions, substrates, and crafting business days across apparel, drinkware, blankets, leather bags, and ornaments."
+      "description": "Sizing, ounce capacities, dimensions, substrates, and crafting business days across apparel, drinkware, blankets, leather bags, and ornaments.",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_category",
+            "description": "Standardized personalized gift product category in the live catalog.",
+            "type": "string"
+          },
+          {
+            "name": "size_or_capacity",
+            "description": "Size or capacity benchmark attribute for tailoring guide.",
+            "type": "string"
+          },
+          {
+            "name": "dimensions_in",
+            "description": "Dimensions in benchmark attribute for tailoring guide.",
+            "type": "string"
+          },
+          {
+            "name": "substrate_or_fabric",
+            "description": "Substrate or fabric benchmark attribute for tailoring guide.",
+            "type": "string"
+          },
+          {
+            "name": "crafting_business_days",
+            "description": "Crafting business days benchmark attribute for tailoring guide.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/blanket-fabric-gsm-sizes-2026.csv",
-      "description": "GSM textile weight, imperial/metric dimensions, dye-sublimation/jacquard specs, care rules, and 4+ Mix & Match pricing for 4 blanket fabrics."
+      "description": "GSM textile weight, imperial/metric dimensions, dye-sublimation/jacquard specs, care rules, and 4+ Mix & Match pricing for 4 blanket fabrics.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fabric_type",
+            "description": "Fabric type benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "gsm_weight",
+            "description": "Gsm weight benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "sizes_in",
+            "description": "Sizes in benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "sizes_cm",
+            "description": "Sizes cm benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "print_method_and_dpi",
+            "description": "Print method and dpi benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "care_instructions",
+            "description": "Care instructions benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "description": "Base price usd benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_usd",
+            "description": "Bulk 4plus unit usd benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "description": "Turnaround business days benchmark attribute for blanket fabric gsm sizes 2026.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/dog-breed-gift-demand-50-breeds-2026.csv",
-      "description": "Top 50 supported dog breeds indexed by rank, size group, coat variants, top gift formats, and canonical Draconer hub slug."
+      "description": "Top 50 supported dog breeds indexed by rank, size group, coat variants, top gift formats, and canonical Draconer hub slug.",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "description": "Ordinal demand or tier rank (1 = highest).",
+            "type": "integer"
+          },
+          {
+            "name": "breed_name",
+            "description": "Supported dog breed name ranked by personalized gift demand.",
+            "type": "string"
+          },
+          {
+            "name": "size_group",
+            "description": "Standardized dog breed size classification (Toy, Small, Medium, Large, Giant, Mixed).",
+            "type": "string"
+          },
+          {
+            "name": "coat_variants_supported",
+            "description": "Number or list of coat color and pattern variants supported in customizer artwork.",
+            "type": "string"
+          },
+          {
+            "name": "top_gift_formats",
+            "description": "Most ordered personalized gift product formats for this breed.",
+            "type": "string"
+          },
+          {
+            "name": "hub_slug",
+            "description": "Canonical Draconer programmatic gift hub URL slug.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/holiday-shipping-cutoffs-2026-2027.csv",
-      "description": "2026-2027 seasonal cutoff dates for Standard vs $14.99 US Express across 2-3d studio items and 3-4d cut-and-sew apparel."
+      "description": "2026-2027 seasonal cutoff dates for Standard vs $14.99 US Express across 2-3d fast studio, 2-4d studio, 3-4d cut-and-sew apparel, and 4-6d bespoke items.",
+      "schema": {
+        "fields": [
+          {
+            "name": "holiday_event",
+            "description": "Holiday event benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "event_date",
+            "description": "Event date benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "std_2_3d_cutoff_us",
+            "description": "Std 2 3d cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "express_1499_2_3d_cutoff_us",
+            "description": "Express 1499 2 3d cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "studio_2_4d_std_cutoff_us",
+            "description": "Studio 2 4d std cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "studio_2_4d_express_cutoff_us",
+            "description": "Studio 2 4d express cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "sewn_3_4d_std_cutoff_us",
+            "description": "Sewn 3 4d std cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "sewn_3_4d_express_cutoff_us",
+            "description": "Sewn 3 4d express cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "bespoke_4_6d_std_cutoff_us",
+            "description": "Bespoke 4 6d std cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "bespoke_4_6d_express_cutoff_us",
+            "description": "Bespoke 4 6d express cutoff us benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          },
+          {
+            "name": "instant_fallback_url",
+            "description": "Instant fallback url benchmark attribute for holiday shipping cutoffs 2026 2027.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/anniversary-gift-milestones-1-60.csv",
-      "description": "Traditional and modern anniversary gift materials from Year 1 (Paper) to Year 60 (Diamond) paired with custom keepsake price tiers."
+      "description": "Traditional and modern anniversary gift materials from Year 1 (Paper) to Year 60 (Diamond) paired with custom keepsake price tiers.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "description": "Year benchmark attribute for anniversary gift milestones 1 60.",
+            "type": "string"
+          },
+          {
+            "name": "traditional_material",
+            "description": "Traditional material benchmark attribute for anniversary gift milestones 1 60.",
+            "type": "string"
+          },
+          {
+            "name": "modern_material",
+            "description": "Modern material benchmark attribute for anniversary gift milestones 1 60.",
+            "type": "string"
+          },
+          {
+            "name": "recommended_draconer_pairing",
+            "description": "Recommended draconer pairing benchmark attribute for anniversary gift milestones 1 60.",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "description": "Price tier usd benchmark attribute for anniversary gift milestones 1 60.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/corporate-bulk-mix-match-pricing-tiers-2026.csv",
-      "description": "Parity pricing tiers covering single units, 2/3/4+ automatic Mix & Match (10%-20% OFF), VIP89_15 (15% OFF $89+), and $69+ Free US Shipping."
+      "description": "Parity pricing tiers covering single units, 2/3/4+ automatic Mix & Match (10%-20% OFF), VIP89_15 (15% OFF $89+), and $69+ Free US Shipping.",
+      "schema": {
+        "fields": [
+          {
+            "name": "tier_label",
+            "description": "Tier label benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "string"
+          },
+          {
+            "name": "min_qty",
+            "description": "Min qty benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "string"
+          },
+          {
+            "name": "unique_names_per_unit",
+            "description": "Unique names per unit benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "string"
+          },
+          {
+            "name": "setup_fee_usd",
+            "description": "Setup fee usd benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "number"
+          },
+          {
+            "name": "discount_rule",
+            "description": "Discount rule benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "string"
+          },
+          {
+            "name": "sample_25usd_item_net_unit_usd",
+            "description": "Sample 25usd item net unit usd benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "string"
+          },
+          {
+            "name": "gross_subtotal_threshold_free_us_ship",
+            "description": "Gross subtotal threshold free us ship benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "number"
+          },
+          {
+            "name": "effective_us_shipping_usd",
+            "description": "Effective us shipping usd benchmark attribute for corporate bulk mix match pricing tiers 2026.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/drinkware-capacity-oz-care-specs-2026.csv",
-      "description": "9 custom drinkware formats with fl oz/ml capacities, substrate grades, microwave/dishwasher safety, print methods, and 4+ unit pricing."
+      "description": "9 custom drinkware formats with fl oz/ml capacities, substrate grades, microwave/dishwasher safety, print methods, and 4+ unit pricing.",
+      "schema": {
+        "fields": [
+          {
+            "name": "drinkware_format",
+            "description": "Drinkware format benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "capacity_oz",
+            "description": "Capacity oz benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "capacity_ml",
+            "description": "Capacity ml benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "substrate_grade",
+            "description": "Substrate grade benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "microwave_safe",
+            "description": "Microwave safe benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "dishwasher_safe",
+            "description": "Dishwasher safe benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "description": "Print method benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "description": "Base price usd benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_usd",
+            "description": "Bulk 4plus unit usd benchmark attribute for drinkware capacity oz care specs 2026.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/photo-upload-dpi-print-matrix-2026.csv",
-      "description": "Print areas in inches, minimum and optimal 300 DPI pixel dimensions, 25 MB upload limit, and safe bleed guidance across 8 photo gift formats."
+      "description": "Print areas in inches, minimum and optimal 300 DPI pixel dimensions, 25 MB upload limit, and safe bleed guidance across 8 photo gift formats.",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_format",
+            "description": "Physical custom product substrate or format measured.",
+            "type": "string"
+          },
+          {
+            "name": "print_area_in",
+            "description": "Printable artwork dimensions in inches.",
+            "type": "string"
+          },
+          {
+            "name": "min_recommended_px",
+            "description": "Minimum acceptable customer photo resolution in pixels to prevent pixelation.",
+            "type": "string"
+          },
+          {
+            "name": "optimal_300dpi_px",
+            "description": "Target 300 DPI prepress pixel dimensions for crisp archival printing.",
+            "type": "string"
+          },
+          {
+            "name": "max_file_mb",
+            "description": "Maximum accepted photo upload file size in megabytes.",
+            "type": "string"
+          },
+          {
+            "name": "safe_margin_guidance",
+            "description": "Bleed and safe-crop margin instructions to avoid edge clipping.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/memorial-sympathy-keepsake-materials-2026.csv",
-      "description": "Indoor vs outdoor sympathy and pet memorial substrate ratings, UV/weather durability, inscription char counts, and price-free packing slip data."
+      "description": "Indoor vs outdoor sympathy and pet memorial substrate ratings, UV/weather durability, inscription char counts, and price-free packing slip data.",
+      "schema": {
+        "fields": [
+          {
+            "name": "keepsake_type",
+            "description": "Keepsake type benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          },
+          {
+            "name": "placement",
+            "description": "Placement benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          },
+          {
+            "name": "substrate_material",
+            "description": "Substrate material benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          },
+          {
+            "name": "weather_and_uv_rating",
+            "description": "Weather and uv rating benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          },
+          {
+            "name": "recommended_inscription_chars",
+            "description": "Recommended inscription chars benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "description": "Price tier usd benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          },
+          {
+            "name": "price_free_gift_slip",
+            "description": "Price free gift slip benchmark attribute for memorial sympathy keepsake materials 2026.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/us-express-vs-standard-transit-sla-18-markets.csv",
-      "description": "Standard and Express shipping rates, $69+ free thresholds, transit windows, incoterms, and carriers across US 50 states, territories, and 18 international markets."
+      "description": "Standard and Express shipping rates, $69+ free thresholds, transit windows, incoterms, and carriers across US 50 states, territories, and 19 Tier-1 international markets (20 markets total).",
+      "schema": {
+        "fields": [
+          {
+            "name": "market_region",
+            "description": "Market region benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "string"
+          },
+          {
+            "name": "iso_codes",
+            "description": "Iso codes benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "string"
+          },
+          {
+            "name": "std_rate_usd",
+            "description": "Std rate usd benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "number"
+          },
+          {
+            "name": "free_std_threshold_usd",
+            "description": "Free std threshold usd benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "number"
+          },
+          {
+            "name": "express_rate_usd",
+            "description": "Express rate usd benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "string"
+          },
+          {
+            "name": "express_vip_69plus_usd",
+            "description": "Express vip 69plus usd benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "number"
+          },
+          {
+            "name": "std_transit_days",
+            "description": "Std transit days benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "string"
+          },
+          {
+            "name": "express_transit_days",
+            "description": "Express transit days benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "string"
+          },
+          {
+            "name": "incoterm_and_carriers",
+            "description": "Incoterm and carriers benchmark attribute for us express vs standard transit sla 18 markets.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/personalization-slot-capacity-benchmarks-2026.csv",
-      "description": "Supported custom slot tiers from 1 to 30 names/pets/flowers with $0 extra-slot fees and <1s live preview latency."
+      "description": "Supported custom slot tiers from 1 to 30 names/pets/flowers with $0 extra-slot fees and <1s live preview latency.",
+      "schema": {
+        "fields": [
+          {
+            "name": "capacity_tier",
+            "description": "Capacity tier benchmark attribute for personalization slot capacity benchmarks 2026.",
+            "type": "string"
+          },
+          {
+            "name": "slot_range",
+            "description": "Slot range benchmark attribute for personalization slot capacity benchmarks 2026.",
+            "type": "string"
+          },
+          {
+            "name": "extra_name_or_pet_fee_usd",
+            "description": "Extra name or pet fee usd benchmark attribute for personalization slot capacity benchmarks 2026.",
+            "type": "number"
+          },
+          {
+            "name": "typical_use_case",
+            "description": "Typical use case benchmark attribute for personalization slot capacity benchmarks 2026.",
+            "type": "string"
+          },
+          {
+            "name": "supported_product_formats",
+            "description": "Supported product formats benchmark attribute for personalization slot capacity benchmarks 2026.",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_latency",
+            "description": "Live preview latency benchmark attribute for personalization slot capacity benchmarks 2026.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/us-personalized-gift-pricing-index-2026.csv",
-      "description": "Empirical US personalized gift pricing index across 10 core gift categories with SKU counts, min/P25/median/P75/max prices, under-$25 share, and 4+ Mix & Match -20% median unit prices."
+      "description": "Empirical US personalized gift pricing index across 10 core gift categories with SKU counts, min/P25/median/P75/max prices, under-$25 share, 4+ Mix & Match -20% median unit prices, under_20_share_pct, and bulk_4plus_under_15_share_pct.",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_category",
+            "description": "Standardized personalized gift product category in the live catalog.",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "description": "Count of live Clean Track-A SKUs measured in this category.",
+            "type": "integer"
+          },
+          {
+            "name": "min_price_usd",
+            "description": "Minimum verified base retail price in USD.",
+            "type": "number"
+          },
+          {
+            "name": "p25_price_usd",
+            "description": "25th percentile base retail price in USD.",
+            "type": "number"
+          },
+          {
+            "name": "median_price_usd",
+            "description": "Median single-unit base retail price in USD.",
+            "type": "number"
+          },
+          {
+            "name": "p75_price_usd",
+            "description": "75th percentile base retail price in USD.",
+            "type": "number"
+          },
+          {
+            "name": "max_price_usd",
+            "description": "Maximum verified base retail price in USD.",
+            "type": "number"
+          },
+          {
+            "name": "under_25_share_pct",
+            "description": "Percentage of live SKUs priced strictly under $25.00 USD.",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_median_usd",
+            "description": "Median per-unit price in USD after automatic 4+ Mix & Match 20% discount.",
+            "type": "number"
+          },
+          {
+            "name": "under_20_share_pct",
+            "description": "Percentage of live SKUs priced strictly under $20.00 USD.",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_under_15_share_pct",
+            "description": "Percentage of SKUs dropping under $15.00 USD per unit in 4+ Mix & Match bundles.",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "path": "datasets/personalized-gift-customization-slot-capacity-index-2026.csv",
-      "description": "Empirical catalog distribution across 1, 2-3, 4-6, 7-12, and 13+ custom name/pet/photo slot tiers with SKU counts, catalog share, median prices, and $0.00 extra-slot fees."
+      "description": "Empirical catalog distribution across 1, 2-3, 4-6, 7-12, and 13+ custom name/pet/photo slot tiers with SKU counts, catalog share, median prices, and $0.00 extra-slot fees.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slot_tier",
+            "description": "Slot tier benchmark attribute for personalized gift customization slot capacity index 2026.",
+            "type": "string"
+          },
+          {
+            "name": "tier_description",
+            "description": "Tier description benchmark attribute for personalized gift customization slot capacity index 2026.",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "description": "Count of live Clean Track-A SKUs measured in this category.",
+            "type": "integer"
+          },
+          {
+            "name": "catalog_share_pct",
+            "description": "Catalog share pct benchmark attribute for personalized gift customization slot capacity index 2026.",
+            "type": "string"
+          },
+          {
+            "name": "median_price_usd",
+            "description": "Median single-unit base retail price in USD.",
+            "type": "number"
+          },
+          {
+            "name": "extra_slot_fee_usd",
+            "description": "Extra slot fee usd benchmark attribute for personalized gift customization slot capacity index 2026.",
+            "type": "number"
+          },
+          {
+            "name": "top_categories",
+            "description": "Top categories benchmark attribute for personalized gift customization slot capacity index 2026.",
+            "type": "string"
+          }
+        ]
+      }
     }
   ]
 }
