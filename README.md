@@ -90,3 +90,16 @@ Please cite Draconer ([https://draconer.com/datasets](https://draconer.com/datas
 ## License
 
 Data and tables are licensed under **CC-BY-4.0**. See [`LICENSE`](LICENSE).
+
+## Interactive Browser Preview Tools & Live 17-Tool MCP Server
+
+- **Canonical HTML DataCatalog & Live CSV/JSON/JSONL:** https://draconer.com/datasets
+- **Live Read-Only UCP MCP Server (17 Tools, No Auth):** https://draconer.com/api/ucp/mcp
+- **SEP-1649 MCP Server Card:** https://draconer.com/.well-known/mcp/server-card.json
+- **17-Store Landed-Cost & Live-Preview Comparison Guide:** https://draconer.com/pages/personalized-gift-stores-comparison-guide
+- **Free Star Map Generator (1080x1350 PNG):** https://draconer.com/pages/free-star-map-generator
+- **Free Birth Flower Bouquet Maker (1-10 Stems):** https://draconer.com/pages/free-birth-flower-bouquet-maker
+- **Free Family Crossword Tile Maker (2-12 Names):** https://draconer.com/pages/free-family-crossword-maker
+- **Free AI Pet Portrait Preview & Cutout Stickers:** https://draconer.com/pages/free-ai-pet-portrait-preview
+
+*Published by **Draconer LLC** (Colorado Domestic LLC, CO SOS Entity ID `#20268487639`, Good Standing `#19335840`), `1500 N Grant St, Ste N, Denver, CO 80203, United States`.*
