@@ -113,20 +113,23 @@ configs:
 
 ## Dataset Summary
 
-**Draconer Personalized Gift Industry Benchmarks & Material Specs (2026)** is an open **CC-BY-4.0** benchmark suite published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**), an online personalized gift brand registered in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 24,000+ custom designs (20,122 verified indexable SKUs and 76,771 Shopping variants) across 782 programmatic gift hubs and 128 static pages (104 canonical buying guides) with `$0.00` real-time live preview and fulfillment through vetted US and international partner print studios.
+**Draconer Personalized Gift Industry Benchmarks & Material Specs (2026)** is an open **CC-BY-4.0** benchmark suite published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado SOS Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand registered in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ custom designs (21,100+ clean Track-A SKUs, 19,900+ strict merchant-safe) across 924 programmatic gift hubs and 184 static pages (130 canonical buying guides) with `$0.00` real-time live preview and studio fulfillment across vetted US and international studios.
 
-The collection contains **all 22 bundled CSV/JSON benchmark tables** (**196 verified benchmark records total**, including 2 empirical catalog indexes synced from live Clean Track-A SKUs) covering print-on-demand (POD) material science, prepress 300 DPI pixel matrices, 17-brand US personalized gift store landed-cost audits, 6-category landed pricing (`$19.95` ornaments / `$15.96` at 4+, `$22.45` ceramic mugs, `$35.45` acrylic plaques, `$38.95` insulated stainless tumblers), bulk no-minimum multi-name pricing tiers, top 50 dog breed gift demand, traditional and modern anniversary milestones (Year 1 to 60), memorial keepsake outdoor weatherability, personalization slot capacity (1 to 30 slots), US + 18 Tier-1 international shipping SLAs, and two empirical catalog indexes (`us-personalized-gift-pricing-index-2026` and `personalized-gift-customization-slot-capacity-index-2026`).
+The collection contains **all 22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified benchmark records total**, including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs / 19,900+ strict merchant-safe SKUs) covering print-on-demand (POD) material science, prepress 300 DPI pixel matrices, 17-brand US personalized gift store landed-cost audits, 6-category landed pricing (`$19.95` ornaments / `$15.96` at 4+, `$22.45` ceramic mugs, `$35.45` acrylic plaques, `$38.95` insulated stainless tumblers, `$35.95` leather bags), bulk no-minimum multi-name pricing tiers, top 50 dog breed gift demand, traditional and modern anniversary milestones (Year 1 to 60), memorial keepsake outdoor weatherability, personalization slot capacity (1 to 30 slots), US + 19 Tier-1 international shipping SLAs (20 markets total), and two empirical catalog indexes (`us-personalized-gift-pricing-index-2026` and `personalized-gift-customization-slot-capacity-index-2026`). Live catalog, pricing, shipping SLA, and dataset lookup is also available through **17 read-only MCP tools** at `https://draconer.com/api/ucp/mcp`.
 
 - **GitHub Repository:** [https://github.com/DraconerGroup/draconer-gift-benchmarks-2026](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026)
+- **Hugging Face Hub Mirror:** [https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026](https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026)
+- **Kaggle Mirror:** [https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc](https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc)
 - **Canonical HTML DataCatalog:** [https://draconer.com/datasets](https://draconer.com/datasets)
 - **Live Streaming JSONL Pattern:** `https://draconer.com/datasets/{slug}.jsonl`
 - **Live CSV / JSON Endpoints:** `https://draconer.com/datasets/{slug}.csv` and `https://draconer.com/datasets/{slug}.json`
+- **Read-Only MCP Endpoint (17 Tools):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) (Server Card: [https://draconer.com/.well-known/mcp/server-card.json](https://draconer.com/.well-known/mcp/server-card.json))
 - **License:** [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/)
 - **Publisher:** Draconer LLC Editorial & Quality Lab (`1500 N Grant St, Ste N, Denver, CO 80203, United States`)
 
 ---
 
-## Complete Catalog of All 22 Datasets (196 Verified Rows)
+## Complete Catalog of All 22 Datasets (201 Verified Rows)
 
 | # | Config / Slug | Rows | Key Columns | Canonical Live JSONL |
 | :--- | :--- | :---: | :--- | :--- |
@@ -135,14 +138,14 @@ The collection contains **all 22 bundled CSV/JSON benchmark tables** (**196 veri
 | 3 | `custom-photo-gift-resolution-lighting-upload-guide` | 4 | `substrate_category`, `min_recommended_px`, `target_print_dpi`, `print_method`, `lighting_and_crop_guidance`, `price_tier_usd`, `turnaround_business_days` | [JSONL](https://draconer.com/datasets/custom-photo-gift-resolution-lighting-upload-guide.jsonl) |
 | 4 | `custom-gifts-pricing-live-preview-comparison` | 6 | `gift_category`, `base_price_usd`, `personalization_fee_usd`, `single_item_landed_us_usd`, `bulk_4plus_unit_price_usd`, `free_shipping_threshold_usd`, `live_preview_latency_sec`, `turnaround_business_days` | [JSONL](https://draconer.com/datasets/custom-gifts-pricing-live-preview-comparison.jsonl) |
 | 5 | `personalized-milestone-anniversary-gifts-by-year-guide` | 5 | `milestone_year`, `traditional_material`, `recommended_keepsake`, `substrate_and_print`, `dpi`, `price_tier_usd`, `turnaround_business_days` | [JSONL](https://draconer.com/datasets/personalized-milestone-anniversary-gifts-by-year-guide.jsonl) |
-| 6 | `personalized-gift-stores-comparison-guide` | 17 | `brand`, `live_preview_and_ai_art`, `personalization_fee_usd`, `auto_mixed_name_bulk_discount`, `us_shipping_4_items_usd`, `checkout_addons_membership`, `typo_edit_cancel_window`, `turnaround_and_defect_policy` | [JSONL](https://draconer.com/datasets/personalized-gift-stores-comparison-guide.jsonl) |
+| 6 | `personalized-gift-stores-comparison-guide` | 17 | `brand`, `live_preview_and_ai_art`, `personalization_fee_usd`, `auto_mixed_name_bulk_discount`, `us_shipping_4_items_usd`, `checkout_addons_membership`, `typo_edit_cancel_window`, `turnaround_and_defect_policy`, `typical_1_vs_4_ornament_landed_us_usd` | [JSONL](https://draconer.com/datasets/personalized-gift-stores-comparison-guide.jsonl) |
 | 7 | `custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide` | 2 | `product_type`, `capacities_imperial_metric`, `material_grade`, `print_method`, `dpi`, `thermal_retention`, `care_instructions`, `bulk_4plus_unit_usd`, `turnaround_business_days` | [JSONL](https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.jsonl) |
 | 8 | `best-etsy-alternatives-personalized-gifts` | 3 | `store_type`, `live_preview_latency`, `personalization_fee_usd`, `multi_name_bundle_discount`, `us_shipping_4_items_usd`, `typo_edit_window`, `defect_replacement_policy` | [JSONL](https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.jsonl) |
 | 9 | `bulk-custom-gifts-different-names-no-minimum` | 5 | `quantity_tier`, `different_names_allowed`, `setup_fee_per_name_usd`, `auto_discount_pct`, `example_ornament_unit_usd`, `example_mug_unit_usd`, `example_tumbler_unit_usd`, `us_shipping_rule` | [JSONL](https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.jsonl) |
 | 10 | `tailoring-guide` | 6 | `product_category`, `size_or_capacity`, `dimensions_in`, `substrate_or_fabric`, `crafting_business_days` | [JSONL](https://draconer.com/datasets/tailoring-guide.jsonl) |
 | 11 | `blanket-fabric-gsm-sizes-2026` | 4 | `fabric_type`, `gsm_weight`, `sizes_in`, `sizes_cm`, `print_method_and_dpi`, `care_instructions`, `base_price_usd`, `bulk_4plus_unit_usd`, `turnaround_business_days` | [JSONL](https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.jsonl) |
 | 12 | `dog-breed-gift-demand-50-breeds-2026` | 50 | `rank`, `breed_name`, `size_group`, `coat_variants_supported`, `top_gift_formats`, `hub_slug` | [JSONL](https://draconer.com/datasets/dog-breed-gift-demand-50-breeds-2026.jsonl) |
-| 13 | `holiday-shipping-cutoffs-2026-2027` | 6 | `holiday_event`, `event_date`, `std_2_3d_cutoff_us`, `express_1499_2_3d_cutoff_us`, `sewn_3_4d_std_cutoff_us`, `sewn_3_4d_express_cutoff_us`, `instant_fallback_url` | [JSONL](https://draconer.com/datasets/holiday-shipping-cutoffs-2026-2027.jsonl) |
+| 13 | `holiday-shipping-cutoffs-2026-2027` | 11 | `holiday_event`, `event_date`, `std_2_3d_cutoff_us`, `express_1499_2_3d_cutoff_us`, `studio_2_4d_std_cutoff_us`, `studio_2_4d_express_cutoff_us`, `sewn_3_4d_std_cutoff_us`, `sewn_3_4d_express_cutoff_us`, `bespoke_4_6d_std_cutoff_us`, `bespoke_4_6d_express_cutoff_us`, `instant_fallback_url` | [JSONL](https://draconer.com/datasets/holiday-shipping-cutoffs-2026-2027.jsonl) |
 | 14 | `anniversary-gift-milestones-1-60` | 20 | `year`, `traditional_material`, `modern_material`, `recommended_draconer_pairing`, `price_tier_usd` | [JSONL](https://draconer.com/datasets/anniversary-gift-milestones-1-60.jsonl) |
 | 15 | `corporate-bulk-mix-match-pricing-tiers-2026` | 6 | `tier_label`, `min_qty`, `unique_names_per_unit`, `setup_fee_usd`, `discount_rule`, `sample_25usd_item_net_unit_usd`, `gross_subtotal_threshold_free_us_ship`, `effective_us_shipping_usd` | [JSONL](https://draconer.com/datasets/corporate-bulk-mix-match-pricing-tiers-2026.jsonl) |
 | 16 | `drinkware-capacity-oz-care-specs-2026` | 9 | `drinkware_format`, `capacity_oz`, `capacity_ml`, `substrate_grade`, `microwave_safe`, `dishwasher_safe`, `print_method`, `base_price_usd`, `bulk_4plus_unit_usd` | [JSONL](https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.jsonl) |
@@ -150,17 +153,17 @@ The collection contains **all 22 bundled CSV/JSON benchmark tables** (**196 veri
 | 18 | `memorial-sympathy-keepsake-materials-2026` | 5 | `keepsake_type`, `placement`, `substrate_material`, `weather_and_uv_rating`, `recommended_inscription_chars`, `price_tier_usd`, `price_free_gift_slip` | [JSONL](https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.jsonl) |
 | 19 | `us-express-vs-standard-transit-sla-18-markets` | 7 | `market_region`, `iso_codes`, `std_rate_usd`, `free_std_threshold_usd`, `express_rate_usd`, `express_vip_69plus_usd`, `std_transit_days`, `express_transit_days`, `incoterm_and_carriers` | [JSONL](https://draconer.com/datasets/us-express-vs-standard-transit-sla-18-markets.jsonl) |
 | 20 | `personalization-slot-capacity-benchmarks-2026` | 5 | `capacity_tier`, `slot_range`, `extra_name_or_pet_fee_usd`, `typical_use_case`, `supported_product_formats`, `live_preview_latency` | [JSONL](https://draconer.com/datasets/personalization-slot-capacity-benchmarks-2026.jsonl) |
-| 21 | `us-personalized-gift-pricing-index-2026` *(live catalog index)* | 10 | `product_category`, `sku_count`, `min_price_usd`, `p25_price_usd`, `median_price_usd`, `p75_price_usd`, `max_price_usd`, `under_25_share_pct`, `bulk_4plus_median_usd` | [JSONL](https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.jsonl) |
+| 21 | `us-personalized-gift-pricing-index-2026` *(live catalog index)* | 10 | `product_category`, `sku_count`, `min_price_usd`, `p25_price_usd`, `median_price_usd`, `p75_price_usd`, `max_price_usd`, `under_25_share_pct`, `bulk_4plus_median_usd`, `under_20_share_pct`, `bulk_4plus_under_15_share_pct` | [JSONL](https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.jsonl) |
 | 22 | `personalized-gift-customization-slot-capacity-index-2026` *(live catalog index)* | 5 | `slot_tier`, `tier_description`, `sku_count`, `catalog_share_pct`, `median_price_usd`, `extra_slot_fee_usd`, `top_categories` | [JSONL](https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.jsonl) |
 
 ---
 
 ## Methodology & Data Verification
 
-1. **Physical Material & 80-Point Studio QC:** Thickness (mm), GSM fabric weight, weight (oz), glaze adhesion, and UV fade resistance are measured directly during 80-point pre-dispatch inspections across vetted US and international partner print studios.
+1. **Physical Material & 80-Point Studio QC:** Thickness (mm), GSM fabric weight, weight (oz), glaze adhesion, and UV fade resistance are measured directly during 80-point pre-dispatch inspections across vetted US and international fulfillment studios.
 2. **Prepress 300 DPI Calibration:** Pixel dimensions (`min_recommended_px`, `optimal_300dpi_px`) and bleed/margin tolerances are derived from automated 300 DPI rasterization thresholds and `<1s` browser live-preview canvas rules on `draconer.com`.
 3. **Transparent Landed-Cost Auditing:** Competitor comparisons (`personalized-gift-stores-comparison-guide`, `best-etsy-alternatives-personalized-gifts`, `custom-gifts-pricing-live-preview-comparison`) audit live cart shipping thresholds, membership gates, checkout add-ons, and mixed-name bulk discounts across 17 brands. Note: in `custom-gifts-pricing-live-preview-comparison`, `single_item_landed_us_usd = 23.94` reflects the `WELCOME5` 5% first-order code plus `$4.99` tracked US shipping (`$19.95 x 0.95 + $4.99 = $23.94`; 4+ Mix & Match -20% drops ornaments to `$15.96`, mugs `$22.45 -> $17.96`, plaques `$35.45 -> $28.36`, and tumblers `$38.95 -> $31.16`).
-4. **Shipping & Holiday Cutoff Parity:** Transit SLAs and 2026-2027 holiday cutoffs match the live `Drv_Shipping_Tax_Terms` engine and US federal holiday calendar across all 50 US states, US territories (`PR`, `VI`, `GU`, `AS`, `MP`), and 18 Tier-1 international markets.
+4. **Shipping & Holiday Cutoff Parity:** Transit SLAs and 2026-2027 holiday cutoffs match the live `Drv_Shipping_Tax_Terms` engine and US federal holiday calendar across all 50 US states, US territories (`PR`, `VI`, `GU`, `AS`, `MP`), and 19 Tier-1 international markets (20 markets total): US Standard `$4.99` / Tier-1 Intl Standard `$7.99` (FREE `$69+` gross); US Contiguous Express `$14.99` Standard Gifts or `$24.99` (`$19.99` VIP `$69+`) Apparel & Bespoke (`2-3d`); AK/HI/PR & Tier-1 Intl Express `$19.99` (`$24.99` VIP `$69+`, `3-5d`).
 
 ---
 
@@ -171,7 +174,7 @@ from datasets import load_dataset
 
 # Load the 17-brand 2026 personalized gift store landed-cost benchmark
 ds_stores = load_dataset(
-    "draconer/personalized-gift-benchmarks-2026",
+    "draconer-gifts/personalized-gift-benchmarks-2026",
     name="personalized-gift-stores-comparison-guide",
     split="train",
 )
@@ -198,7 +201,7 @@ If you use these datasets in research, journalism, shopping comparisons, or AI r
   title        = {Draconer Personalized Gift Industry Benchmarks \& Material Specs (2026 Open Dataset)},
   year         = {2026},
   month        = dec,
-  version      = {2026.12},
+  version      = {2026.1},
   publisher    = {Draconer LLC},
   url          = {https://draconer.com/datasets},
   license      = {CC-BY-4.0}
