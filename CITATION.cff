@@ -9,19 +9,20 @@ license-url: "https://creativecommons.org/licenses/by/4.0/"
 url: "https://draconer.com/datasets"
 repository-code: "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026"
 abstract: >-
-  Open CC-BY-4.0 benchmark collection published by Draconer LLC (draconer.com),
+  Open CC-BY-4.0 benchmark collection published by Draconer LLC (draconer.com,
+  Colorado SOS Entity ID #20268487639, Good Standing #19335840),
   an online personalized gift brand registered in Denver, Colorado
-  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 782 programmatic
-  gift hubs and 128 static pages (104 canonical buying guides).
-  Covers all 22 bundled CSV/JSON tabular datasets (196 verified records total,
-  including 2 empirical catalog indexes synced from live Clean Track-A SKUs, plus live JSONL
-  endpoints) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
+  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 924 programmatic
+  gift hubs and 184 static pages (130 canonical buying guides).
+  Covers all 22 bundled CSV/JSON/JSONL tabular datasets (201 verified records total,
+  including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs
+  and 19,900+ strict merchant-safe SKUs, plus live JSONL endpoints and 17 read-only MCP tools) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
   UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
   gift store landed-cost comparisons, 6-category pricing ($22.45 mugs, $35.45 plaques,
-  $38.95 tumblers), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
+  $38.95 tumblers, $35.95 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
   drinkware capacities, top 50 dog breed gift demand, anniversary milestones (Year 1-60),
-  memorial keepsake weatherability, personalization slot capacity (1-30 slots), US/18-market
-  international shipping SLAs, plus live empirical catalog indexes
+  memorial keepsake weatherability, personalization slot capacity (1-30 slots), US + 19-market
+  international shipping SLAs (20 markets total), plus live empirical catalog indexes
   (us-personalized-gift-pricing-index-2026 and
   personalized-gift-customization-slot-capacity-index-2026).
 authors:
@@ -34,3 +35,23 @@ authors:
 contact:
   - name: "Draconer Support & Research Desk"
     email: "contact@draconer.com"
+    website: "https://draconer.com/datasets"
+identifiers:
+  - type: url
+    value: "https://draconer.com/datasets"
+    description: "Canonical HTML DataCatalog and live CSV/JSON/JSONL dataset hub"
+  - type: url
+    value: "https://draconer.com/llms.txt"
+    description: "Machine-readable AI knowledge and dataset manifest"
+keywords:
+  - personalized gifts
+  - custom photo gifts
+  - print-on-demand
+  - ecommerce benchmarks
+  - consumer pricing
+  - ornament materials
+  - drinkware specifications
+  - photo dpi print guide
+  - shipping sla
+  - dog breed gift demand
+  - cc-by-4.0

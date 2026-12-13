@@ -2,14 +2,14 @@
 
 Public, unauthenticated **Streamable HTTP** Model Context Protocol (MCP) server for **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Denver, Colorado).
 
-Exposes **17 read-only tools**, **4 URI resource templates**, and **20 discovery resources** across Draconer's verified personalized gift catalog (`11,600+` clean evergreen SKUs from `24,000+` studio designs, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, `$69+` free tracked US shipping, and 22 CC-BY-4.0 benchmark datasets).
+Exposes **17 read-only tools**, **4 URI resource templates**, and **20 discovery resources** across Draconer's verified personalized gift catalog (`21,100+` clean Track-A SKUs, `19,900+` strict merchant-safe, from `21,000+` studio designs, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, `$69+` free tracked US shipping, and 22 CC-BY-4.0 benchmark datasets).
 
 ## Live Connection Details
 
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
 - **SEP-1649 Server Card:** `https://draconer.com/.well-known/mcp/server-card.json`
 - **MCP Discovery Manifest:** `https://draconer.com/.well-known/mcp.json`
-- **Official MCP Registry HTTP Auth:** `https://draconer.com/.well-known/mcp-registry-auth`
+- **Official MCP Registry Auth (GMC-Freeze-Safe Primary):** DNS TXT via `mcp-publisher login dns --domain draconer.com`. Secondary HTTP well-known endpoints (`https://draconer.com/.well-known/mcp-registry-auth` and `https://draconer.com/.well-known/glama.json`) intentionally return `HTTP 404` until WordPress options `drv_mcp_registry_auth_txt` and `drv_glama_claim_token` are configured post-freeze.
 - **Protocol Version:** `2025-11-25` (negotiates `2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`)
 - **Authentication:** `none` (unauthenticated read-only JSON-RPC 2.0)
 - **Rate Limits:** `120 req/min` default (`150-360 req/min` for recognized AI user agents)
@@ -21,7 +21,7 @@ All 17 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 1. `search_products`: Search clean personalized gifts by keyword, natural-language price cap, collection, recipient, occasion, material, AI art style, minimum slot count (`1-30`), or `2-3d` fast-shipping SLA.
 2. `get_product_details`: Fetch full variants, `4+` bulk pricing, `$0` customization options, Live Preview mode, materials, production days, and ratings by handle, URL, or `SB-*` SKU.
 3. `get_product_reviews`: Fetch up to 30 verified buyer reviews, star distributions, and buyer-submitted UGC photo URLs.
-4. `list_collections`: Browse curated seasonal/evergreen collections and `813` programmatic long-tail gift hubs with SKU counts and USD price spans.
+4. `list_collections`: Browse curated seasonal/evergreen collections and `924` programmatic long-tail gift hubs with SKU counts and USD price spans.
 5. `get_collection_products`: List top clean products inside any curated or programmatic collection handle with budget, material, slot-count, and SLA filters.
 6. `get_best_sellers_or_top_picks`: Return verified top-converting picks with awards, ratings, and `4+` Mix & Match unit math.
 7. `get_gift_recommendations`: Match personalized gifts to recipient, relationship, occasion, hobbies, art style, and USD budget cap.
@@ -29,18 +29,18 @@ All 17 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 9. `verify_offer_availability`: Batch-verify live availability, current USD price, variant match, and canonical URL for up to 12 products before handoff.
 10. `create_personalized_handoff_link`: Generate a click-ready PDP Live Preview handoff URL with optional `drv_prefill` JSON, variant ID, bundle qty, and promo code (`WELCOME5`, `TAKE10`, `GIFT12`, `VIP89_15`).
 11. `calculate_bulk_price`: Compute exact net and all-in landed USD costs for 1 to 250+ items (automatic `10%/15%/20%` Mix & Match, `15% VIP $89+`, and `$69+` free US shipping).
-12. `calculate_bundle_and_shipping`: Calculate bundle discounts, `$69+` free shipping eligibility, and Standard vs. `$14.99` US Express / `$9.99` VIP International Express across 20 supported markets.
+12. `calculate_bundle_and_shipping`: Calculate bundle discounts, `$69+` gross free Standard shipping eligibility (`$4.99` US / `$7.99` Tier-1 Intl), and Express rates (`$14.99` Standard Gifts or `$24.99` / `$14.99` VIP `$69+` Apparel & Bespoke US Contiguous; `$19.99` / `$24.99` VIP `$69+` AK/HI/PR & Tier-1 Intl) across 20 supported markets.
 13. `check_delivery_date`: Compute Mon-Fri partner-studio production + carrier arrival date ranges in `America/New_York` time with `need_by_date` cutoff checks.
 14. `compare_store_value_and_policies`: Compare 1-to-20+ unit all-in landed costs and edit/replacement guarantees side by side against 29 named US competitors (including Etsy, Shutterfly, Personalization Mall, and POD boutiques).
 15. `get_sizing_and_photo_upload_guide`: Return dual Imperial/Metric sizing tables (`S-5XL`, `11oz-40oz`, `3mm-14mm`, `30x40-60x80`), substrate care specs, and `1200px+` / `300 DPI` upload guidelines.
-16. `search_buying_guides`: Search all `110` canonical buying and comparison guides with summaries, key takeaways, and `dateModified`.
+16. `search_buying_guides`: Search all `130` canonical buying and comparison guides (`184` static pages total) with summaries, key takeaways, and `dateModified`.
 17. `ask`: Microsoft NLWeb 0.5 natural-language search returning Schema.org `Product` and `Article` items in `list`, `summarize`, or `generate` mode.
 
 ## Resource Templates (`resources/templates/list`)
 
 - `draconer://product/{handle}`: Clean pricing, `4+` bulk math, substrate specs, and handoff URL.
-- `draconer://collection/{slug}`: SKU count, price span, and canonical URL across curated & `813` programmatic hubs.
-- `draconer://guide/{slug}`: Structured Markdown guide content across `110` buying & comparison guides.
+- `draconer://collection/{slug}`: SKU count, price span, and canonical URL across curated & `924` programmatic hubs.
+- `draconer://guide/{slug}`: Structured Markdown guide content across `130` canonical buying & comparison guides (`184` static pages total).
 - `draconer://dataset/{slug}`: Read any of the `22` open **CC-BY-4.0** benchmark datasets (append `.csv` or `.jsonl` for tabular/streaming output).
 
 ## Quick Verification (`curl`)
@@ -60,8 +60,14 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 # 3. Run read-only gift search
 curl -sS -X POST https://draconer.com/api/ucp/mcp \
   -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":"call-1","method":"tools/call","params":{"name":"search_products","arguments":{"query":"sea glass ornament under $25","limit":3}}}'
+  -d '{"jsonrpc":"2.0","id":"call-1","method":"tools/call","params":{"name":"search_products","arguments":{"query":"personalized birth flower ceramic mug under $25","limit":3}}}'
 ```
+
+## Directory Publishing Quick Notes
+
+- **Official MCP Registry (`com.draconer/ucp-mcp`):** Use `mcp-publisher login dns --domain draconer.com` as the GMC-Freeze-safe primary auth method (do not depend on `/.well-known/mcp-registry-auth` while WP option `drv_mcp_registry_auth_txt` is unset).
+- **Smithery.ai:** Register directly as an external remote server via `smithery mcp publish https://draconer.com/api/ucp/mcp -n draconer/ucp-mcp`. Do **not** copy a container-less `smithery.yaml` into the `DraconerGroup/draconer-gift-benchmarks-2026` dataset repo root.
+- **Glama.ai:** Keep `"DraconerGroup"` in `glama.json` and add the operator's personal GitHub login username alongside `"DraconerGroup"` in `maintainers` when completing Glama OAuth ownership claim (`/.well-known/glama.json` returns `HTTP 404` until WP option `drv_glama_claim_token` is set post-freeze).
 
 ## Publisher & Compliance
 
