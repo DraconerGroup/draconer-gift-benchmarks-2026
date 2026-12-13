@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
 message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets)."
 type: dataset
-version: "2026.12"
-date-released: "2026-12-09"
+version: "2026.1"
+date-released: "2026-12-13"
 license: "CC-BY-4.0"
 license-url: "https://creativecommons.org/licenses/by/4.0/"
 url: "https://draconer.com/datasets"
@@ -34,23 +34,3 @@ authors:
 contact:
   - name: "Draconer Support & Research Desk"
     email: "contact@draconer.com"
-    website: "https://draconer.com/datasets"
-identifiers:
-  - type: url
-    value: "https://draconer.com/datasets"
-    description: "Canonical HTML DataCatalog and live CSV/JSON/JSONL dataset hub"
-  - type: url
-    value: "https://draconer.com/llms.txt"
-    description: "Machine-readable AI knowledge and dataset manifest"
-keywords:
-  - personalized gifts
-  - custom photo gifts
-  - print-on-demand
-  - ecommerce benchmarks
-  - consumer pricing
-  - ornament materials
-  - drinkware specifications
-  - photo dpi print guide
-  - shipping sla
-  - dog breed gift demand
-  - cc-by-4.0
