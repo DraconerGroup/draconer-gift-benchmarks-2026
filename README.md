@@ -1,5 +1,9 @@
 # Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)
 
+
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153928.svg)](https://doi.org/10.5281/zenodo.25153928)
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Datasets: 22 Open Tables](https://img.shields.io/badge/Datasets-22_Tables_(201_Rows)-2563eb.svg)](https://draconer.com/datasets)
 [![Canonical Catalog](https://img.shields.io/badge/DataCatalog-draconer.com%2Fdatasets-0f766e.svg)](https://draconer.com/datasets)
@@ -11,6 +15,9 @@ All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows to
 - **GitHub Repository:** [https://github.com/DraconerGroup/draconer-gift-benchmarks-2026](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026)
 - **Hugging Face Hub Mirror:** [https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026](https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026)
 - **Kaggle Mirror:** [https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc](https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc)
+- 
+- **Zenodo CERN Archival DOI:** https://doi.org/10.5281/zenodo.25153928 (Version v2026.1: https://zenodo.org/records/25153929)
+
 - **Canonical HTML DataCatalog (Schema.org `DataCatalog` + `Dataset`):** [https://draconer.com/datasets](https://draconer.com/datasets)
 - **Live Streaming JSONL Pattern:** `https://draconer.com/datasets/{slug}.jsonl`
 
