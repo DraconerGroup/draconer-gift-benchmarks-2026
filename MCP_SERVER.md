@@ -6,7 +6,9 @@ Exposes **18 read-only tools**, **4 URI resource templates**, and **20 discovery
 
 ## Live Connection Details
 
+- **Server Version:** `1.4.2` (`18` read-only tools)
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
+- **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
 - **SEP-1649 Server Card:** `https://draconer.com/.well-known/mcp/server-card.json`
 - **OpenAPI 3.0.1 MCP Spec (`copilotStudioOpenApiUrl`):** `https://draconer.com/.well-known/openapi-mcp.json`
 - **MCP Discovery Manifest:** `https://draconer.com/.well-known/mcp.json`
@@ -69,11 +71,13 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 
 - **Official MCP Registry (`com.draconer/ucp-mcp`):** Use `mcp-publisher login dns --domain draconer.com` as the GMC-Freeze-safe primary auth method (do not depend on `/.well-known/mcp-registry-auth` while WP option `drv_mcp_registry_auth_txt` is unset).
 - **Smithery.ai:** Register directly as an external remote server via `smithery mcp publish https://draconer.com/api/ucp/mcp -n draconer/ucp-mcp`. Do **not** copy a container-less `smithery.yaml` into the `DraconerGroup/draconer-gift-benchmarks-2026` dataset repo root.
-- **Glama.ai:** Keep `"DraconerGroup"` in `glama.json` and add the operator's personal GitHub login username alongside `"DraconerGroup"` in `maintainers` when completing Glama OAuth ownership claim (`/.well-known/glama.json` returns `HTTP 404` until WP option `drv_glama_claim_token` is set post-freeze).
+- **Glama.ai (Live & Verified):** Published and **Ownership Verified** at [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) with First-party Publisher Trust Center & Restrictions published (`v1.4.2`, `18` read-only tools). Preserve `glama.json` in the GitHub repository root with `"maintainers": ["tungdolarpayment-maker"]`.
 
-## Publisher & Compliance
+## Publisher, Verification & Compliance
 
-- **Legal Entity:** Draconer LLC (Colorado LLC, Entity ID `20268487639`)
+- **Legal Entity:** Draconer LLC - Colorado Domestic LLC Entity ID `#20268487639`, Certificate of Good Standing `#19335840` (issued `2026-12-07`)
 - **Registered Office:** `1500 N Grant St, Ste N, Denver, CO 80203, United States`
+- **Sole Official Consumer Storefront:** [https://draconer.com](https://draconer.com) (`$4.99` USD flat US Standard / `$7.99` USD Tier-1 International, FREE at `$69.00+` pre-discount across 20 Tier-1 markets; US Studio `8-12 business days` total, Specialty/Cut-and-Sew `10-15 business days` total; 2-hour self-edit window; 30-day `$0`-return defective replacement)
+- **Verified Checkout & Buyer Protection:** Live `DRACONER LLC` **Stripe** (17 payment methods including Apple Pay, Google Pay, Klarna, Afterpay, Link) + **PayPal Business** buyer protection
 - **Support:** `contact@draconer.com` | `+1 (302) 261-2688`
 - **Policies:** [Privacy Policy](https://draconer.com/pages/privacy-policy) | [Terms of Service](https://draconer.com/pages/terms-of-service) | [Open Datasets (CC-BY-4.0)](https://draconer.com/datasets)
