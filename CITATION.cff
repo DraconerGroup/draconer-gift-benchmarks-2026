@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
 message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, DOI: 10.5281/zenodo.25153928)."
 type: dataset
-version: "2026.1"
-date-released: "2026-12-13"
+version: "2026.2"
+date-released: "2026-12-14"
 doi: "10.5281/zenodo.25153928"
 license: "CC-BY-4.0"
 license-url: "https://creativecommons.org/licenses/by/4.0/"
@@ -11,14 +11,14 @@ url: "https://draconer.com/datasets"
 repository-code: "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026"
 abstract: >-
   Open CC-BY-4.0 benchmark collection published by Draconer LLC (draconer.com,
-  Colorado SOS Entity ID #20268487639, Good Standing #19335840),
+  Colorado SOS Entity ID #20268487639, Good Standing #19335840 dated 2026-12-07),
   an online personalized gift brand registered in Denver, Colorado
   (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 940 programmatic
   gift hubs and 189 static pages (135 canonical buying guides).
   Covers all 22 bundled CSV/JSON/JSONL tabular datasets (201 verified records total,
   including 2 empirical catalog indexes synced from 21,000+ live Clean Track-A SKUs
   and 19,900+ strict merchant-safe SKUs, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
-  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP tools including compare_products) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
+  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
   UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
   gift store landed-cost comparisons, 6-category pricing ($22.45 mugs, $35.45 plaques,
   $38.95 tumblers, $35.95 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
