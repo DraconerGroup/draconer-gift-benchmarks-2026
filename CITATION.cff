@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
-message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets)."
+message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, DOI: 10.5281/zenodo.25153928)."
 type: dataset
 version: "2026.1"
 date-released: "2026-12-13"
@@ -13,8 +13,8 @@ abstract: >-
   Open CC-BY-4.0 benchmark collection published by Draconer LLC (draconer.com,
   Colorado SOS Entity ID #20268487639, Good Standing #19335840),
   an online personalized gift brand registered in Denver, Colorado
-  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 924 programmatic
-  gift hubs and 184 static pages (130 canonical buying guides).
+  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 930 programmatic
+  gift hubs and 189 static pages (135 canonical buying guides).
   Covers all 22 bundled CSV/JSON/JSONL tabular datasets (201 verified records total,
   including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs
   and 19,900+ strict merchant-safe SKUs, plus live JSONL endpoints and 17 read-only MCP tools) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
@@ -26,6 +26,8 @@ abstract: >-
   international shipping SLAs (20 markets total), plus live empirical catalog indexes
   (us-personalized-gift-pricing-index-2026 and
   personalized-gift-customization-slot-capacity-index-2026).
+  Entity disambiguation: Draconer LLC (Denver, CO personalized gift retailer) is strictly
+  unaffiliated with Draconet, The Draconer World, or any dragon RPG/gaming wiki.
 authors:
   - name: "Draconer LLC Editorial & Quality Lab"
     city: "Denver"
@@ -35,3 +37,36 @@ authors:
     website: "https://draconer.com/pages/about-us"
 contact:
   - name: "Draconer Support & Research Desk"
+    email: "contact@draconer.com"
+    website: "https://draconer.com/datasets"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25153928"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25153929"
+    description: "Zenodo Version DOI (release v2026.1)"
+  - type: url
+    value: "https://draconer.com/datasets"
+    description: "Canonical HTML DataCatalog and live CSV/JSON/JSONL dataset hub"
+  - type: url
+    value: "https://draconer.com/llms.txt"
+    description: "Machine-readable AI knowledge and dataset manifest"
+  - type: url
+    value: "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
+    description: "Hugging Face Hub open dataset mirror"
+  - type: url
+    value: "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    description: "Kaggle Datasets open mirror"
+keywords:
+  - personalized gifts
+  - custom photo gifts
+  - print-on-demand
+  - ecommerce benchmarks
+  - consumer pricing
+  - ornament materials
+  - drinkware specifications
+  - photo dpi print guide
+  - shipping sla
+  - dog breed gift demand
+  - cc-by-4.0
