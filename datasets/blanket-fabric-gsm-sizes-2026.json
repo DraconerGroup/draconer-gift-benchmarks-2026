@@ -3,6 +3,11 @@
     "slug": "blanket-fabric-gsm-sizes-2026",
     "description": "Open CC-BY-4.0 custom photo blanket benchmark comparing Fleece, Sherpa, and Woven Jacquard GSM weight, 30x40 / 50x60 / 60x80 inch sizes, target print DPI, care instructions, and 4+ Mix & Match pricing.",
     "source_url": "https://draconer.com/pages/custom-photo-blankets-guide-fleece-sherpa-woven",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/blanket-fabric-gsm-sizes-2026.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.csv",
     "json_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.json",
     "jsonl_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.jsonl",
@@ -12,7 +17,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-09",
     "dateModified": "2026-12-09",
-    "measurementTechnique": "GSM textile gram-scale checks, wash-cycle colorfastness tests, and 300 DPI prepress calibration across vetted US & international partner studios",
+    "measurementTechnique": "GSM textile gram-scale checks, wash-cycle colorfastness tests, and 300 DPI prepress calibration across vetted US & international fulfillment studios",
     "variables": [
         "Fabric Type & GSM Weight",
         "Available Dimensions (in / cm)",
@@ -32,7 +37,7 @@
             "care_instructions": "Machine wash cold, tumble dry low; do not iron or bleach",
             "base_price_usd": "34.95-54.95",
             "bulk_4plus_unit_usd": "27.96-43.96",
-            "turnaround_business_days": "3-4"
+            "turnaround_business_days": "2-4"
         },
         {
             "fabric_type": "Plush Fleece + Cream Sherpa Backing",
@@ -43,7 +48,7 @@
             "care_instructions": "Machine wash cold gentle cycle, tumble dry low; zero peeling",
             "base_price_usd": "39.95-64.95",
             "bulk_4plus_unit_usd": "31.96-51.96",
-            "turnaround_business_days": "3-4"
+            "turnaround_business_days": "2-4"
         },
         {
             "fabric_type": "Heirloom Woven Cotton-Poly Jacquard",
@@ -54,7 +59,7 @@
             "care_instructions": "Machine wash cold gentle, line dry or low tumble; fringed trim",
             "base_price_usd": "49.95-69.95",
             "bulk_4plus_unit_usd": "39.96-55.96",
-            "turnaround_business_days": "3-4"
+            "turnaround_business_days": "2-4"
         },
         {
             "fabric_type": "Lightweight Baby Milestone Swaddle Fleece",
@@ -65,7 +70,7 @@
             "care_instructions": "Machine wash cold with mild baby detergent, tumble dry low",
             "base_price_usd": "29.95-36.95",
             "bulk_4plus_unit_usd": "23.96-29.56",
-            "turnaround_business_days": "3-4"
+            "turnaround_business_days": "2-4"
         }
     ]
 }

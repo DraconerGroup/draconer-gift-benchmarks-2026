@@ -3,6 +3,11 @@
     "slug": "personalized-gift-materials-printing-guide",
     "description": "Open CC-BY-4.0 substrate and print-technology benchmark covering thickness, dimensions, print process, DPI, care ratings, price tiers, and studio crafting windows.",
     "source_url": "https://draconer.com/pages/personalized-gift-materials-printing-guide",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-gift-materials-printing-guide.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.json",
     "jsonl_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.jsonl",
@@ -12,7 +17,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-25",
     "dateModified": "2026-12-09",
-    "measurementTechnique": "Direct studio measurement and 80-point QC sample inspections across vetted US & international partner print studios",
+    "measurementTechnique": "Direct studio measurement and 80-point QC sample inspections across vetted US & international fulfillment studios",
     "variables": [
         "Substrate Grade & Thickness",
         "Print Process (UV LED / Sublimation / DTG)",
@@ -30,7 +35,7 @@
             "dpi": "2400 DPI",
             "care_rating": "Indoor UV-stable; wipe with microfiber cloth",
             "price_tier_usd": "24.95-39.95 (median 35.45)",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4 (3-5 LED)"
         },
         {
             "category": "Window Hanging Suncatchers",
@@ -39,7 +44,7 @@
             "dpi": "2400 DPI",
             "care_rating": "Fade-resistant in direct window sunlight",
             "price_tier_usd": "21.95-34.95",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "category": "Ceramic & Accent Mugs",
@@ -48,7 +53,7 @@
             "dpi": "300 DPI",
             "care_rating": "Dishwasher & microwave safe (hand-wash magic mugs)",
             "price_tier_usd": "19.95-26.95 (median 22.45)",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "category": "Insulated Stainless Tumblers",
@@ -57,7 +62,7 @@
             "dpi": "1200-2400 DPI",
             "care_rating": "Cold 24h / hot 12h; hand-wash recommended",
             "price_tier_usd": "29.95-44.95 (median 38.95)",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4 (3-5 40oz)"
         },
         {
             "category": "Whiskey Glasses & Decanters",
@@ -66,7 +71,7 @@
             "dpi": "2400 DPI",
             "care_rating": "Gentle hand-wash to preserve lettering",
             "price_tier_usd": "24.95-49.95",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "3-5"
         },
         {
             "category": "Fleece & Sherpa Blankets",
@@ -75,7 +80,7 @@
             "dpi": "300 DPI",
             "care_rating": "Machine wash cold, tumble dry low; zero peeling",
             "price_tier_usd": "34.95-64.95",
-            "turnaround_business_days": "3-4"
+            "turnaround_business_days": "2-4"
         },
         {
             "category": "Personalized Leather Bags",
@@ -84,7 +89,7 @@
             "dpi": "1200 DPI",
             "care_rating": "Wipe clean with damp cloth; colorfast",
             "price_tier_usd": "34.95-59.95",
-            "turnaround_business_days": "3-4"
+            "turnaround_business_days": "3-5"
         },
         {
             "category": "T-Shirts, Hoodies & Ugly Sweaters",
@@ -93,7 +98,7 @@
             "dpi": "300-1200 DPI",
             "care_rating": "Machine wash cold, inside-out",
             "price_tier_usd": "24.95-49.95",
-            "turnaround_business_days": "2-4"
+            "turnaround_business_days": "2-4 (3-5 AOP/sewn)"
         }
     ]
 }

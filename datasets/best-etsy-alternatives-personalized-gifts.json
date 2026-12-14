@@ -3,6 +3,11 @@
     "slug": "best-etsy-alternatives-personalized-gifts",
     "description": "Open CC-BY-4.0 marketplace-vs-direct-studio benchmark comparing live preview speed, personalization fees, 1-to-6 unit landed totals, shipping consolidation, typo edit windows, and defect policies across Etsy alternatives.",
     "source_url": "https://draconer.com/pages/best-etsy-alternatives-personalized-gifts",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/best-etsy-alternatives-personalized-gifts.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.csv",
     "json_url": "https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.json",
     "jsonl_url": "https://draconer.com/datasets/best-etsy-alternatives-personalized-gifts.jsonl",

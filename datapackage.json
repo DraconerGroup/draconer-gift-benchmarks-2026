@@ -1,0 +1,1144 @@
+{
+  "profile": "tabular-data-package",
+  "name": "draconer-gift-benchmarks-2026",
+  "title": "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)",
+  "description": "22 CC-BY-4.0 structured benchmark tables (201 verified rows) published by Draconer LLC (Denver, CO, draconer.com; unaffiliated with Draconet or The Draconer World).",
+  "version": "2026.1",
+  "homepage": "https://draconer.com/datasets",
+  "sources": [
+    {
+      "title": "Draconer Open DataCatalog",
+      "path": "https://draconer.com/datasets"
+    },
+    {
+      "title": "Draconer llms.txt",
+      "path": "https://draconer.com/llms.txt"
+    },
+    {
+      "title": "Draconer NLWeb /ask",
+      "path": "https://draconer.com/ask"
+    },
+    {
+      "title": "Draconer MCP Endpoint",
+      "path": "https://draconer.com/api/ucp/mcp"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Draconer LLC",
+      "role": "publisher",
+      "path": "https://draconer.com/pages/about-us"
+    }
+  ],
+  "resources": [
+    {
+      "name": "custom-ornament-materials-comparison-guide",
+      "path": "datasets/custom-ornament-materials-comparison-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "custom-ornament-materials-comparison-guide",
+          "path": "https://draconer.com/pages/custom-ornament-materials-comparison-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "material",
+            "type": "string"
+          },
+          {
+            "name": "thickness_mm",
+            "type": "string"
+          },
+          {
+            "name": "weight_oz",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "type": "string"
+          },
+          {
+            "name": "shatter_resistance",
+            "type": "string"
+          },
+          {
+            "name": "care_instructions",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "personalized-gift-materials-printing-guide",
+      "path": "datasets/personalized-gift-materials-printing-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 8,
+      "sources": [
+        {
+          "title": "personalized-gift-materials-printing-guide",
+          "path": "https://draconer.com/pages/personalized-gift-materials-printing-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "material_and_thickness",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "type": "string"
+          },
+          {
+            "name": "care_rating",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "custom-photo-gift-resolution-lighting-upload-guide",
+      "path": "datasets/custom-photo-gift-resolution-lighting-upload-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 4,
+      "sources": [
+        {
+          "title": "custom-photo-gift-resolution-lighting-upload-guide",
+          "path": "https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "substrate_category",
+            "type": "string"
+          },
+          {
+            "name": "min_recommended_px",
+            "type": "string"
+          },
+          {
+            "name": "target_print_dpi",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "type": "string"
+          },
+          {
+            "name": "lighting_and_crop_guidance",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "custom-gifts-pricing-live-preview-comparison",
+      "path": "datasets/custom-gifts-pricing-live-preview-comparison.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 6,
+      "sources": [
+        {
+          "title": "custom-gifts-pricing-live-preview-comparison",
+          "path": "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "gift_category",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "personalization_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "single_item_landed_us_usd",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "free_shipping_threshold_usd",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_latency_sec",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "personalized-milestone-anniversary-gifts-by-year-guide",
+      "path": "datasets/personalized-milestone-anniversary-gifts-by-year-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "personalized-milestone-anniversary-gifts-by-year-guide",
+          "path": "https://draconer.com/pages/personalized-milestone-anniversary-gifts-by-year-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "milestone_year",
+            "type": "string"
+          },
+          {
+            "name": "traditional_material",
+            "type": "string"
+          },
+          {
+            "name": "recommended_keepsake",
+            "type": "string"
+          },
+          {
+            "name": "substrate_and_print",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "personalized-gift-stores-comparison-guide",
+      "path": "datasets/personalized-gift-stores-comparison-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 17,
+      "sources": [
+        {
+          "title": "personalized-gift-stores-comparison-guide",
+          "path": "https://draconer.com/pages/personalized-gift-stores-comparison-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_and_ai_art",
+            "type": "string"
+          },
+          {
+            "name": "personalization_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "auto_mixed_name_bulk_discount",
+            "type": "string"
+          },
+          {
+            "name": "us_shipping_4_items_usd",
+            "type": "string"
+          },
+          {
+            "name": "checkout_addons_membership",
+            "type": "string"
+          },
+          {
+            "name": "typo_edit_cancel_window",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_and_defect_policy",
+            "type": "string"
+          },
+          {
+            "name": "typical_1_vs_4_ornament_landed_us_usd",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+      "path": "datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 2,
+      "sources": [
+        {
+          "title": "custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+          "path": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "product_type",
+            "type": "string"
+          },
+          {
+            "name": "capacities_imperial_metric",
+            "type": "string"
+          },
+          {
+            "name": "material_grade",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "type": "string"
+          },
+          {
+            "name": "dpi",
+            "type": "string"
+          },
+          {
+            "name": "thermal_retention",
+            "type": "string"
+          },
+          {
+            "name": "care_instructions",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "best-etsy-alternatives-personalized-gifts",
+      "path": "datasets/best-etsy-alternatives-personalized-gifts.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 3,
+      "sources": [
+        {
+          "title": "best-etsy-alternatives-personalized-gifts",
+          "path": "https://draconer.com/pages/best-etsy-alternatives-personalized-gifts"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "store_type",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_latency",
+            "type": "string"
+          },
+          {
+            "name": "personalization_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "multi_name_bundle_discount",
+            "type": "string"
+          },
+          {
+            "name": "us_shipping_4_items_usd",
+            "type": "string"
+          },
+          {
+            "name": "typo_edit_window",
+            "type": "string"
+          },
+          {
+            "name": "defect_replacement_policy",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "bulk-custom-gifts-different-names-no-minimum",
+      "path": "datasets/bulk-custom-gifts-different-names-no-minimum.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "bulk-custom-gifts-different-names-no-minimum",
+          "path": "https://draconer.com/pages/bulk-custom-gifts-different-names-no-minimum"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "quantity_tier",
+            "type": "string"
+          },
+          {
+            "name": "different_names_allowed",
+            "type": "string"
+          },
+          {
+            "name": "setup_fee_per_name_usd",
+            "type": "string"
+          },
+          {
+            "name": "auto_discount_pct",
+            "type": "string"
+          },
+          {
+            "name": "example_ornament_unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "example_mug_unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "example_tumbler_unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "us_shipping_rule",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tailoring-guide",
+      "path": "datasets/tailoring-guide.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 6,
+      "sources": [
+        {
+          "title": "tailoring-guide",
+          "path": "https://draconer.com/pages/tailoring-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "product_category",
+            "type": "string"
+          },
+          {
+            "name": "size_or_capacity",
+            "type": "string"
+          },
+          {
+            "name": "dimensions_in",
+            "type": "string"
+          },
+          {
+            "name": "substrate_or_fabric",
+            "type": "string"
+          },
+          {
+            "name": "crafting_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "blanket-fabric-gsm-sizes-2026",
+      "path": "datasets/blanket-fabric-gsm-sizes-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 4,
+      "sources": [
+        {
+          "title": "blanket-fabric-gsm-sizes-2026",
+          "path": "https://draconer.com/pages/custom-photo-blankets-guide-fleece-sherpa-woven"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "fabric_type",
+            "type": "string"
+          },
+          {
+            "name": "gsm_weight",
+            "type": "string"
+          },
+          {
+            "name": "sizes_in",
+            "type": "string"
+          },
+          {
+            "name": "sizes_cm",
+            "type": "string"
+          },
+          {
+            "name": "print_method_and_dpi",
+            "type": "string"
+          },
+          {
+            "name": "care_instructions",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "turnaround_business_days",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "dog-breed-gift-demand-50-breeds-2026",
+      "path": "datasets/dog-breed-gift-demand-50-breeds-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 50,
+      "sources": [
+        {
+          "title": "dog-breed-gift-demand-50-breeds-2026",
+          "path": "https://draconer.com/pages/personalized-multi-pet-dog-cat-breed-customization-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "string"
+          },
+          {
+            "name": "breed_name",
+            "type": "string"
+          },
+          {
+            "name": "size_group",
+            "type": "string"
+          },
+          {
+            "name": "coat_variants_supported",
+            "type": "string"
+          },
+          {
+            "name": "top_gift_formats",
+            "type": "string"
+          },
+          {
+            "name": "hub_slug",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "holiday-shipping-cutoffs-2026-2027",
+      "path": "datasets/holiday-shipping-cutoffs-2026-2027.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 11,
+      "sources": [
+        {
+          "title": "holiday-shipping-cutoffs-2026-2027",
+          "path": "https://draconer.com/pages/last-minute-personalized-gifts-shipping-cutoff-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "holiday_event",
+            "type": "string"
+          },
+          {
+            "name": "event_date",
+            "type": "string"
+          },
+          {
+            "name": "std_2_3d_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "express_1499_2_3d_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "studio_2_4d_std_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "studio_2_4d_express_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "sewn_3_4d_std_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "sewn_3_4d_express_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "bespoke_4_6d_std_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "bespoke_4_6d_express_cutoff_us",
+            "type": "string"
+          },
+          {
+            "name": "instant_fallback_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "anniversary-gift-milestones-1-60",
+      "path": "datasets/anniversary-gift-milestones-1-60.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 20,
+      "sources": [
+        {
+          "title": "anniversary-gift-milestones-1-60",
+          "path": "https://draconer.com/pages/anniversary-gift-finder-by-year"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "string"
+          },
+          {
+            "name": "traditional_material",
+            "type": "string"
+          },
+          {
+            "name": "modern_material",
+            "type": "string"
+          },
+          {
+            "name": "recommended_draconer_pairing",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "corporate-bulk-mix-match-pricing-tiers-2026",
+      "path": "datasets/corporate-bulk-mix-match-pricing-tiers-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 6,
+      "sources": [
+        {
+          "title": "corporate-bulk-mix-match-pricing-tiers-2026",
+          "path": "https://draconer.com/pages/bulk-gift-pricing-calculator"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "tier_label",
+            "type": "string"
+          },
+          {
+            "name": "min_qty",
+            "type": "string"
+          },
+          {
+            "name": "unique_names_per_unit",
+            "type": "string"
+          },
+          {
+            "name": "setup_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "discount_rule",
+            "type": "string"
+          },
+          {
+            "name": "sample_25usd_item_net_unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "gross_subtotal_threshold_free_us_ship",
+            "type": "string"
+          },
+          {
+            "name": "effective_us_shipping_usd",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "drinkware-capacity-oz-care-specs-2026",
+      "path": "datasets/drinkware-capacity-oz-care-specs-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 9,
+      "sources": [
+        {
+          "title": "drinkware-capacity-oz-care-specs-2026",
+          "path": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "drinkware_format",
+            "type": "string"
+          },
+          {
+            "name": "capacity_oz",
+            "type": "string"
+          },
+          {
+            "name": "capacity_ml",
+            "type": "string"
+          },
+          {
+            "name": "substrate_grade",
+            "type": "string"
+          },
+          {
+            "name": "microwave_safe",
+            "type": "string"
+          },
+          {
+            "name": "dishwasher_safe",
+            "type": "string"
+          },
+          {
+            "name": "print_method",
+            "type": "string"
+          },
+          {
+            "name": "base_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_unit_usd",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "photo-upload-dpi-print-matrix-2026",
+      "path": "datasets/photo-upload-dpi-print-matrix-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 8,
+      "sources": [
+        {
+          "title": "photo-upload-dpi-print-matrix-2026",
+          "path": "https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "product_format",
+            "type": "string"
+          },
+          {
+            "name": "print_area_in",
+            "type": "string"
+          },
+          {
+            "name": "min_recommended_px",
+            "type": "string"
+          },
+          {
+            "name": "optimal_300dpi_px",
+            "type": "string"
+          },
+          {
+            "name": "max_file_mb",
+            "type": "string"
+          },
+          {
+            "name": "safe_margin_guidance",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "memorial-sympathy-keepsake-materials-2026",
+      "path": "datasets/memorial-sympathy-keepsake-materials-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "memorial-sympathy-keepsake-materials-2026",
+          "path": "https://draconer.com/pages/best-personalized-sympathy-bereavement-gifts-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "keepsake_type",
+            "type": "string"
+          },
+          {
+            "name": "placement",
+            "type": "string"
+          },
+          {
+            "name": "substrate_material",
+            "type": "string"
+          },
+          {
+            "name": "weather_and_uv_rating",
+            "type": "string"
+          },
+          {
+            "name": "recommended_inscription_chars",
+            "type": "string"
+          },
+          {
+            "name": "price_tier_usd",
+            "type": "string"
+          },
+          {
+            "name": "price_free_gift_slip",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-express-vs-standard-transit-sla-18-markets",
+      "path": "datasets/us-express-vs-standard-transit-sla-18-markets.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 7,
+      "sources": [
+        {
+          "title": "us-express-vs-standard-transit-sla-18-markets",
+          "path": "https://draconer.com/pages/shipping-policy"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "market_region",
+            "type": "string"
+          },
+          {
+            "name": "iso_codes",
+            "type": "string"
+          },
+          {
+            "name": "std_rate_usd",
+            "type": "string"
+          },
+          {
+            "name": "free_std_threshold_usd",
+            "type": "string"
+          },
+          {
+            "name": "express_rate_usd",
+            "type": "string"
+          },
+          {
+            "name": "express_vip_69plus_usd",
+            "type": "string"
+          },
+          {
+            "name": "std_transit_days",
+            "type": "string"
+          },
+          {
+            "name": "express_transit_days",
+            "type": "string"
+          },
+          {
+            "name": "incoterm_and_carriers",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "personalization-slot-capacity-benchmarks-2026",
+      "path": "datasets/personalization-slot-capacity-benchmarks-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "personalization-slot-capacity-benchmarks-2026",
+          "path": "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "capacity_tier",
+            "type": "string"
+          },
+          {
+            "name": "slot_range",
+            "type": "string"
+          },
+          {
+            "name": "extra_name_or_pet_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "typical_use_case",
+            "type": "string"
+          },
+          {
+            "name": "supported_product_formats",
+            "type": "string"
+          },
+          {
+            "name": "live_preview_latency",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-personalized-gift-pricing-index-2026",
+      "path": "datasets/us-personalized-gift-pricing-index-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 10,
+      "sources": [
+        {
+          "title": "us-personalized-gift-pricing-index-2026",
+          "path": "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "product_category",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "type": "string"
+          },
+          {
+            "name": "min_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "p25_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "median_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "p75_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "max_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "under_25_share_pct",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "under_20_share_pct",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_under_15_share_pct",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "personalized-gift-customization-slot-capacity-index-2026",
+      "path": "datasets/personalized-gift-customization-slot-capacity-index-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "personalized-gift-customization-slot-capacity-index-2026",
+          "path": "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "slot_tier",
+            "type": "string"
+          },
+          {
+            "name": "tier_description",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "type": "string"
+          },
+          {
+            "name": "catalog_share_pct",
+            "type": "string"
+          },
+          {
+            "name": "median_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "extra_slot_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "top_categories",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

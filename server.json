@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.draconer/ucp-mcp",
   "title": "Draconer Personalized Gifts & Live Preview MCP",
-  "description": "Read-only catalog, 1s live preview, Mix & Match pricing & 22 CC-BY-4.0 gift datasets (17 tools).",
-  "version": "1.4.1",
+  "description": "Read-only catalog, 1s live preview, Mix & Match pricing & 22 CC-BY-4.0 gift datasets (18 tools).",
+  "version": "1.4.2",
   "websiteUrl": "https://draconer.com",
   "icons": [
     {
@@ -23,7 +23,8 @@
   ],
   "repository": {
     "url": "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
-    "source": "github"
+    "source": "github",
+    "id": "1489617384"
   },
   "remotes": [
     {
@@ -34,12 +35,13 @@
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "serverCardUrl": "https://draconer.com/.well-known/mcp/server-card.json",
+      "copilotStudioOpenApiUrl": "https://draconer.com/.well-known/openapi-mcp.json",
       "documentationUrl": "https://draconer.com/agents.md",
       "discoveryManifestUrl": "https://draconer.com/.well-known/mcp.json",
       "datasetsCatalogUrl": "https://draconer.com/datasets",
       "protocolVersion": "2025-11-25",
       "authentication": "none",
-      "toolCount": 17,
+      "toolCount": 18,
       "publisher": "Draconer LLC",
       "legalAddress": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
       "privacyPolicyUrl": "https://draconer.com/pages/privacy-policy",

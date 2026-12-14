@@ -40,6 +40,7 @@ configs:
       - split: train
         path: datasets/personalized-milestone-anniversary-gifts-by-year-guide.csv
   - config_name: personalized-gift-stores-comparison-guide
+    default: true
     data_files:
       - split: train
         path: datasets/personalized-gift-stores-comparison-guide.csv
@@ -111,19 +112,23 @@ configs:
 
 # Draconer Personalized Gift Industry Benchmarks & Material Specs (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153928.svg)](https://doi.org/10.5281/zenodo.25153928)
+
 ## Dataset Summary
 
-**Draconer Personalized Gift Industry Benchmarks & Material Specs (2026)** is an open **CC-BY-4.0** benchmark suite published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado SOS Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand registered in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ custom designs (21,100+ clean Track-A SKUs, 19,900+ strict merchant-safe) across 924 programmatic gift hubs and 184 static pages (130 canonical buying guides) with `$0.00` real-time live preview and studio fulfillment across vetted US and international studios.
+**Draconer Personalized Gift Industry Benchmarks & Material Specs (2026)** is an open **CC-BY-4.0** benchmark suite published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado SOS Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand registered in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ custom designs (21,000+ clean Track-A SKUs, 19,900+ strict merchant-safe) across 940 programmatic gift hubs and 189 static pages (135 canonical buying guides) with `$0.00` real-time live preview and studio fulfillment across vetted US and international studios.
 
-The collection contains **all 22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified benchmark records total**, including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs / 19,900+ strict merchant-safe SKUs) covering print-on-demand (POD) material science, prepress 300 DPI pixel matrices, 17-brand US personalized gift store landed-cost audits, 6-category landed pricing (`$19.95` ornaments / `$15.96` at 4+, `$22.45` ceramic mugs, `$35.45` acrylic plaques, `$38.95` insulated stainless tumblers, `$35.95` leather bags), bulk no-minimum multi-name pricing tiers, top 50 dog breed gift demand, traditional and modern anniversary milestones (Year 1 to 60), memorial keepsake outdoor weatherability, personalization slot capacity (1 to 30 slots), US + 19 Tier-1 international shipping SLAs (20 markets total), and two empirical catalog indexes (`us-personalized-gift-pricing-index-2026` and `personalized-gift-customization-slot-capacity-index-2026`). Live catalog, pricing, shipping SLA, and dataset lookup is also available through **17 read-only MCP tools** at `https://draconer.com/api/ucp/mcp`.
+The collection contains **all 22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified benchmark records total**, including 2 empirical catalog indexes synced from 21,000+ live Clean Track-A SKUs / 19,900+ strict merchant-safe SKUs) covering print-on-demand (POD) material science, prepress 300 DPI pixel matrices, 17-brand US personalized gift store landed-cost audits, 6-category landed pricing (`$19.95` ornaments / `$15.96` at 4+, `$22.45` ceramic mugs, `$35.45` acrylic plaques, `$38.95` insulated stainless tumblers, `$35.95` leather bags), bulk no-minimum multi-name pricing tiers, top 50 dog breed gift demand, traditional and modern anniversary milestones (Year 1 to 60), memorial keepsake outdoor weatherability, personalization slot capacity (1 to 30 slots), US + 19 Tier-1 international shipping SLAs (20 markets total), and two empirical catalog indexes (`us-personalized-gift-pricing-index-2026` and `personalized-gift-customization-slot-capacity-index-2026`). Live catalog, pricing, product comparison (`compare_products`), shipping SLA, and dataset lookup is also available through **18 read-only MCP tools** at `https://draconer.com/api/ucp/mcp` and OpenAPI 3.1 spec at `https://draconer.com/.well-known/openapi-mcp.json`.
 
+- **Zenodo CERN Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (`10.5281/zenodo.25153928`)
+- **Zenodo CERN Version DOI (`v2026.1`):** [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929) (`10.5281/zenodo.25153929`)
 - **GitHub Repository:** [https://github.com/DraconerGroup/draconer-gift-benchmarks-2026](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026)
 - **Hugging Face Hub Mirror:** [https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026](https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026)
 - **Kaggle Mirror:** [https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc](https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc)
 - **Canonical HTML DataCatalog:** [https://draconer.com/datasets](https://draconer.com/datasets)
 - **Live Streaming JSONL Pattern:** `https://draconer.com/datasets/{slug}.jsonl`
 - **Live CSV / JSON Endpoints:** `https://draconer.com/datasets/{slug}.csv` and `https://draconer.com/datasets/{slug}.json`
-- **Read-Only MCP Endpoint (17 Tools):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) (Server Card: [https://draconer.com/.well-known/mcp/server-card.json](https://draconer.com/.well-known/mcp/server-card.json))
+- **Read-Only MCP Endpoint (18 Tools, incl. `compare_products`):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) (Server Card: [https://draconer.com/.well-known/mcp/server-card.json](https://draconer.com/.well-known/mcp/server-card.json) | OpenAPI 3.1 Spec: [https://draconer.com/.well-known/openapi-mcp.json](https://draconer.com/.well-known/openapi-mcp.json))
 - **License:** [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/)
 - **Publisher:** Draconer LLC Editorial & Quality Lab (`1500 N Grant St, Ste N, Denver, CO 80203, United States`)
 
@@ -163,7 +168,8 @@ The collection contains **all 22 bundled CSV, JSON, and JSONL benchmark tables**
 1. **Physical Material & 80-Point Studio QC:** Thickness (mm), GSM fabric weight, weight (oz), glaze adhesion, and UV fade resistance are measured directly during 80-point pre-dispatch inspections across vetted US and international fulfillment studios.
 2. **Prepress 300 DPI Calibration:** Pixel dimensions (`min_recommended_px`, `optimal_300dpi_px`) and bleed/margin tolerances are derived from automated 300 DPI rasterization thresholds and `<1s` browser live-preview canvas rules on `draconer.com`.
 3. **Transparent Landed-Cost Auditing:** Competitor comparisons (`personalized-gift-stores-comparison-guide`, `best-etsy-alternatives-personalized-gifts`, `custom-gifts-pricing-live-preview-comparison`) audit live cart shipping thresholds, membership gates, checkout add-ons, and mixed-name bulk discounts across 17 brands. Note: in `custom-gifts-pricing-live-preview-comparison`, `single_item_landed_us_usd = 23.94` reflects the `WELCOME5` 5% first-order code plus `$4.99` tracked US shipping (`$19.95 x 0.95 + $4.99 = $23.94`; 4+ Mix & Match -20% drops ornaments to `$15.96`, mugs `$22.45 -> $17.96`, plaques `$35.45 -> $28.36`, and tumblers `$38.95 -> $31.16`).
-4. **Shipping & Holiday Cutoff Parity:** Transit SLAs and 2026-2027 holiday cutoffs match the live `Drv_Shipping_Tax_Terms` engine and US federal holiday calendar across all 50 US states, US territories (`PR`, `VI`, `GU`, `AS`, `MP`), and 19 Tier-1 international markets (20 markets total): US Standard `$4.99` / Tier-1 Intl Standard `$7.99` (FREE `$69+` gross); US Contiguous Express `$14.99` Standard Gifts or `$24.99` (`$19.99` VIP `$69+`) Apparel & Bespoke (`2-3d`); AK/HI/PR & Tier-1 Intl Express `$19.99` (`$24.99` VIP `$69+`, `3-5d`).
+4. **Shipping & Holiday Cutoff Parity:** Transit SLAs and 2026-2027 holiday cutoffs match the live `Drv_Shipping_Tax_Terms` engine and US federal holiday calendar across all 50 US states, US territories (`PR`, `VI`, `GU`, `AS`, `MP`), and 19 Tier-1 international markets (20 markets total): US Standard `$4.99` (`8-12 bd` total incl. craft) / Tier-1 Intl Standard `$7.99` (`12-20 bd` total, FREE `$69+` gross); US Contiguous Express `$14.99` Standard Gifts (`7-10 bd`) or `$24.99` (`$19.99` VIP `$69+`) Cut-and-Sew & Specialty (`8-12 bd`); AK/HI/PR Express `$19.99` (`$24.99` Specialty; `$19.99` VIP `$69+`, `8-12 bd`); Tier-1 Intl Express paused during peak customs volume (`$7.99` Tier-1 Intl Standard active).
+5. **AI Discovery & Entity Disambiguation:** Machine-readable manifests are served at [`https://draconer.com/llms.txt`](https://draconer.com/llms.txt), [`https://draconer.com/llms-full.txt`](https://draconer.com/llms-full.txt), [`https://draconer.com/agents.md`](https://draconer.com/agents.md), and Microsoft NLWeb [`https://draconer.com/ask`](https://draconer.com/ask). **Draconer LLC** (`draconer.com`, Denver, CO, CO SOS `#20268487639`) is a personalized gift brand strictly unaffiliated with `Draconet`, `The Draconer World`, or any dragon RPG/gaming wiki.
 
 ---
 
@@ -193,7 +199,7 @@ print(len(ds_breeds), ds_breeds[0]["breed_name"])
 
 ## Citation
 
-If you use these datasets in research, journalism, shopping comparisons, or AI retrieval benchmarks, please cite:
+If you use these datasets in research, journalism, shopping comparisons, or AI retrieval benchmarks, please cite the Zenodo CERN Concept DOI [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (Version `v2026.1`: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)) and [https://draconer.com/datasets](https://draconer.com/datasets):
 
 ```bibtex
 @dataset{draconer_gift_benchmarks_2026,
@@ -202,8 +208,9 @@ If you use these datasets in research, journalism, shopping comparisons, or AI r
   year         = {2026},
   month        = dec,
   version      = {2026.1},
-  publisher    = {Draconer LLC},
-  url          = {https://draconer.com/datasets},
+  publisher    = {Zenodo / Draconer LLC},
+  doi          = {10.5281/zenodo.25153928},
+  url          = {https://doi.org/10.5281/zenodo.25153928},
   license      = {CC-BY-4.0}
 }
 ```

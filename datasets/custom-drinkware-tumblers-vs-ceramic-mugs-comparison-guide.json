@@ -3,6 +3,11 @@
     "slug": "custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
     "description": "Open CC-BY-4.0 drinkware benchmark comparing 11 oz/15 oz stoneware ceramic mugs against 20 oz-40 oz 304 stainless vacuum tumblers on retention, print method, care, and 4+ bundle cost.",
     "source_url": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.csv",
     "json_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.json",
     "jsonl_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.jsonl",
@@ -12,7 +17,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-03",
     "dateModified": "2026-12-03",
-    "measurementTechnique": "18/8 304 stainless vacuum inspection and kiln glaze adhesion testing across vetted US & international partner print studios",
+    "measurementTechnique": "18/8 304 stainless vacuum inspection and kiln glaze adhesion testing across vetted US & international fulfillment studios",
     "variables": [
         "Steel Grade / Ceramic Density",
         "Thermal Retention Hours",
@@ -31,7 +36,7 @@
             "thermal_retention": "~45 min warm open-top ceramic",
             "care_instructions": "Microwave safe; top-rack dishwasher safe (hand-wash magic mugs)",
             "bulk_4plus_unit_usd": "17.96 (base 22.45; range 15.96-21.56)",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "product_type": "Insulated Stainless Tumblers",
@@ -42,7 +47,7 @@
             "thermal_retention": "Cold up to 24h / Hot up to 12h",
             "care_instructions": "Hand-wash only to preserve vacuum seal and 360-degree print",
             "bulk_4plus_unit_usd": "31.16 (base 38.95; range 23.96-35.96)",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4 (3-5 40oz)"
         }
     ]
 }

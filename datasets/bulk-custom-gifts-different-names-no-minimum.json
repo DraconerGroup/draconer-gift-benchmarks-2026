@@ -3,6 +3,11 @@
     "slug": "bulk-custom-gifts-different-names-no-minimum",
     "description": "Open CC-BY-4.0 multi-name bulk pricing benchmark detailing unit costs, automatic Mix & Match tier savings (2=10%, 3=15%, 4+=20% OFF), $0 per-name setup fees, and $69+ Free US Shipping across team and corporate gift categories.",
     "source_url": "https://draconer.com/pages/bulk-custom-gifts-different-names-no-minimum",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/bulk-custom-gifts-different-names-no-minimum.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.csv",
     "json_url": "https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.json",
     "jsonl_url": "https://draconer.com/datasets/bulk-custom-gifts-different-names-no-minimum.jsonl",

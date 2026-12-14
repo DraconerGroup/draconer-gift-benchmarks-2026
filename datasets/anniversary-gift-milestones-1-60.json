@@ -3,6 +3,11 @@
     "slug": "anniversary-gift-milestones-1-60",
     "description": "Open CC-BY-4.0 structured anniversary reference mapping traditional and modern milestone materials from Year 1 (Paper) through Year 60 (Diamond) to custom Draconer keepsake pairings.",
     "source_url": "https://draconer.com/pages/anniversary-gift-finder-by-year",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/anniversary-gift-milestones-1-60.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/anniversary-gift-milestones-1-60.csv",
     "json_url": "https://draconer.com/datasets/anniversary-gift-milestones-1-60.json",
     "jsonl_url": "https://draconer.com/datasets/anniversary-gift-milestones-1-60.jsonl",
@@ -34,7 +39,7 @@
             "traditional_material": "Cotton",
             "modern_material": "China",
             "recommended_draconer_pairing": "Custom Embroidered-Look Pillow, Woven Blanket, or Ceramic Mug Set",
-            "price_tier_usd": "16.95-54.95"
+            "price_tier_usd": "19.95-54.95"
         },
         {
             "year": "Year 3",

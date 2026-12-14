@@ -3,6 +3,11 @@
     "slug": "custom-ornament-materials-comparison-guide",
     "description": "Open CC-BY-4.0 material benchmark comparing thickness, weight, print resolution, shatter resistance, care, pricing tiers, and turnaround across custom ornament substrates.",
     "source_url": "https://draconer.com/pages/custom-ornament-materials-comparison-guide",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-ornament-materials-comparison-guide.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.csv",
     "json_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.json",
     "jsonl_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.jsonl",
@@ -12,7 +17,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-24",
     "dateModified": "2026-12-09",
-    "measurementTechnique": "80-point optical caliper, weight scale, and accelerated UV inspection across vetted US & international partner print studios for acrylic, birch wood, ceramic, glass, and shaker ornaments",
+    "measurementTechnique": "80-point optical caliper, weight scale, and accelerated UV inspection across vetted US & international fulfillment studios for acrylic, birch wood, ceramic, glass, and shaker ornaments",
     "variables": [
         "Substrate Thickness (mm)",
         "Weight (oz)",
@@ -33,7 +38,7 @@
             "care_instructions": "Wipe gently with dry microfiber cloth",
             "base_price_usd": "19.95",
             "bulk_4plus_price_usd": "15.96",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "material": "Natural Birch / Basswood",
@@ -45,7 +50,7 @@
             "care_instructions": "Keep dry; dust with soft cloth",
             "base_price_usd": "19.95-21.95",
             "bulk_4plus_price_usd": "15.96-17.56",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "material": "Glazed White Ceramic",
@@ -57,7 +62,7 @@
             "care_instructions": "Wipe with damp soft cloth; store padded",
             "base_price_usd": "19.95-22.95",
             "bulk_4plus_price_usd": "15.96-18.36",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "material": "Beveled Tempered Glass",
@@ -69,7 +74,7 @@
             "care_instructions": "Clean with alcohol-free glass cloth",
             "base_price_usd": "21.95-24.95",
             "bulk_4plus_price_usd": "17.56-19.96",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         },
         {
             "material": "Sea-Glass Style & 3D Shaker",
@@ -81,7 +86,7 @@
             "care_instructions": "Wipe dry; avoid soaking sealed chamber",
             "base_price_usd": "19.95-24.95",
             "bulk_4plus_price_usd": "15.96-19.96",
-            "turnaround_business_days": "2-3"
+            "turnaround_business_days": "2-4"
         }
     ]
 }

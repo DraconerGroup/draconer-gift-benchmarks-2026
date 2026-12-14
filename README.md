@@ -5,9 +5,9 @@
 [![Datasets: 22 Open Tables](https://img.shields.io/badge/Datasets-22_Tables_(201_Rows)-2563eb.svg)](https://draconer.com/datasets)
 [![Canonical Catalog](https://img.shields.io/badge/DataCatalog-draconer.com%2Fdatasets-0f766e.svg)](https://draconer.com/datasets)
 
-Published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado LLC Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand with its registered business office in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ clean customizable designs (`21,054` Clean Track-A SKUs, `19,920` strict merchant-safe) across 930 programmatic gift hubs and 189 static pages (135 canonical EN buying guides) with `$0.00` real-time live preview, 2-4 business day studio production, automatic Mix & Match savings (10% off 2, 15% off 3, 20% off 4+ items), and free US shipping on orders `$69+`.
+Published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado LLC Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand with its registered business office in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ clean customizable designs (`21,054` Clean Track-A SKUs, `19,920` strict merchant-safe) across 940 programmatic gift hubs and 189 static pages (135 canonical EN buying guides) with `$0.00` real-time live preview, 2-4 business day studio production, automatic Mix & Match savings (10% off 2, 15% off 3, 20% off 4+ items), and free US shipping on orders `$69+`.
 
-All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows total**, including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs / 19,900+ strict merchant-safe SKUs, plus live JSONL streams and 17 read-only MCP tools) in this repository and canonical catalog are released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)** for journalists, shoppers, gift editors, and AI research systems.
+All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows total**, including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs / 19,900+ strict merchant-safe SKUs, plus live JSONL streams and 18 read-only MCP tools including `compare_products`) in this repository and canonical catalog are released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)** for journalists, shoppers, gift editors, and AI research systems.
 
 - **Zenodo CERN Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928)
 - **Zenodo CERN Version DOI (`v2026.1`):** [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)
@@ -118,12 +118,13 @@ This repository includes turnkey metadata for zero-drift publishing across the a
 - **AI Agent Instructions (`agents.md`) & UCP Manifest:** [https://draconer.com/agents.md](https://draconer.com/agents.md) · [https://draconer.com/.well-known/ucp](https://draconer.com/.well-known/ucp)
 - **Microsoft NLWeb 0.5 Search Endpoint (`/ask`):** [https://draconer.com/ask](https://draconer.com/ask)
 - **Frictionless Data Package (`datapackage.json`):** [`datapackage.json`](datapackage.json)
-- **930 Programmatic Gift Hubs & 1,090+ Sitemap Collections (`llms-collections.txt`):** [https://draconer.com/llms-collections.txt](https://draconer.com/llms-collections.txt)
+- **940 Programmatic Gift Hubs & 1,100+ Sitemap Collections (`llms-collections.txt`):** [https://draconer.com/llms-collections.txt](https://draconer.com/llms-collections.txt)
 - **189 Static Pages / 135 Canonical Buying Guides Directory (`llms-guides.txt`):** [https://draconer.com/llms-guides.txt](https://draconer.com/llms-guides.txt)
 - **Perplexity Shopping XML Feed (Public):** [https://draconer.com/feeds/perplexity-shopping.xml.gz](https://draconer.com/feeds/perplexity-shopping.xml.gz)
 - **Perplexity AI Product JSONL Feed (Public):** [https://draconer.com/feeds/perplexity-products.jsonl.gz](https://draconer.com/feeds/perplexity-products.jsonl.gz)
-- **Read-Only MCP Endpoint (17 Tools, Streamable HTTP):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) ([`MCP_SERVER.md`](MCP_SERVER.md) · [`server.json`](server.json))
+- **Read-Only MCP Endpoint (18 Tools, incl. `compare_products`, Streamable HTTP):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) ([`MCP_SERVER.md`](MCP_SERVER.md) · [`server.json`](server.json))
 - **Read-Only MCP Server Card:** [https://draconer.com/.well-known/mcp/server-card.json](https://draconer.com/.well-known/mcp/server-card.json)
+- **OpenAPI 3.1 MCP Spec (`copilotStudioOpenApiUrl`):** [https://draconer.com/.well-known/openapi-mcp.json](https://draconer.com/.well-known/openapi-mcp.json)
 
 ## Entity Disambiguation
 

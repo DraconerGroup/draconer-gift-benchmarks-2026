@@ -3,6 +3,11 @@
     "slug": "corporate-bulk-mix-match-pricing-tiers-2026",
     "description": "Open CC-BY-4.0 landed-cost pricing table comparing 1-unit no-minimum orders, automatic 2/3/4+ Mix & Match 10%-20% tiers, VIP89_15 (15% OFF $89+), and $69+ Free US Shipping with unique individual names at $0 setup fee.",
     "source_url": "https://draconer.com/pages/bulk-gift-pricing-calculator",
+    "sameAs": [
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/corporate-bulk-mix-match-pricing-tiers-2026.json",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+    ],
     "csv_url": "https://draconer.com/datasets/corporate-bulk-mix-match-pricing-tiers-2026.csv",
     "json_url": "https://draconer.com/datasets/corporate-bulk-mix-match-pricing-tiers-2026.json",
     "jsonl_url": "https://draconer.com/datasets/corporate-bulk-mix-match-pricing-tiers-2026.jsonl",
@@ -38,7 +43,7 @@
             "min_qty": "2",
             "unique_names_per_unit": "Yes (2 different names/SKUs)",
             "setup_fee_usd": "0.00",
-            "discount_rule": "Automatic 10% OFF (or TAKE10 $10 off $45+)",
+            "discount_rule": "Automatic 10% OFF (or TAKE10 $10 off $75+)",
             "sample_25usd_item_net_unit_usd": "22.50",
             "gross_subtotal_threshold_free_us_ship": "69.00",
             "effective_us_shipping_usd": "4.99"
