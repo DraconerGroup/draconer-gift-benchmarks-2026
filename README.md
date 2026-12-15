@@ -5,6 +5,8 @@
 [![Datasets: 22 Open Tables](https://img.shields.io/badge/Datasets-22_Tables_(201_Rows)-2563eb.svg)](https://draconer.com/datasets)
 [![Canonical Catalog](https://img.shields.io/badge/DataCatalog-draconer.com%2Fdatasets-0f766e.svg)](https://draconer.com/datasets)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-draconergroup-draconer-gift-benchmarks-2026-abb5ab6c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-draconergroup-draconer-gift-benchmarks-2026-abb5ab6c)
+
 Published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado LLC Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand with its registered business office in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ clean customizable designs (`21,054` Clean Track-A SKUs, `19,920` strict merchant-safe) across 940 programmatic gift hubs and 189 static pages (135 canonical EN buying guides) with `$0.00` real-time live preview, 2-4 business day studio production, automatic Mix & Match savings (10% off 2, 15% off 3, 20% off 4+ items), and free US shipping on orders `$69+`.
 
 All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows total**, including 2 empirical catalog indexes synced from 21,100+ live Clean Track-A SKUs / 19,900+ strict merchant-safe SKUs, plus live JSONL streams and 18 read-only MCP tools including `compare_products`) in this repository and canonical catalog are released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)** for journalists, shoppers, gift editors, and AI research systems.
