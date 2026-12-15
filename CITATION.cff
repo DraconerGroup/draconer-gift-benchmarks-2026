@@ -36,6 +36,15 @@ authors:
     country: "US"
     email: "contact@draconer.com"
     website: "https://draconer.com/pages/about-us"
+  - family-names: "Tran"
+    given-names: "Thanh Tung"
+    affiliation: "Draconer LLC"
+    orcid: "https://orcid.org/0009-0008-8509-9025"
+    city: "Denver"
+    region: "CO"
+    country: "US"
+    email: "contact@draconer.com"
+    website: "https://draconer.com/datasets"
 contact:
   - name: "Draconer Support & Research Desk"
     email: "contact@draconer.com"
@@ -54,11 +63,23 @@ identifiers:
     value: "https://draconer.com/llms.txt"
     description: "Machine-readable AI knowledge and dataset manifest"
   - type: url
+    value: "https://draconer.com/brand-facts.json"
+    description: "Machine-readable canonical brand facts and entity credentials JSON"
+  - type: url
+    value: "https://draconer.com/pages/press"
+    description: "Draconer Pressroom, media kit, and entity disambiguation page"
+  - type: url
     value: "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     description: "Hugging Face Hub open dataset mirror"
   - type: url
     value: "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
     description: "Kaggle Datasets open mirror"
+  - type: url
+    value: "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026"
+    description: "GitLab public dataset and documentation mirror"
+  - type: url
+    value: "https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2"
+    description: "Official MCP Registry v1.4.2 listing for com.draconer/ucp-mcp"
 keywords:
   - personalized gifts
   - custom photo gifts
