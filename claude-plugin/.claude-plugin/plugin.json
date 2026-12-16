@@ -10,6 +10,11 @@
   "homepage": "https://draconer.com",
   "repository": "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
   "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://draconer.com/pages/privacy-policy",
+  "termsOfServiceUrl": "https://draconer.com/pages/terms-of-service",
+  "supportUrl": "https://draconer.com/pages/contact-us",
+  "documentationUrl": "https://draconer.com/agents.md",
   "keywords": [
     "personalized-gifts",
     "custom-gifts",
