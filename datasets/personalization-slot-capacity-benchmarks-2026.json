@@ -1,12 +1,14 @@
 {
-    "dataset": "Draconer Multi-Name, Multi-Pet & Family Crossword Personalization Slot Capacity Dataset (2026)",
+    "dataset": "Draconer Multi-Name, Multi-Pet & Family Crossword Personalization Slot Capacity Dataset (2026-2027)",
     "slug": "personalization-slot-capacity-benchmarks-2026",
     "description": "Open CC-BY-4.0 personalization capacity benchmark detailing supported slot tiers from 1 to 30 custom names, characters, pets, and birth-month flowers with $0 per-slot fees and <1s live preview.",
     "source_url": "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalization-slot-capacity-benchmarks-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
-        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://www.wikidata.org/wiki/Q142614771"
     ],
     "csv_url": "https://draconer.com/datasets/personalization-slot-capacity-benchmarks-2026.csv",
     "json_url": "https://draconer.com/datasets/personalization-slot-capacity-benchmarks-2026.json",

@@ -1,11 +1,11 @@
 product_category,sku_count,min_price_usd,p25_price_usd,median_price_usd,p75_price_usd,max_price_usd,under_25_share_pct,bulk_4plus_median_usd,under_20_share_pct,bulk_4plus_under_15_share_pct
-"Ornaments (Acrylic, Wood, Ceramic & Glass)",3329,13.95,17.95,17.99,19.95,49.99,96.2%,14.39,89.6%,61.5%
-"Acrylic Plaques & LED Night Lights",1773,14.95,26.95,31.45,34.95,80.45,18.3%,25.16,4.3%,0.8%
-"Ceramic, Accent & Magic Coffee Mugs",1386,14.95,22.45,22.95,22.95,44.99,91.5%,18.36,1.5%,0.8%
-"Insulated Stainless Tumblers (20-40 oz)",696,17.95,26.95,29.95,35.99,49.99,1.4%,23.96,1.1%,1.1%
-"Window Hanging Suncatchers",296,16.45,24.45,26.95,30.95,35.95,31.8%,21.56,3.4%,2.0%
-"Fleece, Sherpa & Woven Blankets",1498,16.45,31.95,35.99,44.95,80.95,16.2%,28.79,4.6%,2.2%
-"Wood & Metal Wall/Door Signs & Doormats",796,13.95,26.98,31.45,35.95,49.45,4.5%,25.16,1.8%,1.1%
-"Custom Apparel (Tees, Hoodies & Sweaters)",1717,14.45,24.45,26.95,35.95,89.95,40.9%,21.56,2.2%,0.9%
-"Leather Handbags, Totes & Accessories",1438,13.95,19.99,26.95,29.95,77.45,42.1%,21.56,25.9%,16.8%
-"Whiskey Glasses, Decanters & Barware",537,13.95,26.95,26.95,34.95,85.95,19.4%,21.56,2.2%,0.9%
+"Ornaments (Acrylic, Wood, Ceramic & Glass)",3506,14.95,17.95,17.99,19.95,49.99,96.1%,14.39,89.1%,60.3%
+"Acrylic Plaques & LED Night Lights",1876,20.95,26.95,30.95,34.95,80.45,12.8%,24.76,0.0%,0.0%
+"Ceramic, Accent & Magic Coffee Mugs",1440,14.95,22.45,22.95,22.95,73.95,86.7%,18.36,0.6%,0.1%
+"Insulated Stainless Tumblers (20-40 oz)",747,15.00,28.95,29.95,38.95,49.99,0.1%,23.96,0.1%,0.1%
+"Window Hanging Suncatchers",312,16.99,24.45,26.95,30.95,39.95,35.3%,21.56,2.2%,1.3%
+"Fleece, Sherpa & Woven Blankets",1622,20.95,34.95,35.99,49.95,97.95,0.4%,28.79,0.0%,0.0%
+"Wood & Metal Wall/Door Signs & Doormats",855,14.95,30.95,32.95,35.95,49.45,0.8%,26.36,0.7%,0.7%
+"Custom Apparel (Tees, Hoodies & Sweaters)",1886,19.45,24.95,34.95,41.45,96.95,31.9%,27.96,0.1%,0.0%
+"Leather Handbags, Totes & Accessories",1568,14.95,24.95,26.95,29.95,77.45,39.9%,21.56,12.8%,6.8%
+"Whiskey Glasses, Decanters & Barware",559,26.95,26.95,26.95,34.95,85.95,0.0%,21.56,0.0%,0.0%

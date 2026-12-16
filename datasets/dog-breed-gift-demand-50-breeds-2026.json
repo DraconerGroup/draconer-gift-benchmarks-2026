@@ -1,12 +1,14 @@
 {
-    "dataset": "Draconer Top 50 Supported Dog Breeds Personalized Gift Demand Dataset (2026)",
+    "dataset": "Draconer Top 50 Supported Dog Breeds Personalized Gift Demand Dataset (2026-2027)",
     "slug": "dog-breed-gift-demand-50-breeds-2026",
     "description": "Open CC-BY-4.0 reference dataset indexing the top 50 dog breeds supported across Draconer custom pet-art templates, multi-breed hubs, coat-color variants, and AI photo live preview gifts.",
     "source_url": "https://draconer.com/pages/personalized-multi-pet-dog-cat-breed-customization-guide",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/dog-breed-gift-demand-50-breeds-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
-        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://www.wikidata.org/wiki/Q142614771"
     ],
     "csv_url": "https://draconer.com/datasets/dog-breed-gift-demand-50-breeds-2026.csv",
     "json_url": "https://draconer.com/datasets/dog-breed-gift-demand-50-breeds-2026.json",
@@ -17,7 +19,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-03",
     "dateModified": "2026-12-03",
-    "measurementTechnique": "Catalog taxonomy audit across 940 programmatic sub-collections and 250+ illustrated pet breed template assets on draconer.com",
+    "measurementTechnique": "Catalog taxonomy audit across 1,055 programmatic sub-collections and 250+ illustrated pet breed template assets on draconer.com",
     "variables": [
         "Breed Rank & Name",
         "AKC / Size Group",

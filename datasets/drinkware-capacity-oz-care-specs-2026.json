@@ -1,12 +1,14 @@
 {
-    "dataset": "Draconer Custom Drinkware Capacity (oz/ml), Material & Care Specs Dataset (2026)",
+    "dataset": "Draconer Custom Drinkware Capacity (oz/ml), Material & Care Specs Dataset (2026-2027)",
     "slug": "drinkware-capacity-oz-care-specs-2026",
     "description": "Open CC-BY-4.0 drinkware specification dataset covering 11oz/15oz ceramic, accent, and magic color-changing mugs, 20oz/30oz/40oz insulated tumblers, and whiskey/beer glasses.",
     "source_url": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/drinkware-capacity-oz-care-specs-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
-        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://www.wikidata.org/wiki/Q142614771"
     ],
     "csv_url": "https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.csv",
     "json_url": "https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.json",

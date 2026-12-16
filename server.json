@@ -7,11 +7,20 @@
   "websiteUrl": "https://draconer.com",
   "icons": [
     {
-      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/icon-512x512.png",
+      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/chatgpt-app-icon-light-512.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
-      ]
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/chatgpt-app-icon-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "dark"
     },
     {
       "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/icon-192x192.png",
@@ -39,6 +48,9 @@
       "documentationUrl": "https://draconer.com/agents.md",
       "discoveryManifestUrl": "https://draconer.com/.well-known/mcp.json",
       "datasetsCatalogUrl": "https://draconer.com/datasets",
+      "brandFactsUrl": "https://draconer.com/brand-facts.json",
+      "pressroomUrl": "https://draconer.com/pages/press",
+      "zenodoDoiUrl": "https://doi.org/10.5281/zenodo.25153928",
       "protocolVersion": "2025-11-25",
       "authentication": "none",
       "toolCount": 18,

@@ -1,12 +1,14 @@
 {
-    "dataset": "Draconer Custom Blanket Fabric GSM, Sizes & Care Specs Dataset (2026)",
+    "dataset": "Draconer Custom Blanket Fabric GSM, Sizes & Care Specs Dataset (2026-2027)",
     "slug": "blanket-fabric-gsm-sizes-2026",
     "description": "Open CC-BY-4.0 custom photo blanket benchmark comparing Fleece, Sherpa, and Woven Jacquard GSM weight, 30x40 / 50x60 / 60x80 inch sizes, target print DPI, care instructions, and 4+ Mix & Match pricing.",
     "source_url": "https://draconer.com/pages/custom-photo-blankets-guide-fleece-sherpa-woven",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/blanket-fabric-gsm-sizes-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
-        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://www.wikidata.org/wiki/Q142614771"
     ],
     "csv_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.csv",
     "json_url": "https://draconer.com/datasets/blanket-fabric-gsm-sizes-2026.json",

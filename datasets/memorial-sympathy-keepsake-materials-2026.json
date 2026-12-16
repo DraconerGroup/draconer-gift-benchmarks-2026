@@ -1,12 +1,14 @@
 {
-    "dataset": "Draconer Memorial & Sympathy Keepsake Indoor vs Outdoor Materials Dataset (2026)",
+    "dataset": "Draconer Memorial & Sympathy Keepsake Indoor vs Outdoor Materials Dataset (2026-2027)",
     "slug": "memorial-sympathy-keepsake-materials-2026",
     "description": "Open CC-BY-4.0 bereavement and pet-memorial material specification dataset comparing indoor optical acrylic, stained-glass suncatchers, outdoor weatherproof garden stones, and memorial wind chimes.",
     "source_url": "https://draconer.com/pages/best-personalized-sympathy-bereavement-gifts-guide",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/memorial-sympathy-keepsake-materials-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
-        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://www.wikidata.org/wiki/Q142614771"
     ],
     "csv_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.csv",
     "json_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.json",

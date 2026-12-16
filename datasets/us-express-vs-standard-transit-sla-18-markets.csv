@@ -1,8 +1,8 @@
 market_region,iso_codes,std_rate_usd,free_std_threshold_usd,express_rate_usd,express_vip_69plus_usd,std_transit_days,express_transit_days,incoterm_and_carriers
 "United States (Contiguous 48 States + DC)",US,4.99,69.00,"14.99 (24.99 specialty)","14.99 (19.99 specialty)","8-12 US Studio (10-15 Specialty, incl. crafting)","7-10 US Studio (8-12 Specialty, incl. crafting)","Domestic US | USPS Ground Advantage / Priority, UPS, FedEx"
 "Alaska, Hawaii & US Territories (AK, HI, PR, VI, GU, AS, MP)","AK, HI, PR, VI, GU, AS, MP",4.99,69.00,"19.99 (24.99 specialty)",19.99,"10-15 US Studio (12-17 Specialty, incl. crafting)","8-12 US Studio (9-13 Specialty, incl. crafting)","USPS Ground Advantage (Surface) / USPS Priority Mail (Express Air)"
-Canada,CA,7.99,69.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Canada Post Expedited, UniUni, DHL"
-"United Kingdom",GB,7.99,69.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Royal Mail Tracked 48/24, Evri, DPD UK"
-"Western & Central Europe (DE, FR, IT, ES, PT, NL, BE, AT, CH, IE, PL)","DE, FR, IT, ES, PT, NL, BE, AT, CH, IE, PL",7.99,69.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | DHL Paket, La Poste, PostNL, Correos, An Post, Poczta Polska"
-"Nordics (SE, NO, DK, FI)","SE, NO, DK, FI",7.99,69.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | PostNord, Bring, Posti"
-"Australia & New Zealand","AU, NZ",7.99,69.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Australia Post eParcel, StarTrack, NZ Post"
+Canada,CA,7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Canada Post Expedited, UniUni, DHL"
+"United Kingdom",GB,7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Royal Mail Tracked 48/24, Evri, DPD UK"
+"Western & Central Europe (DE, FR, IT, ES, PT, NL, BE, AT, CH, IE, PL)","DE, FR, IT, ES, PT, NL, BE, AT, CH, IE, PL",7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | DHL Paket, La Poste, PostNL, Correos, An Post, Poczta Polska"
+"Nordics (SE, NO, DK, FI)","SE, NO, DK, FI",7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | PostNord, Bring, Posti"
+"Australia & New Zealand","AU, NZ",7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Australia Post eParcel, StarTrack, NZ Post"

@@ -1,12 +1,14 @@
 {
-    "dataset": "2026 Personalized Gift Stores 17-Brand Feature & Landed Cost Benchmark Dataset",
+    "dataset": "2026-2027 Personalized Gift Stores 17-Brand Feature & Landed Cost Benchmark Dataset",
     "slug": "personalized-gift-stores-comparison-guide",
     "description": "Open CC-BY-4.0 17-brand comparison of Draconer vs. 14 active personalized gift rivals (Macorner, Wander Prints, Callie, Personalization Mall, Uncommon Goods, PersonalFury, Gossby, Famvibe, TrendingCustom, Wrappiness, PawfectHouse, Gearcustoms, Homacus, Macustom) plus Etsy and Shutterfly on live preview, AI photo art, personalization fees, multi-name bulk discounts, 4-item US shipping, checkout add-ons, edit windows, and defect policies.",
     "source_url": "https://draconer.com/pages/personalized-gift-stores-comparison-guide",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-gift-stores-comparison-guide.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
-        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
+        "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://www.wikidata.org/wiki/Q142614771"
     ],
     "csv_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.json",
@@ -16,7 +18,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-27",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-16",
     "measurementTechnique": "Verified 2026 structured checkout, shipping-cart, and customizer audit across 16 named personalized gift retailers and Draconer studio fulfillment policies",
     "variables": [
         "Real-Time Live Preview & AI Art",
@@ -70,7 +72,7 @@
             "checkout_addons_membership": "Optional $3.95-$5.95 gift box / rush add-ons",
             "typo_edit_cancel_window": "24-hour email support ticket then 30% cancellation/restocking fee",
             "turnaround_and_defect_policy": "9-13 business days standard transit ($36 rush); 30-day defect claim",
-            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.95-$31.95 ($19.95-$25.95 + $6.00) | 4-item ~$86.99-$92.95"
+            "typical_1_vs_4_ornament_landed_us_usd": "1-item ~$25.95-$31.95 ($19.95-$25.95 + $6.00) | 4-item ~$91.77-$97.72"
         },
         {
             "brand": "Personalization Mall",
