@@ -5,6 +5,7 @@
     "source_url": "https://draconer.com/pages/shipping-policy",
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/us-express-vs-standard-transit-sla-18-markets.json",
+        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/us-express-vs-standard-transit-sla-18-markets.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
         "https://doi.org/10.5281/zenodo.25153928",

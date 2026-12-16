@@ -9,6 +9,7 @@ Exposes **18 read-only tools**, **4 URI resource templates**, and **20 discovery
 - **Server Version:** `1.4.2` (`18` read-only tools)
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
+- **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
 - **SEP-1649 Server Card:** `https://draconer.com/.well-known/mcp/server-card.json`
 - **OpenAPI 3.0.1 MCP Spec (`copilotStudioOpenApiUrl`):** `https://draconer.com/.well-known/openapi-mcp.json`
 - **MCP Discovery Manifest:** `https://draconer.com/.well-known/mcp.json`

@@ -7,7 +7,7 @@
   "websiteUrl": "https://draconer.com",
   "icons": [
     {
-      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/chatgpt-app-icon-light-512.png",
+      "src": "https://draconer.com/wp-content/plugins/drv-woo-personalize-bridge/assets/draconer-mcp-icon-light-512.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
@@ -15,7 +15,7 @@
       "theme": "light"
     },
     {
-      "src": "https://draconer.com/wp-content/themes/draconer-parity/assets/chatgpt-app-icon-dark-512.png",
+      "src": "https://draconer.com/wp-content/plugins/drv-woo-personalize-bridge/assets/draconer-mcp-icon-dark-512.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
