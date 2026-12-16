@@ -2,7 +2,7 @@
 
 Public, unauthenticated **Streamable HTTP** Model Context Protocol (MCP) server for **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Denver, Colorado).
 
-Exposes **18 read-only tools**, **4 URI resource templates**, and **20 discovery resources** across Draconer's verified personalized gift catalog (`21,000+` clean Track-A SKUs, `19,919` strict merchant-safe, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, `$69+` free tracked US shipping, `1,055` programmatic gift hubs, `189` static pages [`135` canonical buying guides], and `22` CC-BY-4.0 benchmark datasets).
+Exposes **18 read-only tools**, **8 prompts**, **5 URI resource templates** (including `draconer://llms/products/{pillar}` across **52 niche product shards**), and **29 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`21,000+` clean Track-A SKUs, `19,919` strict merchant-safe, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69+` free tracked US shipping, `1,139` programmatic gift hubs, `204` static pages [`150` canonical buying guides], and `22` CC-BY-4.0 benchmark datasets).
 
 ## Live Connection Details
 
@@ -49,6 +49,11 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 - `draconer://collection/{slug}`: SKU count, price span, and canonical URL across curated & `1,055` programmatic hubs.
 - `draconer://guide/{slug}`: Structured Markdown guide content across `135` canonical buying & comparison guides (`189` static pages total).
 - `draconer://dataset/{slug}`: Read any of the `22` open **CC-BY-4.0** benchmark datasets (append `.csv` or `.jsonl` for tabular/streaming output).
+- `draconer://llms/products/{pillar}`: Read up to 250 Clean Track-A personalized SKUs with `4+` bulk pricing and crafting SLA across all `52` category/niche shards (e.g. `blankets-quilts`, `suncatchers`, `dog-breeds`, `corporate-bulk`, `luxury-over-50`).
+
+## Official Claude Plugin Bundle (`claude-plugin/`)
+
+Install the official read-only **Draconer Gift Concierge** plugin bundle for Claude, Claude Code, and Claude Cowork directly from [`claude-plugin/`](claude-plugin/) (includes `draconer-gift-concierge` skill, `/gift-finder`, `/bulk-quote`, `/compare-gifts` commands, `512x512` icon, and live MCP server binding to `https://draconer.com/api/ucp/mcp`).
 
 ## Quick Verification (`curl`)
 

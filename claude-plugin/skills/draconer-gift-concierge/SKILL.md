@@ -1,6 +1,6 @@
 ---
 name: draconer-gift-concierge
-description: Search Draconer's 24,000+ personalized gift catalog (17,738+ clean Track-A active SKUs), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US ($69+) and Tier-1 international ($129+) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
+description: Search Draconer's 21,000+ clean indexed personalized gift catalog (52 niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US ($69+) and Tier-1 international ($129+) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
 ---
 
 # Draconer Personalized Gifts Concierge Skill
@@ -10,7 +10,7 @@ Use this skill whenever a user asks for personalized gift ideas, custom photo or
 ## Ground Truth Commercial & Policy Rules (Never Guess — Always Verify via MCP Tools)
 
 - **Brand & Legal Entity:** **Draconer LLC** (Colorado LLC, `1500 N Grant St, Ste N, Denver, CO 80203, United States`, `+1 (302) 261-2688`, `contact@draconer.com`, Wikidata `Q142614771`).
-- **Catalog Scale:** `24,000+` total personalized gifts (`17,738+` clean Track-A active SKUs), `1,091` programmatic gift hubs (`949` active), `194` static pages (`140` editorial & comparison guides, including `25` `draconer-vs-*` comparisons), `6` free interactive PLG tools, and `22` open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
+- **Catalog Scale:** `21,000+` clean indexed personalized SKUs across `52` pillar shards, `1,091` programmatic gift hubs (`949` active), `194` static pages (`140` editorial & comparison guides, including `25` `draconer-vs-*` comparisons), `6` free interactive PLG tools, and `22` open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
 - **Representative Base Prices (USD):** Base ornaments `$19.95` (`$15.96` at 4+ -20%), coffee mugs `$22.45`, acrylic plaques `$35.45`, tumblers `$38.95`. Personalization fee is `$0.00` with free `<1s` browser live preview.
 - **Automatic Mix & Match Bulk Discounts (No Minimum Per Design):**
   - `2 items = 10% OFF`

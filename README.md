@@ -4,6 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Datasets: 22 Open Tables](https://img.shields.io/badge/Datasets-22_Tables_(201_Rows)-2563eb.svg)](https://draconer.com/datasets)
 [![Canonical Catalog](https://img.shields.io/badge/DataCatalog-draconer.com%2Fdatasets-0f766e.svg)](https://draconer.com/datasets)
+[![Claude Directory](https://img.shields.io/badge/Claude_Directory-LIVE_Connector-d97706.svg)](https://claude.ai/directory/draconer-personalized-gifts)
 
 Published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado LLC Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand with its registered business office in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 21,000+ clean customizable designs (`21,054` Clean Track-A SKUs, `19,920` strict merchant-safe) across 1,075 programmatic gift hubs and 194 static pages (140 canonical EN buying guides) with `$0.00` real-time live preview, 2-4 business day studio production, automatic Mix & Match savings (10% off 2, 15% off 3, 20% off 4+ items), and free US shipping on orders `$69+`.
 
@@ -18,6 +19,8 @@ All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows to
 - **ORCID Maintainer ID:** [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Thanh Tung Tran`, affiliation `Draconer LLC`)
 - **Official MCP Registry (`v1.4.2`, `com.draconer/ucp-mcp`):** [https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2](https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2)
 - **Verified Glama MCP Connector (`v1.4.2`, 18 Read-Only Tools):** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
+- **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (`18` read-only tools, `29` resources, `5` URI templates across `52` product shards, In-chat MCP Apps UI, No Auth)
+- **Official Claude Plugin Bundle (`claude-plugin/`):** [`claude-plugin/`](claude-plugin/) (`draconer-gift-concierge` skill + `/gift-finder`, `/bulk-quote`, `/compare-gifts` commands)
 - **Canonical HTML DataCatalog (Schema.org `DataCatalog` + `Dataset`):** [https://draconer.com/datasets](https://draconer.com/datasets)
 - **Canonical Brand Facts JSON (Machine-Readable Entity Spec):** [https://draconer.com/brand-facts.json](https://draconer.com/brand-facts.json)
 - **Pressroom & Media Kit (Logos, Charts & Credentials):** [https://draconer.com/pages/press](https://draconer.com/pages/press)
@@ -167,8 +170,9 @@ This repository includes turnkey metadata for zero-drift publishing across the a
 - **AI Agent Instructions (`agents.md`) & UCP Manifest:** [https://draconer.com/agents.md](https://draconer.com/agents.md) · [https://draconer.com/.well-known/ucp](https://draconer.com/.well-known/ucp)
 - **Microsoft NLWeb 0.5 Search Endpoint (`/ask`):** [https://draconer.com/ask](https://draconer.com/ask)
 - **Frictionless Data Package (`datapackage.json`):** [`datapackage.json`](datapackage.json)
-- **1,075 Programmatic Gift Hubs & 1,100+ Sitemap Collections (`llms-collections.txt`):** [https://draconer.com/llms-collections.txt](https://draconer.com/llms-collections.txt)
-- **194 Static Pages / 140 Canonical Buying Guides Directory (`llms-guides.txt`):** [https://draconer.com/llms-guides.txt](https://draconer.com/llms-guides.txt)
+- **1,139 Programmatic Gift Hubs & 1,100+ Sitemap Collections (`llms-collections.txt` / `-2.txt` / `-3.txt`):** [https://draconer.com/llms-collections.txt](https://draconer.com/llms-collections.txt) · [https://draconer.com/llms-collections-2.txt](https://draconer.com/llms-collections-2.txt) · [https://draconer.com/llms-collections-3.txt](https://draconer.com/llms-collections-3.txt)
+- **204 Static Pages / 150 Canonical Buying Guides Directory (`llms-guides.txt`):** [https://draconer.com/llms-guides.txt](https://draconer.com/llms-guides.txt)
+- **52 Category & Niche Product Shards (`llms-products.txt`):** [https://draconer.com/llms-products.txt](https://draconer.com/llms-products.txt)
 - **Perplexity Shopping XML Feed (Public):** [https://draconer.com/feeds/perplexity-shopping.xml.gz](https://draconer.com/feeds/perplexity-shopping.xml.gz)
 - **Perplexity AI Product JSONL Feed (Public):** [https://draconer.com/feeds/perplexity-products.jsonl.gz](https://draconer.com/feeds/perplexity-products.jsonl.gz)
 - **Read-Only MCP Endpoint (`v1.4.2`, 18 Read-Only Tools, incl. `compare_products`, Streamable HTTP):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) ([`MCP_SERVER.md`](MCP_SERVER.md) · [`server.json`](server.json))

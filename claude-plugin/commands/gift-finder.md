@@ -4,7 +4,7 @@ description: Find top personalized gifts by recipient, occasion, budget, and cus
 
 # Personalized Gift Finder
 
-Help the user discover the best personalized gift options from Draconer's 24,000+ custom catalog (`$ARGUMENTS`).
+Help the user discover the best personalized gift options from Draconer's 21,000+ clean indexed custom catalog (`$ARGUMENTS`).
 
 ## Steps
 1. Call `get_gift_recommendations` or `search_products` using the user's recipient, occasion, theme/breed, budget (`max_price`), and `has_live_preview: true`.
