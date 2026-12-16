@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "draconer-gifts": {
+      "type": "http",
+      "url": "https://draconer.com/api/ucp/mcp",
+      "headers": {
+        "X-Drv-Agent-Source": "claude"
+      }
+    }
+  }
+}
