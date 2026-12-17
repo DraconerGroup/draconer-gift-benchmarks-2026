@@ -1,28 +1,28 @@
-# Draconer Gift Concierge — Official Claude Plugin Bundle
+# Draconer Gift Concierge
 
-Find, compare, and personalize gifts across **21,000+ clean indexed personalized designs** from **Draconer LLC** (`draconer.com`) directly inside Claude. This official read-only plugin bundle connects to Draconer's live Streamable HTTP MCP server with open anonymous access and includes a specialized gift-concierge skill plus three slash commands for rapid gift discovery, multi-name bulk quoting, and side-by-side store comparisons.
+Discover, compare, and personalize custom keepsakes across more than 21,000 personalized designs from Draconer LLC directly inside Claude.
 
-## What You Can Do
+## Capabilities
 
-- **Search & Filter 21,000+ Clean Indexed Personalized Gifts:** Find custom ornaments, coffee mugs, insulated tumblers, acrylic LED plaques, woven blankets, pet portraits (250+ dog and cat breeds), birth-flower bouquets, and star maps by recipient, occasion, budget, material, and slot capacity (up to 30 custom names).
-- **Instant Free Live Preview Handoff:** Generate prefilled `draconer.com` product preview links with recipient names, variant selections, bundle quantities, and eligible promo codes (`WELCOME5` 5% off first order, `GIFT12` 12% off USD 49+, `TAKE10` USD 10 off USD 75+, `VIP89_15` 15% off USD 89+) so buyers proof their design in under one second before checkout.
-- **Automatic Mix & Match Bulk Quotes:** Calculate exact landed totals for team, family, bridesmaid, teacher, or corporate orders with automatic volume tiers (2 items = 10% off, 3 items = 15% off, 4+ items = 20% off) — even when every item has a different name, photo, or design.
-- **Verified US & Tier-1 International Shipping SLAs:** Check real-time studio crafting and delivery dates for US Standard (USD 4.99 flat, free at USD 69.00+), US Express Priority (USD 14.99 Light / USD 17.99 Medium / USD 24.99 Heavy, with VIP USD 69+ rates), and Tier-1 International Standard (USD 7.99 flat, free at USD 129.00+ across 20 markets).
-- **Buyer Risk Protection & Open Data:** Every custom order includes a 2-hour free self-service typo edit window and a 30-day free defect replacement guarantee. Pricing benchmarks are published as 22 open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
+- **Personalized Gift Discovery:** Browse custom ornaments, coffee mugs, insulated tumblers, acrylic LED plaques, woven blankets, pet portraits across 250+ dog and cat breeds, birth-flower bouquets, and star maps filtered by recipient, occasion, budget, material, and customization slot count up to 30 custom names.
+- **Instant Free Live Preview:** Review personalized names, dates, pet breeds, variant selections, bundle quantities, and eligible savings codes (WELCOME5 for 5 percent off a first order, GIFT12 for 12 percent off orders of 49 USD or more, TAKE10 for 10 USD off orders of 75 USD or more, VIP89_15 for 15 percent off orders of 89 USD or more) with instant browser previews before checkout.
+- **Automatic Mix and Match Volume Savings:** Estimate landed totals for family, wedding party, teacher, nurse, or corporate group gifts with automatic cart savings (2 items save 10 percent, 3 items save 15 percent, 4 or more items save 20 percent) even when every piece has a different name, photo, or design.
+- **US and International Delivery Estimates:** Check studio crafting windows and shipping estimates for United States Standard shipping (4.99 USD flat, free at 69 USD or more), United States Express Priority tiers, and Tier-1 International Standard shipping (7.99 USD flat, free at 129 USD or more across 20 markets).
+- **Buyer Protection:** Every custom order includes a 2-hour free typo edit window and a 30-day free replacement guarantee for damaged, defective, or misprinted items.
 
-## Included Slash Commands
+## Included Workflows
 
-- `/gift-finder` — Discover top personalized gifts by recipient, occasion, budget, and custom slot capacity with prefilled live-preview links.
-- `/bulk-quote` — Compute exact Mix & Match bulk totals (-10% / -15% / -20%), shipping thresholds (USD 69+ US / USD 129+ Tier-1 International), and delivery dates for mixed-name group orders.
-- `/compare-gifts` — Compare 2–4 personalized gifts side by side or benchmark Draconer against Etsy, Personalization Mall, Shutterfly, and other custom gift stores.
+- **Gift Finder:** Suggest top personalized gifts by recipient, occasion, budget, and slot count.
+- **Bulk Quote:** Estimate Mix and Match multi-item totals, shipping thresholds, and arrival dates for group orders.
+- **Gift Comparison:** Compare 2 to 4 personalized items side by side or compare Draconer policies with other custom gift shops.
 
-## Privacy & Safety
+## Privacy and Safety
 
-All 18 MCP tools are strictly read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`) and do not collect or store personal data. Buyers review their live preview and complete checkout directly on `draconer.com`.
+All tools are strictly read-only and do not collect or store personal data. Buyers review their live preview and complete checkout directly with Draconer.
 
-## Support & Legal
+## Publisher and Support
 
-- **Publisher:** Draconer LLC (1500 N Grant St, Ste N, Denver, CO 80203, United States)
-- **Website:** draconer.com
-- **Support:** contact@draconer.com | +1 (302) 261-2688
+- **Publisher:** Draconer LLC, 1500 N Grant St, Ste N, Denver, CO 80203, United States
+- **Support Email:** contact@draconer.com
+- **Telephone:** +1 (302) 261-2688
 - **License:** MIT
