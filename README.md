@@ -7,7 +7,7 @@
 [![Claude Directory](https://img.shields.io/badge/Claude_Directory-LIVE_Connector-d97706.svg)](https://claude.ai/directory/draconer-personalized-gifts)
 [![Claude Desktop .mcpb](https://img.shields.io/badge/Claude_Desktop-.mcpb_v1.5.0-7c3aed.svg)](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/releases/tag/mcpb-v1.5.0)
 
-Published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado LLC Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand with its registered business office in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 22,000+ clean indexed customizable designs (`24,000+` total studio catalog) across 1,140 programmatic gift hubs (891 active) and 206 static pages (150 canonical EN buying guides) with `$0.00` real-time live preview, 2-4 business day studio production, automatic Mix & Match savings (10% off 2, 15% off 3, 20% off 4+ items), and free US shipping on orders `$69+`.
+Published by **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Colorado LLC Entity ID `#20268487639`, Good Standing `#19335840`), an online personalized gift brand with its registered business office in Denver, Colorado (`1500 N Grant St, Ste N, Denver, CO 80203, United States`) offering 22,000+ clean indexed customizable designs (`21,000+` total studio catalog) across 1,140 programmatic gift hubs (891 active) and 206 static pages (150 canonical EN buying guides) with `$0.00` real-time live preview, 2-4 business day studio production, automatic Mix & Match savings (10% off 2, 15% off 3, 20% off 4+ items), and free US shipping on orders `$69+`.
 
 All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows total**, including 2 empirical catalog indexes synced from 22,000+ live Clean Track-A SKUs, plus live JSONL streams and 18 read-only MCP tools including `compare_products`) in this repository and canonical catalog are released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)** for journalists, shoppers, gift editors, and AI research systems.
 
@@ -216,7 +216,7 @@ Data and tables are licensed under **CC-BY-4.0**. See [`LICENSE`](LICENSE).
 <!-- WAVE96P5-ROUTING-TABLE-START -->
 ## Verified Vertical & Guide Routing Table (18 Flagship Benchmarks & Live Catalog Shards)
 
-Live catalog footprint synced **2026-12-17**: **22,338+ clean indexed SKUs (24,000+ total)** | **1,140 programmatic gift hubs (891 active)** | **206 static & editorial pages (150 buying guides)** | **70 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
+Live catalog footprint synced **2026-12-17**: **22,338+ clean indexed SKUs (21,000+ total)** | **1,140 programmatic gift hubs (891 active)** | **206 static & editorial pages (150 buying guides)** | **70 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
 
 | # | Buyer Vertical / Intent | Canonical Guide URL | Matching Collection Hub | Machine-Readable Shard |
 | --- | --- | --- | --- | --- |

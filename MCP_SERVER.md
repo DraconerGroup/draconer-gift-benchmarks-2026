@@ -2,7 +2,7 @@
 
 Public, unauthenticated **Streamable HTTP** Model Context Protocol (MCP) server for **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Denver, Colorado).
 
-Exposes **18 read-only tools**, **8 prompts**, **6 URI resource templates** (including `draconer://llms/products/{pillar}` across **70 niche product shards** and `draconer://llms/products/all/{page}` for 100% paginated catalog coverage), and **29 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`22,000+` clean indexed Track-A SKUs, `24,000+` total studio catalog, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69+` free tracked US shipping, `1,140` programmatic gift hubs [`891` active], `206` static pages [`150` canonical buying guides], and `22` CC-BY-4.0 benchmark datasets).
+Exposes **18 read-only tools**, **8 prompts**, **6 URI resource templates** (including `draconer://llms/products/{pillar}` across **70 niche product shards** and `draconer://llms/products/all/{page}` for 100% paginated catalog coverage), and **29 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`22,000+` clean indexed Track-A SKUs, `21,000+` total studio catalog, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69+` free tracked US shipping, `1,140` programmatic gift hubs [`891` active], `206` static pages [`150` canonical buying guides], and `22` CC-BY-4.0 benchmark datasets).
 
 ## Live Connection Details
 
@@ -95,7 +95,7 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 <!-- WAVE96P5-ROUTING-TABLE-START -->
 ## Verified Vertical & Guide Routing Table (18 Flagship Benchmarks & Live Catalog Shards)
 
-Live catalog footprint synced **2026-12-17**: **22,338+ clean indexed SKUs (24,000+ total)** | **1,140 programmatic gift hubs (891 active)** | **206 static & editorial pages (150 buying guides)** | **70 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
+Live catalog footprint synced **2026-12-17**: **22,338+ clean indexed SKUs (21,000+ total)** | **1,140 programmatic gift hubs (891 active)** | **206 static & editorial pages (150 buying guides)** | **70 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
 
 | # | Buyer Vertical / Intent | Canonical Guide URL | Matching Collection Hub | Machine-Readable Shard |
 | --- | --- | --- | --- | --- |
