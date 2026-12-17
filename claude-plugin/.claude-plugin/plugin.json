@@ -1,7 +1,7 @@
 {
   "name": "draconer-gift-concierge",
-  "version": "1.5.0",
-  "description": "Official Draconer Personalized Gifts plugin for Claude Code & Cowork: 18 read-only MCP tools, Mix & Match bulk discount calculator, US & international shipping SLA verifier, and free <1s live-preview handoff skill.",
+  "version": "1.5.1",
+  "description": "Official Draconer Personalized Gifts plugin for Claude: 18 read-only MCP tools, Mix & Match bulk discount calculator, US & international shipping SLA verifier, and free <1s live-preview handoff skill.",
   "author": {
     "name": "Draconer LLC",
     "email": "contact@draconer.com",
@@ -14,7 +14,7 @@
   "privacyPolicyUrl": "https://draconer.com/pages/privacy-policy",
   "termsOfServiceUrl": "https://draconer.com/pages/terms-of-service",
   "supportUrl": "https://draconer.com/pages/contact-us",
-  "documentationUrl": "https://draconer.com/agents.md",
+  "documentationUrl": "https://draconer.com/datasets",
   "keywords": [
     "personalized-gifts",
     "custom-gifts",
@@ -25,7 +25,12 @@
     "bulk-discounts",
     "open-datasets"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": {
+    "draconer-gifts": {
+      "type": "http",
+      "url": "https://draconer.com/api/ucp/mcp"
+    }
+  },
   "skills": "./skills/",
   "commands": "./commands/"
 }
