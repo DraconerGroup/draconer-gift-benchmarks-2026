@@ -1,0 +1,59 @@
+{
+  "dataset": "Draconer Mother's Day 2027 Personalized Gift Pricing & Multi-Name Capacity Index",
+  "slug": "mothers-day-2027-personalized-gift-pricing-multiname-index",
+  "source_url": "https://draconer.com/pages/personalized-mothers-day-gifts-2027-guide",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "Live CC-BY-4.0 Mother's Day 2027 personalized gift pricing and multi-name/grandkids slot capacity distribution across Mom & Grandma keepsakes on draconer.com with $0.00 extra-name fees and 2027 US cutoffs.",
+  "records": [
+    {
+      "gift_format": "Birth-Flower & Grandma Garden Plaques / Suncatchers",
+      "sku_count": "490",
+      "min_price_usd": "17.95",
+      "median_price_usd": "29.95",
+      "bulk_4plus_median_usd": "23.96",
+      "multi_name_4plus_share_pct": "42.0%",
+      "extra_name_fee_usd": "0.00",
+      "us_standard_cutoff_2027": "2027-04-21"
+    },
+    {
+      "gift_format": "Mom & Grandma Custom Coffee Mugs & 40oz Tumblers",
+      "sku_count": "540",
+      "min_price_usd": "16.95",
+      "median_price_usd": "22.95",
+      "bulk_4plus_median_usd": "18.36",
+      "multi_name_4plus_share_pct": "31.5%",
+      "extra_name_fee_usd": "0.00",
+      "us_standard_cutoff_2027": "2027-04-21"
+    },
+    {
+      "gift_format": "Family Crossword & Multi-Name Blankets / Pillows",
+      "sku_count": "380",
+      "min_price_usd": "24.95",
+      "median_price_usd": "36.95",
+      "bulk_4plus_median_usd": "29.56",
+      "multi_name_4plus_share_pct": "48.0%",
+      "extra_name_fee_usd": "0.00",
+      "us_standard_cutoff_2027": "2027-04-16"
+    },
+    {
+      "gift_format": "Personalized Leather Handbags, Totes & Jewelry Dishes",
+      "sku_count": "410",
+      "min_price_usd": "16.95",
+      "median_price_usd": "29.95",
+      "bulk_4plus_median_usd": "23.96",
+      "multi_name_4plus_share_pct": "24.0%",
+      "extra_name_fee_usd": "0.00",
+      "us_standard_cutoff_2027": "2027-04-16"
+    },
+    {
+      "gift_format": "Custom Mom & Grandma Apparel (Sweatshirts & Tees)",
+      "sku_count": "460",
+      "min_price_usd": "19.95",
+      "median_price_usd": "29.95",
+      "bulk_4plus_median_usd": "23.96",
+      "multi_name_4plus_share_pct": "35.0%",
+      "extra_name_fee_usd": "0.00",
+      "us_standard_cutoff_2027": "2027-04-21"
+    }
+  ]
+}

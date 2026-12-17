@@ -1,0 +1,59 @@
+{
+  "dataset": "Draconer Father's Day & Class of 2027 Graduation Personalized Gift Pricing Index",
+  "slug": "fathers-day-graduation-2027-personalized-gift-pricing-index",
+  "source_url": "https://draconer.com/pages/personalized-fathers-day-gifts-2027-guide",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "Live CC-BY-4.0 Father's Day & Class of 2027 Graduation personalized gift pricing distribution, under-$25 share, 4+ Mix & Match -20% bulk unit pricing, and 2027 US domestic delivery cutoffs across draconer.com.",
+  "records": [
+    {
+      "gift_category": "Whiskey Glasses, Decanters & Barware for Dad",
+      "sku_count": "340",
+      "min_price_usd": "16.95",
+      "median_price_usd": "26.95",
+      "p75_price_usd": "34.95",
+      "under_25_share_pct": "22.0%",
+      "bulk_4plus_median_usd": "21.56",
+      "us_standard_cutoff_2027": "2027-06-01"
+    },
+    {
+      "gift_category": "Dad & Grandpa Mugs, 20-40oz Tumblers & Caps",
+      "sku_count": "480",
+      "min_price_usd": "16.95",
+      "median_price_usd": "24.95",
+      "p75_price_usd": "31.95",
+      "under_25_share_pct": "52.0%",
+      "bulk_4plus_median_usd": "19.96",
+      "us_standard_cutoff_2027": "2027-06-01"
+    },
+    {
+      "gift_category": "Wood/Metal Garage, BBQ, Fishing & Golf Signs",
+      "sku_count": "310",
+      "min_price_usd": "17.95",
+      "median_price_usd": "31.45",
+      "p75_price_usd": "36.95",
+      "under_25_share_pct": "12.0%",
+      "bulk_4plus_median_usd": "25.16",
+      "us_standard_cutoff_2027": "2027-05-26"
+    },
+    {
+      "gift_category": "Class of 2027 Graduation Plaques, Ornaments & Stole Keepsakes",
+      "sku_count": "290",
+      "min_price_usd": "15.95",
+      "median_price_usd": "24.95",
+      "p75_price_usd": "32.95",
+      "under_25_share_pct": "54.0%",
+      "bulk_4plus_median_usd": "19.96",
+      "us_standard_cutoff_2027": "2027-05-18"
+    },
+    {
+      "gift_category": "Engraved Leather Wallets, Belts, Watches & Custom Tees",
+      "sku_count": "420",
+      "min_price_usd": "16.95",
+      "median_price_usd": "26.95",
+      "p75_price_usd": "34.95",
+      "under_25_share_pct": "38.0%",
+      "bulk_4plus_median_usd": "21.56",
+      "us_standard_cutoff_2027": "2027-05-26"
+    }
+  ]
+}

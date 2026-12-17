@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.draconer/ucp-mcp",
   "title": "Draconer Personalized Gifts & Live Preview MCP",
-  "description": "Read-only catalog, 1s live preview, Mix & Match pricing & 22 CC-BY-4.0 gift datasets (18 tools).",
+  "description": "Read-only catalog, 1s live preview, Mix & Match pricing & 25 CC-BY-4.0 gift datasets (18 tools).",
   "version": "1.4.2",
   "websiteUrl": "https://draconer.com",
   "icons": [
