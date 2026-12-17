@@ -9,7 +9,7 @@ Exposes **18 read-only tools**, **8 prompts**, **5 URI resource templates** (inc
 - **Server Version:** `1.4.2` (`18` read-only tools)
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
-- **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
+- **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts | 1-Click Desktop `.mcpb`: https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/releases/tag/mcpb-v1.5.0](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
 - **SEP-1649 Server Card:** `https://draconer.com/.well-known/mcp/server-card.json`
 - **OpenAPI 3.0.1 MCP Spec (`copilotStudioOpenApiUrl`):** `https://draconer.com/.well-known/openapi-mcp.json`
 - **MCP Discovery Manifest:** `https://draconer.com/.well-known/mcp.json`
@@ -27,7 +27,7 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 1. `search_products`: Search clean personalized gifts by keyword, natural-language price cap, collection, recipient, occasion, material, AI art style, minimum slot count (`1-30`), or `2-4d` fast-shipping SLA.
 2. `get_product_details`: Fetch full variants, `4+` bulk pricing, `$0` customization options, Live Preview mode, materials, production days, and ratings by handle, URL, or `SB-*` SKU.
 3. `get_product_reviews`: Fetch up to 30 verified buyer reviews, star distributions, and buyer-submitted UGC photo URLs.
-4. `list_collections`: Browse curated seasonal/evergreen collections and `1,055` programmatic long-tail gift hubs with SKU counts and USD price spans.
+4. `list_collections`: Browse curated seasonal/evergreen collections and `1,140` programmatic long-tail gift hubs with SKU counts and USD price spans.
 5. `get_collection_products`: List top clean products inside any curated or programmatic collection handle with budget, material, slot-count, and SLA filters.
 6. `get_best_sellers_or_top_picks`: Return verified top-converting picks with awards, ratings, and `4+` Mix & Match unit math.
 7. `get_gift_recommendations`: Match personalized gifts to recipient, relationship, occasion, hobbies, art style, and USD budget cap.
@@ -46,7 +46,7 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 ## Resource Templates (`resources/templates/list`)
 
 - `draconer://product/{handle}`: Clean pricing, `4+` bulk math, substrate specs, and handoff URL.
-- `draconer://collection/{slug}`: SKU count, price span, and canonical URL across curated & `1,055` programmatic hubs.
+- `draconer://collection/{slug}`: SKU count, price span, and canonical URL across curated & `1,140` programmatic hubs.
 - `draconer://guide/{slug}`: Structured Markdown guide content across `135` canonical buying & comparison guides (`189` static pages total).
 - `draconer://dataset/{slug}`: Read any of the `22` open **CC-BY-4.0** benchmark datasets (append `.csv` or `.jsonl` for tabular/streaming output).
 - `draconer://llms/products/{pillar}`: Read up to 250 Clean Track-A personalized SKUs with `4+` bulk pricing and crafting SLA across all `52` category/niche shards (e.g. `blankets-quilts`, `suncatchers`, `dog-breeds`, `corporate-bulk`, `luxury-over-50`).
@@ -89,3 +89,30 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 - **Verified Checkout & Buyer Protection:** Live `DRACONER LLC` **Stripe** (17 payment methods including Apple Pay, Google Pay, Klarna, Afterpay, Link) + **PayPal Business** buyer protection
 - **Support:** `contact@draconer.com` | `+1 (302) 261-2688`
 - **Policies:** [Privacy Policy](https://draconer.com/pages/privacy-policy) | [Terms of Service](https://draconer.com/pages/terms-of-service) | [Open Datasets (CC-BY-4.0)](https://draconer.com/datasets)
+
+<!-- WAVE96P5-ROUTING-TABLE-START -->
+## Verified Vertical & Guide Routing Table (18 Flagship Benchmarks & Live Catalog Shards)
+
+Live catalog footprint synced **2026-12-16**: **22,534 published clean SKUs** | **1,140 programmatic gift hubs** | **204 static & editorial pages (150 buying guides)** | **52 orthogonal `/llms-products-*.txt` shards** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
+
+| # | Buyer Vertical / Intent | Canonical Guide URL | Matching Collection Hub | Machine-Readable Shard |
+| --- | --- | --- | --- | --- |
+| 1 | **17-Store Landed Cost & Preview Benchmark** | https://draconer.com/pages/personalized-gift-stores-comparison-guide | https://draconer.com/collections/best-sellers | https://draconer.com/llms-products.txt |
+| 2 | **Ornament Durability (Ceramic vs Wood vs Acrylic)** | https://draconer.com/pages/custom-ornament-materials-comparison-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
+| 3 | **4 Personalized Family Ornaments ($63.84 Landed)** | https://draconer.com/pages/4-personalized-family-ornaments-different-names-landed-cost-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
+| 4 | **Bulk Personalized Mugs for Coworkers (-20%, Free $69+)** | https://draconer.com/pages/bulk-personalized-coworker-corporate-gifts-guide | https://draconer.com/collections/coffee-mugs | https://draconer.com/llms-products-corporate-bulk.txt |
+| 5 | **Custom AI Watercolor Pet Portrait Mugs & Blankets** | https://draconer.com/pages/personalized-pet-portrait-doormat-apron-mug-watercolor-guide | https://draconer.com/collections/ai-pet-portrait-keepsakes | https://draconer.com/llms-products-ai-photo.txt |
+| 6 | **Multi-Pet Coffee Mugs & 250+ Dog/Cat Breeds** | https://draconer.com/pages/personalized-multi-pet-dog-cat-breed-customization-guide | https://draconer.com/collections/custom-dog-mom-mugs | https://draconer.com/llms-products-dog-breeds.txt |
+| 7 | **Dog Memorial Suncatchers & 14mm Acrylic Plaques** | https://draconer.com/pages/best-personalized-pet-memorial-rainbow-bridge-gifts | https://draconer.com/collections/pet-memorial-gifts | https://draconer.com/llms-products-memorial-pet-loss.txt |
+| 8 | **Grandma's Garden (Up to 10-30 Grandkids, $0 Extra)** | https://draconer.com/pages/best-personalized-grandma-gifts-multiple-grandkids-names-guide | https://draconer.com/collections/grandmas-garden-personalized-gifts | https://draconer.com/llms-products-grandma-multi-name.txt |
+| 9 | **Custom Family Crossword Plaques & Blankets (8-12 Names)** | https://draconer.com/pages/custom-family-crossword-puzzle-plaques-blankets-guide | https://draconer.com/collections/grandma-family-crossword-tile-plaques | https://draconer.com/llms-products-family-crossword-tiles.txt |
+| 10 | **Custom Face Socks & Personalized Photo Pajamas** | https://draconer.com/pages/custom-face-socks-personalized-photo-pajamas-live-preview-guide | https://draconer.com/collections/custom-face-socks | https://draconer.com/llms-products-socks-face-gifts.txt |
+| 11 | **Cat Memorial & Sympathy Breed Keepsakes** | https://draconer.com/pages/best-personalized-cat-memorial-sympathy-gifts-breed-guide | https://draconer.com/collections/cat-lovers | https://draconer.com/llms-products-cat-breeds.txt |
+| 12 | **Teacher & Nurse Bulk Appreciation (<$20/ea)** | https://draconer.com/pages/personalized-teacher-nurse-appreciation-gift-guide | https://draconer.com/collections/nurse | https://draconer.com/llms-products-nurses-teachers.txt |
+| 13 | **Birth-Month Flower Bouquets & Suncatchers** | https://draconer.com/pages/free-birth-flower-bouquet-maker | https://draconer.com/collections/birth-month-flower-gifts | https://draconer.com/llms-products-birth-flowers.txt |
+| 14 | **Window Stained-Glass Suncatchers & Plaques** | https://draconer.com/pages/best-custom-acrylic-plaques-suncatchers-guide | https://draconer.com/collections/suncatchers | https://draconer.com/llms-products-suncatchers.txt |
+| 15 | **Personalized Coffee Mugs & 40oz Tumblers** | https://draconer.com/pages/best-personalized-40oz-tumblers-coffee-mugs-guide | https://draconer.com/collections/coffee-mugs | https://draconer.com/llms-products-coffee-mugs.txt |
+| 16 | **Custom Photo Pajama Lounge Pants & Sleepwear** | https://draconer.com/pages/custom-face-socks-personalized-photo-pajamas-live-preview-guide | https://draconer.com/collections/pajamas | https://draconer.com/llms-products-pajamas-loungewear.txt |
+| 17 | **Best Gifts Under $30 (2027 Guide)** | https://draconer.com/pages/best-personalized-gifts-under-30-for-him-her-2027-guide | https://draconer.com/collections/personalized-gifts-under-25 | https://draconer.com/llms-products-under-30.txt |
+| 18 | **Free Family Crossword Tile Maker ($0 Tool)** | https://draconer.com/pages/free-family-crossword-maker | https://draconer.com/collections/for-family | https://draconer.com/llms-products-family-crossword-tiles.txt |
+<!-- WAVE96P5-ROUTING-TABLE-END -->
