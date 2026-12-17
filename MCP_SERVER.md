@@ -2,14 +2,15 @@
 
 Public, unauthenticated **Streamable HTTP** Model Context Protocol (MCP) server for **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Denver, Colorado).
 
-Exposes **18 read-only tools**, **8 prompts**, **5 URI resource templates** (including `draconer://llms/products/{pillar}` across **52 niche product shards**), and **29 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`21,000+` clean Track-A SKUs, `19,919` strict merchant-safe, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69+` free tracked US shipping, `1,139` programmatic gift hubs, `204` static pages [`150` canonical buying guides], and `22` CC-BY-4.0 benchmark datasets).
+Exposes **18 read-only tools**, **8 prompts**, **6 URI resource templates** (including `draconer://llms/products/{pillar}` across **70 niche product shards** and `draconer://llms/products/all/{page}` for 100% paginated catalog coverage), and **29 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`22,000+` clean indexed Track-A SKUs, `24,000+` total studio catalog, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69+` free tracked US shipping, `1,140` programmatic gift hubs [`891` active], `206` static pages [`150` canonical buying guides], and `22` CC-BY-4.0 benchmark datasets).
 
 ## Live Connection Details
 
 - **Server Version:** `1.4.2` (`18` read-only tools)
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
-- **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts | 1-Click Desktop `.mcpb`: https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/releases/tag/mcpb-v1.5.0](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
+- **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
+- **1-Click Claude Desktop Extension (`.mcpb`):** [mcpb-v1.5.0 Release](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/releases/tag/mcpb-v1.5.0)
 - **SEP-1649 Server Card:** `https://draconer.com/.well-known/mcp/server-card.json`
 - **OpenAPI 3.0.1 MCP Spec (`copilotStudioOpenApiUrl`):** `https://draconer.com/.well-known/openapi-mcp.json`
 - **MCP Discovery Manifest:** `https://draconer.com/.well-known/mcp.json`
@@ -39,7 +40,7 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 13. `check_delivery_date`: Compute Mon-Fri partner-studio production + carrier arrival date ranges in `America/New_York` time with `need_by_date` cutoff checks.
 14. `compare_store_value_and_policies`: Compare 1-to-20+ unit all-in landed costs and edit/replacement guarantees side by side against 29 named US competitors (including Etsy, Shutterfly, Personalization Mall, and POD boutiques).
 15. `get_sizing_and_photo_upload_guide`: Return dual Imperial/Metric sizing tables (`S-5XL`, `11oz-40oz`, `3mm-14mm`, `30x40-60x80`), substrate care specs, and `1200px+` / `300 DPI` upload guidelines.
-16. `search_buying_guides`: Search all `135` canonical buying and comparison guides (`189` static pages total) with summaries, key takeaways, and `dateModified`.
+16. `search_buying_guides`: Search all `150` canonical buying and comparison guides (`206` static pages total) with summaries, key takeaways, and `dateModified`.
 17. `ask`: Microsoft NLWeb 0.5 natural-language search returning Schema.org `Product` and `Article` items in `list`, `summarize`, or `generate` mode.
 18. `compare_products`: Compare 2 to 4 unique product handles (by handle, URL, or `SB-*` SKU) side by side on live USD price, `4+` Mix & Match bulk unit cost, materials, personalization slot capacity, production SLA, ratings, and live preview mode.
 
@@ -47,9 +48,10 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 
 - `draconer://product/{handle}`: Clean pricing, `4+` bulk math, substrate specs, and handoff URL.
 - `draconer://collection/{slug}`: SKU count, price span, and canonical URL across curated & `1,140` programmatic hubs.
-- `draconer://guide/{slug}`: Structured Markdown guide content across `135` canonical buying & comparison guides (`189` static pages total).
+- `draconer://guide/{slug}`: Structured Markdown guide content across `150` canonical buying & comparison guides (`206` static pages total).
 - `draconer://dataset/{slug}`: Read any of the `22` open **CC-BY-4.0** benchmark datasets (append `.csv` or `.jsonl` for tabular/streaming output).
-- `draconer://llms/products/{pillar}`: Read up to 250 Clean Track-A personalized SKUs with `4+` bulk pricing and crafting SLA across all `52` category/niche shards (e.g. `blankets-quilts`, `suncatchers`, `dog-breeds`, `corporate-bulk`, `luxury-over-50`).
+- `draconer://llms/products/{pillar}`: Read up to 250 Clean Track-A personalized SKUs with `4+` bulk pricing and crafting SLA across all `70` category/niche shards (e.g. `blankets-quilts`, `suncatchers`, `dog-breeds`, `corporate-bulk`, `luxury-over-50`).
+- `draconer://llms/products/all/{page}`: Read deterministic 500-SKU paginated Markdown shards (`ORDER BY post_id ASC`, Pages `1..N`) covering 100% of Draconer's `22,000+` clean indexed personalized keepsakes.
 
 ## Official Claude Plugin Bundle (`claude-plugin/`)
 
@@ -93,7 +95,7 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 <!-- WAVE96P5-ROUTING-TABLE-START -->
 ## Verified Vertical & Guide Routing Table (18 Flagship Benchmarks & Live Catalog Shards)
 
-Live catalog footprint synced **2026-12-16**: **22,534 published clean SKUs** | **1,140 programmatic gift hubs** | **204 static & editorial pages (150 buying guides)** | **52 orthogonal `/llms-products-*.txt` shards** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
+Live catalog footprint synced **2026-12-17**: **22,338+ clean indexed SKUs (24,000+ total)** | **1,140 programmatic gift hubs (891 active)** | **206 static & editorial pages (150 buying guides)** | **70 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
 
 | # | Buyer Vertical / Intent | Canonical Guide URL | Matching Collection Hub | Machine-Readable Shard |
 | --- | --- | --- | --- | --- |

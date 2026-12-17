@@ -14,9 +14,9 @@ abstract: >-
   Colorado SOS Entity ID #20268487639, Good Standing #19335840 dated 2026-12-07),
   an online personalized gift brand registered in Denver, Colorado
   (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 1,140 programmatic
-  gift hubs and 204 static pages (150 canonical buying guides).
+  gift hubs and 206 static pages (150 canonical buying guides).
   Covers all 22 bundled CSV/JSON/JSONL tabular datasets (201 verified records total,
-  including 2 empirical catalog indexes synced from 21,000+ live Clean Track-A SKUs
+  including 2 empirical catalog indexes synced from 22,000+ live Clean Track-A SKUs
   and 19,900+ strict merchant-safe SKUs, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
   at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
   UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
