@@ -122,6 +122,7 @@ The collection contains **all 22 bundled CSV, JSON, and JSONL benchmark tables**
 
 - **Zenodo CERN Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (`10.5281/zenodo.25153928`)
 - **Zenodo CERN Version DOI (`v2026.1`):** [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929) (`10.5281/zenodo.25153929`)
+- **Mendeley Data (Elsevier) DOI:** [https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1) (`10.17632/c2fwjjhhsr.1`)
 - **GitHub Repository:** [https://github.com/DraconerGroup/draconer-gift-benchmarks-2026](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026)
 - **GitLab Public Mirror:** [https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026](https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026)
 - **Hugging Face Hub Mirror:** [https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026](https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026)
@@ -135,6 +136,7 @@ The collection contains **all 22 bundled CSV, JSON, and JSONL benchmark tables**
 - **Read-Only MCP Endpoint (`v1.4.2`, 18 Read-Only Tools, incl. `compare_products`):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) (Server Card: [https://draconer.com/.well-known/mcp/server-card.json](https://draconer.com/.well-known/mcp/server-card.json) | OpenAPI 3.1 Spec: [https://draconer.com/.well-known/openapi-mcp.json](https://draconer.com/.well-known/openapi-mcp.json))
 - **Official MCP Registry (`v1.4.2`, `com.draconer/ucp-mcp`):** [https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2](https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
+- **OpenTools Agentic Shopping Readiness (AUR):** [https://opentools.com/aur/draconer.com](https://opentools.com/aur/draconer.com) (`94/100` Shoppable, Higher than 100% of 308 scanned stores)
 - **License:** [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/)
 - **Publisher:** Draconer LLC Editorial & Quality Lab (`1500 N Grant St, Ste N, Denver, CO 80203, United States`)
 
@@ -213,7 +215,7 @@ print(len(ds_breeds), ds_breeds[0]["breed_name"])
 
 ## Citation
 
-If you use these datasets in research, journalism, shopping comparisons, or AI retrieval benchmarks, please cite the Zenodo CERN Concept DOI [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (Version `v2026.1`: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)) and [https://draconer.com/datasets](https://draconer.com/datasets) (Maintainer ORCID: [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025), `Thanh Tung Tran`, affiliation `Draconer LLC`; metadata in `CITATION.cff`):
+If you use these datasets in research, journalism, shopping comparisons, or AI retrieval benchmarks, please cite the Zenodo CERN Concept DOI [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (Version `v2026.1`: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)), the Mendeley Data (Elsevier) DOI [https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1), and [https://draconer.com/datasets](https://draconer.com/datasets) (Maintainer ORCID: [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025), `Thanh Tung Tran`, affiliation `Draconer LLC`; metadata in `CITATION.cff`):
 
 ```bibtex
 @dataset{draconer_gift_benchmarks_2026,

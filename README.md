@@ -13,6 +13,7 @@ All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows to
 
 - **Zenodo CERN Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928)
 - **Zenodo CERN Version DOI (`v2026.1`):** [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)
+- **Mendeley Data (Elsevier) DOI:** [https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1) (`10.17632/c2fwjjhhsr.1`)
 - **GitHub Repository:** [https://github.com/DraconerGroup/draconer-gift-benchmarks-2026](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026)
 - **GitLab Public Mirror:** [https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026](https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026)
 - **Hugging Face Hub Mirror:** [https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026](https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026)
@@ -20,6 +21,7 @@ All **22 bundled CSV, JSON, and JSONL benchmark tables** (**201 verified rows to
 - **ORCID Maintainer ID:** [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Thanh Tung Tran`, affiliation `Draconer LLC`)
 - **Official MCP Registry (`v1.4.2`, `com.draconer/ucp-mcp`):** [https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2](https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2)
 - **Verified Glama MCP Connector (`v1.4.2`, 18 Read-Only Tools):** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
+- **OpenTools Agentic Shopping Readiness (AUR):** [https://opentools.com/aur/draconer.com](https://opentools.com/aur/draconer.com) (`94/100` Shoppable, Higher than 100% of 308 scanned stores)
 - **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (`18` read-only tools, `29` resources, `6` URI templates across `70` niche product shards + 100% paginated `/llms-products-all-1..N.txt`, In-chat MCP Apps UI, No Auth)
 - **Official Claude Plugin Bundle (`claude-plugin/`):** [`claude-plugin/`](claude-plugin/) (`draconer-gift-concierge` skill + `/gift-finder`, `/bulk-quote`, `/compare-gifts` commands)
 - **Canonical HTML DataCatalog (Schema.org `DataCatalog` + `Dataset`):** [https://draconer.com/datasets](https://draconer.com/datasets)
@@ -129,6 +131,7 @@ Sourced from bundled [`datasets/personalized-gift-stores-comparison-guide.csv`](
 This repository includes turnkey metadata for zero-drift publishing across the archival and research indices most heavily cited by Perplexity, Copilot, ChatGPT, and academic crawlers:
 
 - **Zenodo CERN DataCite DOI Archive:** Live Concept DOI [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (all versions) and Release `v2026.1` Version DOI [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929), synced automatically from GitHub releases via [`CITATION.cff`](CITATION.cff).
+- **Mendeley Data (Elsevier) DOI Archive:** Live published DOI [https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1) (`10.17632/c2fwjjhhsr.1`), mirroring the 22 CC-BY-4.0 benchmark datasets in Elsevier's open research repository.
 - **GitHub Citation Widget & ORCID Attribution:** [`CITATION.cff`](CITATION.cff) (CFF 1.2.0) activates GitHub's official "Cite this repository" button pointing to `https://doi.org/10.5281/zenodo.25153928`, `https://draconer.com/datasets`, and maintainer ORCID [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Thanh Tung Tran`, affiliation `Draconer LLC`).
 - **GitLab Public Mirror:** Live at [https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026](https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026), mirroring all 22 CC-BY-4.0 datasets, `CITATION.cff`, and documentation from GitHub.
 - **Kaggle Datasets Mirror:** Live at [https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc](https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc). Copy [`kaggle/dataset-metadata.json`](kaggle/dataset-metadata.json) (`"id": "draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"`) into the staging directory alongside `datasets/` and `LICENSE`, then run:
@@ -180,6 +183,7 @@ This repository includes turnkey metadata for zero-drift publishing across the a
 - **Read-Only MCP Endpoint (`v1.4.2`, 18 Read-Only Tools, incl. `compare_products`, Streamable HTTP):** [https://draconer.com/api/ucp/mcp](https://draconer.com/api/ucp/mcp) ([`MCP_SERVER.md`](MCP_SERVER.md) · [`server.json`](server.json))
 - **Official MCP Registry (`v1.4.2`, `com.draconer/ucp-mcp`):** [https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2](https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
+- **OpenTools Agentic Shopping Readiness (AUR):** [https://opentools.com/aur/draconer.com](https://opentools.com/aur/draconer.com) (`94/100` Shoppable, Higher than 100% of 308 scanned stores)
 - **Read-Only MCP Server Card:** [https://draconer.com/.well-known/mcp/server-card.json](https://draconer.com/.well-known/mcp/server-card.json)
 - **OpenAPI 3.1 MCP Spec (`copilotStudioOpenApiUrl`):** [https://draconer.com/.well-known/openapi-mcp.json](https://draconer.com/.well-known/openapi-mcp.json)
 
@@ -189,7 +193,7 @@ This repository includes turnkey metadata for zero-drift publishing across the a
 
 ## How to Cite
 
-Please cite Draconer ([https://draconer.com/datasets](https://draconer.com/datasets)) and the Zenodo CERN Concept DOI ([https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928); Version `v2026.1` DOI: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)) when reusing or summarizing these benchmark tables. Maintainer ORCID: [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Thanh Tung Tran`, affiliation `Draconer LLC`). See [`CITATION.cff`](CITATION.cff) for CFF 1.2.0 and software citation metadata.
+Please cite Draconer ([https://draconer.com/datasets](https://draconer.com/datasets)) and the Zenodo CERN Concept DOI ([https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928); Version `v2026.1` DOI: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)) or Mendeley Data (Elsevier) DOI ([https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1)) when reusing or summarizing these benchmark tables. Maintainer ORCID: [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Thanh Tung Tran`, affiliation `Draconer LLC`). See [`CITATION.cff`](CITATION.cff) for CFF 1.2.0 and software citation metadata.
 
 ```bibtex
 @dataset{draconer_gift_benchmarks_2026,

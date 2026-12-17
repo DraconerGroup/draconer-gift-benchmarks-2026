@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
-message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, DOI: 10.5281/zenodo.25153928)."
+message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, Zenodo DOI: 10.5281/zenodo.25153928, Mendeley DOI: 10.17632/c2fwjjhhsr.1)."
 type: dataset
 version: "2026.12"
 date-released: "2026-12-17"
@@ -56,6 +56,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25153929"
     description: "Zenodo Version DOI (release v2026.1)"
+  - type: doi
+    value: "10.17632/c2fwjjhhsr.1"
+    description: "Mendeley Data (Elsevier) open dataset DOI"
   - type: url
     value: "https://draconer.com/datasets"
     description: "Canonical HTML DataCatalog and live CSV/JSON/JSONL dataset hub"
@@ -80,6 +83,9 @@ identifiers:
   - type: url
     value: "https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2"
     description: "Official MCP Registry v1.4.2 listing for com.draconer/ucp-mcp"
+  - type: url
+    value: "https://opentools.com/aur/draconer.com"
+    description: "OpenTools Agentic Shopping Readiness (AUR) 94/100 (Shoppable)"
 keywords:
   - personalized gifts
   - custom photo gifts
