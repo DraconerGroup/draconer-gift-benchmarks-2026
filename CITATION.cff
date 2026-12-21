@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
-message: "If you use or cite these 22 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, Zenodo DOI: 10.5281/zenodo.25153928, Mendeley DOI: 10.17632/c2fwjjhhsr.1)."
+message: "If you use or cite these 25 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, Zenodo DOI: 10.5281/zenodo.25153928, Mendeley DOI: 10.17632/c2fwjjhhsr.1)."
 type: dataset
 version: "2026.12"
 date-released: "2026-12-17"
@@ -13,15 +13,15 @@ abstract: >-
   Open CC-BY-4.0 benchmark collection published by Draconer LLC (draconer.com,
   Colorado SOS Entity ID #20268487639, Good Standing #19335840 dated 2026-12-07),
   an online personalized gift brand registered in Denver, Colorado
-  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 1,140 programmatic
-  gift hubs and 206 static pages (150 canonical buying guides).
+  (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 1,166 programmatic
+  gift hubs and 225 static pages (150 canonical buying guides).
   Covers all 22 bundled CSV/JSON/JSONL tabular datasets (201 verified records total,
   including 2 empirical catalog indexes synced from 22,000+ live Clean Track-A SKUs
-  and 19,900+ strict merchant-safe SKUs, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
-  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($19.95 base / $15.96 at 4+),
+  and 24,400+ strict merchant-safe SKUs, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
+  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($18.99 base / $15.19 at 4+),
   UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
-  gift store landed-cost comparisons, 6-category pricing ($22.45 mugs, $35.45 plaques,
-  $38.95 tumblers, $35.95 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
+  gift store landed-cost comparisons, 6-category pricing ($25.45 mugs, $31.45 plaques,
+  $31.45 tumblers, $35.95 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
   drinkware capacities, top 50 dog breed gift demand, anniversary milestones (Year 1-60),
   memorial keepsake weatherability, personalization slot capacity (1-30 slots), US + 19-market
   international shipping SLAs (20 markets total), plus live empirical catalog indexes

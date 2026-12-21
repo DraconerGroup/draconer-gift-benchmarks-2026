@@ -95,13 +95,13 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 <!-- WAVE96P5-ROUTING-TABLE-START -->
 ## Verified Vertical & Guide Routing Table (18 Flagship Benchmarks & Live Catalog Shards)
 
-Live catalog footprint synced **2026-12-17**: **22,338+ clean indexed SKUs (21,000+ total)** | **1,140 programmatic gift hubs (891 active)** | **206 static & editorial pages (150 buying guides)** | **70 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
+Live catalog footprint synced **2026-12-17**: **24,400+ clean indexed SKUs (27,000+ total studio catalog)** | **1,166 programmatic gift hubs (891 active)** | **225 static & editorial pages (150 buying guides)** | **86 orthogonal `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **25 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
 
 | # | Buyer Vertical / Intent | Canonical Guide URL | Matching Collection Hub | Machine-Readable Shard |
 | --- | --- | --- | --- | --- |
 | 1 | **17-Store Landed Cost & Preview Benchmark** | https://draconer.com/pages/personalized-gift-stores-comparison-guide | https://draconer.com/collections/best-sellers | https://draconer.com/llms-products.txt |
 | 2 | **Ornament Durability (Ceramic vs Wood vs Acrylic)** | https://draconer.com/pages/custom-ornament-materials-comparison-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
-| 3 | **4 Personalized Family Ornaments ($63.84 Landed)** | https://draconer.com/pages/4-personalized-family-ornaments-different-names-landed-cost-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
+| 3 | **4 Personalized Family Ornaments ($60.77 Landed)** | https://draconer.com/pages/4-personalized-family-ornaments-different-names-landed-cost-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
 | 4 | **Bulk Personalized Mugs for Coworkers (-20%, Free $69+)** | https://draconer.com/pages/bulk-personalized-coworker-corporate-gifts-guide | https://draconer.com/collections/coffee-mugs | https://draconer.com/llms-products-corporate-bulk.txt |
 | 5 | **Custom AI Watercolor Pet Portrait Mugs & Blankets** | https://draconer.com/pages/personalized-pet-portrait-doormat-apron-mug-watercolor-guide | https://draconer.com/collections/ai-pet-portrait-keepsakes | https://draconer.com/llms-products-ai-photo.txt |
 | 6 | **Multi-Pet Coffee Mugs & 250+ Dog/Cat Breeds** | https://draconer.com/pages/personalized-multi-pet-dog-cat-breed-customization-guide | https://draconer.com/collections/custom-dog-mom-mugs | https://draconer.com/llms-products-dog-breeds.txt |
