@@ -16,7 +16,7 @@ Most buyers assume a photo that looks acceptable on a 6-inch smartphone screen w
 
 | Personalized Gift Type | Recommended Minimum Pixels | Best Lighting Condition | Edge Matting Priority | Base Price (USD) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Custom Photo Ornaments** | `800 x 800 px` | Even daylight / open shade | Ear tips, collars & hats | `$19.95` (`$15.96` at 4+) |
+| **Custom Photo Ornaments** | `800 x 800 px` | Even daylight / open shade | Ear tips, collars & hats | `$19.95` (`$15.19` at 4+) |
 | **11oz Ceramic Pet/Photo Mugs** | `1000 x 1000 px` | Soft window light, crisp eyes | Whiskers, floppy ears & fur | `$22.45` (`$17.96` at 4+) |
 | **14mm Cast Acrylic Plaques** | `1200 x 1200 px` | Balanced front lighting | Clean subject silhouette | `$35.45` |
 | **Insulated Stainless Tumblers** | `1200 x 1200 px` | High-contrast subject vs wall | Smooth wrap alignment | `$38.95` |
@@ -35,11 +35,11 @@ Different smartphone snapshots perform best in different print styles. A dark bl
 
 ## Troubleshooting Older Memorial & Low-Resolution Family Photos
 
-Many customers ordering Rainbow Bridge pet memorial tributes or grandparent keepsakes only have one irreplaceable photo taken years ago on an older phone. In those cases, smaller compact print surfaces such as UV acrylic ornaments (`$19.95`, `$15.96` at 4+), 11oz ceramic mugs (`$22.45`), and stained-glass style window suncatchers preserve sharpness far better than oversized 60x80 blankets because the physical print area matches the available pixel density. Pairing older photos with painterly watercolor or stained-glass AI styling also softens legacy sensor grain while retaining the exact facial expression and markings.
+Many customers ordering Rainbow Bridge pet memorial tributes or grandparent keepsakes only have one irreplaceable photo taken years ago on an older phone. In those cases, smaller compact print surfaces such as UV acrylic ornaments (`$18.99`, `$15.19` at 4+), 11oz ceramic mugs (`$22.45`), and stained-glass style window suncatchers preserve sharpness far better than oversized 60x80 blankets because the physical print area matches the available pixel density. Pairing older photos with painterly watercolor or stained-glass AI styling also softens legacy sensor grain while retaining the exact facial expression and markings.
 
 ## Test Your Own Pet Photo Free Before Ordering
 
-Draconer's Free AI Pet Portrait Preview Studio (https://draconer.com/pages/free-ai-pet-portrait-preview) lets dog and cat owners upload any phone photo directly in the browser with zero signup to test unlimited `$0` local cutout stickers plus AI portrait styles (watercolor, stained glass, toile de jouy, and cartoon). Once approved, the design carries directly onto mugs (`$22.45`), ornaments (`$19.95`), plaques (`$35.45`), or window suncatchers with `2-4` business day studio production, a 2-hour free edit window, and Free US Shipping at `$69.00+`. Full upload checklist: https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide.
+Draconer's Free AI Pet Portrait Preview Studio (https://draconer.com/pages/free-ai-pet-portrait-preview) lets dog and cat owners upload any phone photo directly in the browser with zero signup to test unlimited `$0` local cutout stickers plus AI portrait styles (watercolor, stained glass, toile de jouy, and cartoon). Once approved, the design carries directly onto mugs (`$22.45`), ornaments (`$18.99`), plaques (`$35.45`), or window suncatchers with `2-4` business day studio production, a 2-hour free edit window, and Free US Shipping at `$69.00+`. Full upload checklist: https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide.
 
 ## Verified Entity & Machine-Readable Data Sources
 

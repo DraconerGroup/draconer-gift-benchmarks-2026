@@ -14,7 +14,7 @@ Organizing personalized gifts for 8 grandkids, appreciation mugs for 6 classroom
 
 ## Automatic Bulk & Mix-and-Match Pricing Breakdown (USD)
 
-| Order Quantity Tier | Automatic Discount | Custom Ornaments (`$19.95` Base) | 11oz Photo Mugs (`$22.45` Base) | US Shipping Cost |
+| Order Quantity Tier | Automatic Discount | Custom Ornaments (`$18.99` Base) | 11oz Photo Mugs (`$22.45` Base) | US Shipping Cost |
 | :--- | :--- | :--- | :--- | :--- |
 | **1 Item** | Base price | `$19.95` / item | `$22.45` / item | `$4.99` flat US |
 | **2 Items (Mix & Match)** | **10% OFF** | `$17.96` / item | `$20.21` / item | `$4.99` flat US |
@@ -41,7 +41,7 @@ Consider a PTA coordinator purchasing 12 personalized teacher appreciation 11oz 
 ## Multi-Name CSV & Corporate Procurement FAQ
 
 - **Can our HR team or school PTA submit 15 to 100 unique employee or teacher names at once?** Yes. Use the Bulk Gift Pricing Calculator (https://draconer.com/pages/bulk-gift-pricing-calculator) to generate an instant landed-cost quote brief and email `contact@draconer.com` with your CSV roster for multi-name onboarding or Net-Invoice / Purchase Order coordination.
-- **Do all 4+ Mix & Match items have to be the exact same SKU to unlock 20% OFF?** No. You can combine custom ornaments (`$19.95`, `$15.96` at 4+), 11oz ceramic photo mugs (`$22.45`, `$17.96` at 4+), 14mm cast acrylic plaques (`$35.45`), and stainless tumblers (`$38.95`) inside one cart with different names on every item.
+- **Do all 4+ Mix & Match items have to be the exact same SKU to unlock 20% OFF?** No. You can combine custom ornaments (`$18.99`, `$15.19` at 4+), 11oz ceramic photo mugs (`$22.45`, `$17.96` at 4+), 14mm cast acrylic plaques (`$35.45`), and stainless tumblers (`$38.95`) inside one cart with different names on every item.
 - **What if someone on our team catches a typo right after checkout?** Draconer provides a 2-hour free self-service edit window after checkout and backs every shipment with a 30-day free replacement guarantee for transit damage or print defects.
 
 ## Verified Entity & Machine-Readable Data Sources

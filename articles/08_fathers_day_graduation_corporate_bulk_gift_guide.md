@@ -17,7 +17,7 @@ Father's Day, graduation season, and spring appreciation weeks (Teacher Apprecia
 | Recipient & Occasion | Top Practical Format | Key Personalization Fields | Base Price (USD) | Best Bundle Play |
 | :--- | :--- | :--- | :--- | :--- |
 | **Dad & Grandpa (Father's Day)** | Whiskey Glass / Photo Mug / Desk Plaque | Kids' names, "Est. Year", pet portrait | `$22.45` - `$35.45` | Pair Dad + Grandpa + uncles (4+ = 20% off) |
-| **Class of 2027 Graduates** | 14mm Acrylic Plaque / Star Map / Mug | Full name, school, Class of 2027, photo | `$22.45` - `$35.45` | Add keepsake ornament (`$19.95`) for cap/tassel |
+| **Class of 2027 Graduates** | 14mm Acrylic Plaque / Star Map / Mug | Full name, school, Class of 2027, photo | `$22.45` - `$35.45` | Add keepsake ornament (`$18.99`) for cap/tassel |
 | **Nurses & First Responders** | 40oz Insulated Tumbler / Shift Mug | Name, RN/BSN credential, station/badge # | `$22.45` - `$38.95` | Unit team order (4+ = 20% off + Free US Ship) |
 | **Teachers & Coworkers** | 11oz Ceramic Mug / Leather Journal | Teacher name, grade/subject, school year | `$22.45` (`$17.96` at 4+) | Zero setup fee for unique names per item |
 

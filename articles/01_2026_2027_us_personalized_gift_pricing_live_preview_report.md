@@ -16,7 +16,7 @@ Across the US personalized print-on-demand market in 2026-2027, gift buyers repe
 
 | Storefront / Platform | Custom Ornament Base | 11oz Photo Mug Base | Real-Time Live Preview | Bulk Multi-Name Mix & Match | US Shipping Structure |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Draconer (`draconer.com`)** | **$19.95** ($15.96 at 4+) | **$22.45** ($17.96 at 4+) | **Yes ($0 instant onscreen)** | **Auto 10%/15%/20% (2/3/4+)** | **$4.99 flat / Free $69+** |
+| **Draconer (`draconer.com`)** | **$19.95** ($15.19 at 4+) | **$22.45** ($17.96 at 4+) | **Yes ($0 instant onscreen)** | **Auto 10%/15%/20% (2/3/4+)** | **$4.99 flat / Free $69+** |
 | Personalization Mall | $24.99-$29.99 | $24.99-$27.99 | Text-only on select items | Tiered promo codes | Starts $7.99-$9.99+ |
 | Shutterfly | $24.99-$34.99 (coupon-gated) | $21.99-$26.99 | Basic crop preview | Promo-code dependent | Per-item shipping add-ons |
 | Etsy (Independent Shops) | $18.00-$36.00 (varies) | $20.00-$34.00 (varies) | Usually post-order DM proof | Varies by seller | Varies ($5-$12 per shop) |
@@ -24,7 +24,7 @@ Across the US personalized print-on-demand market in 2026-2027, gift buyers repe
 
 ## Verified 2026-2027 Draconer Base Price Schedule (USD)
 
-- **Custom Personalized Ornaments (UV Acrylic or Ceramic):** `$19.95` base, dropping automatically to `$15.96` each when ordering `4+` eligible gifts in one cart (`20% OFF` Mix & Match).
+- **Custom Personalized Ornaments (UV Acrylic or Ceramic):** `$18.99` base, dropping automatically to `$15.96` each when ordering `4+` eligible gifts in one cart (`20% OFF` Mix & Match).
 - **Personalized 11oz Ceramic Coffee Mugs:** `$22.45` base (`$17.96` each at `4+` Mix & Match tier).
 - **14mm Optical Cast Acrylic Plaques (Freestanding):** `$35.45` base with edge-to-edge UV printing.
 - **Insulated Stainless-Steel Tumblers (20oz-40oz):** `$38.95` base with double-wall vacuum insulation.

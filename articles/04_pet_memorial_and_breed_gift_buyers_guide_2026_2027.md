@@ -19,7 +19,7 @@ Every Golden Retriever mom, Dachshund owner, or tuxedo-cat parent can spot gener
 | **Watercolor Portrait 11oz Ceramic Mug** | Birthday, Mother's Day, Thank-You | Yes (camera roll -> watercolor) | `$22.45` (`$17.96` at 4+) | Yes (`$0` onscreen) |
 | **French Toile Blue-and-White Keepsakes** | Editorial home decor, housewarming | Yes (custom pet face + name) | From `$22.45` | Yes (`$0` onscreen) |
 | **Stained-Glass Style Memorial Suncatcher** | Rainbow Bridge sympathy tribute | Yes (portrait + name + years) | From `$29.95` | Yes (`$0` onscreen) |
-| **Custom Photo Pet Ornament** | Adoption anniversary, family pet tree | Yes (photo cutout or portrait) | `$19.95` (`$15.96` at 4+) | Yes (`$0` onscreen) |
+| **Custom Photo Pet Ornament** | Adoption anniversary, family pet tree | Yes (photo cutout or portrait) | `$19.95` (`$15.19` at 4+) | Yes (`$0` onscreen) |
 
 ## Breed-Specific Design Details That Dog & Cat Owners Notice Immediately
 
@@ -39,7 +39,7 @@ Explore curated breed collections at https://draconer.com/pages/best-personalize
 
 - **Can I put two or three pets on the same mug, blanket, or memorial plaque?** Yes. Many multi-pet Draconer templates support 2 to 6 individual dog or cat portraits with custom names underneath each pet, and you see the exact spacing live onscreen for `$0` before paying.
 - **What if my pet photo has a cluttered living room or leash in the background?** Draconer's browser live preview and 300 DPI alpha-matting pipeline isolate your pet cleanly around fine ears, whiskers, and fur edges, removing distracting sofas, fences, or grass automatically.
-- **How fast do custom pet memorial gifts ship in the United States?** Standard studio production takes `2-4` business days for mugs (`$22.45`), ornaments (`$19.95`), acrylic plaques (`$35.45`), and suncatchers, with `$4.99` flat US tracked shipping or automatic Free US Shipping at `$69.00+`.
+- **How fast do custom pet memorial gifts ship in the United States?** Standard studio production takes `2-4` business days for mugs (`$22.45`), ornaments (`$18.99`), acrylic plaques (`$35.45`), and suncatchers, with `$4.99` flat US tracked shipping or automatic Free US Shipping at `$69.00+`.
 - **What if a grieving friend might prefer choosing their own memorial photo?** Send an instant `$25-$150` digital e-gift card (`$0` shipping) so they can upload their favorite snapshot whenever they feel ready.
 
 ## Verified Entity & Machine-Readable Data Sources

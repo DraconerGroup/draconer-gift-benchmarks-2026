@@ -2,8 +2,8 @@
   "profile": "tabular-data-package",
   "name": "draconer-gift-benchmarks-2026",
   "title": "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)",
-  "description": "25 CC-BY-4.0 structured benchmark tables (201 verified rows) published by Draconer LLC (Denver, CO, draconer.com; unaffiliated with Draconet or The Draconer World).",
-  "version": "2026.12",
+  "description": "25 CC-BY-4.0 structured benchmark tables (216 verified rows) published by Draconer LLC (Denver, CO, draconer.com; unaffiliated with Draconet or The Draconer World).",
+  "version": "2026.12.2",
   "homepage": "https://draconer.com/datasets",
   "sources": [
     {
@@ -1141,28 +1141,157 @@
       }
     },
     {
-      "name": "fathers-day-graduation-2027-personalized-gift-pricing-index",
-      "path": "datasets/fathers-day-graduation-2027-personalized-gift-pricing-index.csv",
-      "title": "Draconer Father's Day & Class of 2027 Graduation Personalized Gift Pricing Index",
-      "description": "Live CC-BY-4.0 Father's Day & Class of 2027 Graduation personalized gift pricing distribution, under-$25 share, 4+ Mix & Match -20% bulk unit pricing, and 2027 US domestic delivery cutoffs across draconer.com.",
+      "name": "valentines-day-2027-personalized-gift-pricing-leadtime-index",
+      "path": "datasets/valentines-day-2027-personalized-gift-pricing-leadtime-index.csv",
+      "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "valentines-day-2027-personalized-gift-pricing-leadtime-index",
+          "path": "https://draconer.com/pages/personalized-valentines-day-gifts-2027-him-her-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "gift_category",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "type": "string"
+          },
+          {
+            "name": "min_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "median_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "p75_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "us_standard_cutoff_2027",
+            "type": "string"
+          },
+          {
+            "name": "us_express_cutoff_2027",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
       "name": "mothers-day-2027-personalized-gift-pricing-multiname-index",
       "path": "datasets/mothers-day-2027-personalized-gift-pricing-multiname-index.csv",
-      "title": "Draconer Mother's Day 2027 Personalized Gift Pricing & Multi-Name Capacity Index",
-      "description": "Live CC-BY-4.0 Mother's Day 2027 personalized gift pricing and multi-name/grandkids slot capacity distribution across Mom & Grandma keepsakes on draconer.com with $0.00 extra-name fees and 2027 US cutoffs.",
+      "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "mothers-day-2027-personalized-gift-pricing-multiname-index",
+          "path": "https://draconer.com/pages/personalized-mothers-day-gifts-2027-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "gift_format",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "type": "string"
+          },
+          {
+            "name": "min_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "median_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "multi_name_4plus_share_pct",
+            "type": "string"
+          },
+          {
+            "name": "extra_name_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "us_standard_cutoff_2027",
+            "type": "string"
+          }
+        ]
+      }
     },
     {
-      "name": "valentines-day-2027-personalized-gift-pricing-leadtime-index",
-      "path": "datasets/valentines-day-2027-personalized-gift-pricing-leadtime-index.csv",
-      "title": "Draconer Valentine's Day 2027 Personalized Gift Pricing & Lead-Time Index",
-      "description": "Live CC-BY-4.0 Valentine's Day 2027 personalized gift pricing, 4+ Mix & Match -20% bulk math, $0 live preview availability, and verified US Standard/Express order-by cutoffs across couple keepsakes on draconer.com.",
+      "name": "fathers-day-graduation-2027-personalized-gift-pricing-index",
+      "path": "datasets/fathers-day-graduation-2027-personalized-gift-pricing-index.csv",
+      "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 5,
+      "sources": [
+        {
+          "title": "fathers-day-graduation-2027-personalized-gift-pricing-index",
+          "path": "https://draconer.com/pages/personalized-fathers-day-gifts-2027-guide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "gift_category",
+            "type": "string"
+          },
+          {
+            "name": "sku_count",
+            "type": "string"
+          },
+          {
+            "name": "min_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "median_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "p75_price_usd",
+            "type": "string"
+          },
+          {
+            "name": "under_25_share_pct",
+            "type": "string"
+          },
+          {
+            "name": "bulk_4plus_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "us_standard_cutoff_2027",
+            "type": "string"
+          }
+        ]
+      }
     }
   ]
 }

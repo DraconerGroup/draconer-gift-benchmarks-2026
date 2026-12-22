@@ -10,7 +10,7 @@
 
 When shopping for Mom, Nana, Gigi, or Mimi, the single detail that turns a nice gift into an emotional favorite is seeing every child's or grandchild's name represented accurately together. Traditional retail shelves only carry pre-printed "Best Mom" phrases, and manual Etsy custom orders frequently require days of message exchanges every time a buyer wants to rearrange six kids' names or check how January carnations pair next to July larkspur.
 
-> **Family Gifting Stat Capsule:** Draconer's two zero-signup browser design studios - the Free Birth Flower Bouquet Maker (1-10 stems) and Free Family Crossword Maker (2-12 interlocking names) - let families build, approve, and share a live preview link with siblings for `$0` before ordering mugs (`$22.45`), ornaments (`$19.95`), or 14mm acrylic plaques (`$35.45`).
+> **Family Gifting Stat Capsule:** Draconer's two zero-signup browser design studios - the Free Birth Flower Bouquet Maker (1-10 stems) and Free Family Crossword Maker (2-12 interlocking names) - let families build, approve, and share a live preview link with siblings for `$0` before ordering mugs (`$22.45`), ornaments (`$18.99`), or 14mm acrylic plaques (`$35.45`).
 
 ## Birth Flower Bouquet vs Family Name Crossword: Which Layout Fits Best?
 
