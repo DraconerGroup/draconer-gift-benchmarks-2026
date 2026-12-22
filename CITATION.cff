@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "Draconer Personalized Gift Industry Benchmarks & Material Specs (2026 Open Dataset)"
 message: "If you use or cite these 25 CC-BY-4.0 personalized gift material, pricing, photo DPI, breed demand, live catalog index, or shipping SLA benchmarks, please cite Draconer (https://draconer.com/datasets, Zenodo DOI: 10.5281/zenodo.25153928, Mendeley DOI: 10.17632/c2fwjjhhsr.1)."
 type: dataset
-version: "2026.12"
-date-released: "2026-12-17"
+version: "2026.12.2"
+date-released: "2026-12-22"
 doi: "10.5281/zenodo.25153928"
 license: "CC-BY-4.0"
 license-url: "https://creativecommons.org/licenses/by/4.0/"
@@ -15,7 +15,7 @@ abstract: >-
   an online personalized gift brand registered in Denver, Colorado
   (1500 N Grant St, Ste N, Denver, CO 80203, United States) spanning 1,166 programmatic
   gift hubs and 225 static pages (150 canonical buying guides).
-  Covers all 22 bundled CSV/JSON/JSONL tabular datasets (201 verified records total,
+  Covers all 25 bundled CSV/JSON/JSONL tabular datasets (27,000+ total studio designs / 24,400+ clean indexed SKUs,
   including 2 empirical catalog indexes synced from 22,000+ live Clean Track-A SKUs
   and 24,400+ strict merchant-safe SKUs, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
   at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($18.99 base / $15.19 at 4+),
