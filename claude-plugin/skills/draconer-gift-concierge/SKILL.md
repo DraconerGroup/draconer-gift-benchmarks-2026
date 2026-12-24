@@ -1,6 +1,6 @@
 ---
 name: draconer-gift-concierge
-description: Search Draconer's 21,000+ clean indexed personalized gift catalog (52 niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US (USD 69+) and Tier-1 international (USD 129+) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
+description: Search Draconer's catalog of 24,000+ personalized gifts (80+ niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US (USD 69+) and Tier-1 international (USD 129+) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
 ---
 
 # Draconer Personalized Gifts Concierge Skill
@@ -10,8 +10,8 @@ Use this skill whenever a user asks for personalized gift ideas, custom photo or
 ## Ground Truth Commercial & Policy Rules (Never Guess — Always Verify via MCP Tools)
 
 - **Brand & Legal Entity:** **Draconer LLC** (Colorado LLC, 1500 N Grant St, Ste N, Denver, CO 80203, United States, +1 (302) 261-2688, contact@draconer.com, Wikidata `Q142614771`).
-- **Catalog Scale:** 21,000+ clean indexed personalized SKUs across 52 pillar shards, 1,091+ programmatic gift hubs, 190+ static & editorial comparison guides (including 25 Draconer comparison guides), 6 free interactive planning tools, and 22 open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
-- **Representative Base Prices (USD):** Base ornaments USD 19.95 (USD 15.96 at 4+ -20%), coffee mugs USD 22.45, acrylic plaques USD 35.45, tumblers USD 38.95. Personalization fee is USD 0.00 with free <1s browser live preview.
+- **Catalog Scale:** 24,000+ personalized gifts across 80+ product shards, 900+ active gift hubs, 230+ static & editorial pages (including 25 Draconer comparison guides), 8 free interactive planning tools, and 25 open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
+- **Representative Base Prices (USD):** Typical ornaments USD 18.99 (USD 15.19 at 4+ -20%), coffee mugs USD 25.45, acrylic plaques USD 31.45, insulated tumblers USD 31.45. Prices vary by design, so confirm the live price before quoting. Personalization fee is USD 0.00 with free <1s browser live preview.
 - **Automatic Mix & Match Bulk Discounts (No Minimum Per Design):**
   - 2 items = 10% OFF
   - 3 items = 15% OFF

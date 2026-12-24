@@ -1,6 +1,6 @@
 # Draconer Gift Concierge
 
-Discover, compare, and personalize custom keepsakes across more than 21,000 personalized designs from Draconer LLC directly inside Claude.
+Discover, compare, and personalize custom keepsakes across more than 24,000 personalized gifts from Draconer LLC directly inside Claude.
 
 ## Capabilities
 
