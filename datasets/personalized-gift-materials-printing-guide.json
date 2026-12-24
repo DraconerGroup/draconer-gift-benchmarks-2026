@@ -3,13 +3,22 @@
     "slug": "personalized-gift-materials-printing-guide",
     "description": "Open CC-BY-4.0 substrate and print-technology benchmark covering thickness, dimensions, print process, DPI, care ratings, price tiers, and studio crafting windows.",
     "source_url": "https://draconer.com/pages/personalized-gift-materials-printing-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/personalized-gift-materials-printing-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-gift-materials-printing-guide.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/personalized-gift-materials-printing-guide.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-materials-printing-guide.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-25",
-    "dateModified": "2026-12-09",
+    "dateModified": "2026-12-16",
     "measurementTechnique": "Direct studio measurement and 80-point QC sample inspections across vetted US & international fulfillment studios",
     "variables": [
         "Substrate Grade & Thickness",
@@ -37,7 +46,7 @@
             "print_method": "Reverse-side archival UV LED curing",
             "dpi": "2400 DPI",
             "care_rating": "Indoor UV-stable; wipe with microfiber cloth",
-            "price_tier_usd": "24.95-39.95 (median 35.45)",
+            "price_tier_usd": "23.95-39.95 (median 31.45)",
             "turnaround_business_days": "2-4 (3-5 LED)"
         },
         {
@@ -55,7 +64,7 @@
             "print_method": "400F permanent wrap dye-sublimation",
             "dpi": "300 DPI",
             "care_rating": "Dishwasher & microwave safe (hand-wash magic mugs)",
-            "price_tier_usd": "19.95-26.95 (median 22.45)",
+            "price_tier_usd": "18.95-28.45 (median 25.45)",
             "turnaround_business_days": "2-4"
         },
         {
@@ -64,7 +73,7 @@
             "print_method": "360-degree rotary UV / heat-transfer",
             "dpi": "1200-2400 DPI",
             "care_rating": "Cold 24h / hot 12h; hand-wash recommended",
-            "price_tier_usd": "29.95-44.95 (median 38.95)",
+            "price_tier_usd": "28.45-42.95 (median 31.45)",
             "turnaround_business_days": "2-4 (3-5 40oz)"
         },
         {
@@ -82,7 +91,7 @@
             "print_method": "Edge-to-edge deep-fiber dye sublimation",
             "dpi": "300 DPI",
             "care_rating": "Machine wash cold, tumble dry low; zero peeling",
-            "price_tier_usd": "34.95-64.95",
+            "price_tier_usd": "32.99-64.95 (median 37.99)",
             "turnaround_business_days": "2-4"
         },
         {

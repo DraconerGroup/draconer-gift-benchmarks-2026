@@ -1,15 +1,24 @@
 {
-    "dataset": "Draconer Live Personalization Slot Capacity Index (2026)",
+    "dataset": "Draconer Live Personalization Slot Capacity Index (2026-2027)",
     "slug": "personalized-gift-customization-slot-capacity-index-2026",
-    "description": "Live CC-BY-4.0 distribution of personalization slot capacities (1, 2-3, 4-6, 7-12, 13+ custom names/pets/photos) across 23,708 public Draconer SKUs with $0.00 extra-slot fees.",
+    "description": "Live CC-BY-4.0 distribution of personalization slot capacities (1, 2-3, 4-6, 7-12, 13+ custom names/pets/photos) across 24,998 public Draconer SKUs with $0.00 extra-slot fees.",
     "source_url": "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-03",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-24",
     "measurementTechnique": "Compiled from live public Draconer storefront catalog joined with customizer slot telemetry and multi-name template capacity indexing",
     "variables": [
         "Slot Tier",
@@ -33,47 +42,47 @@
         {
             "slot_tier": "1",
             "tier_description": "1 Slot (Solo Name / Photo)",
-            "sku_count": "16961",
-            "catalog_share_pct": "71.5%",
-            "median_price_usd": "28.95",
+            "sku_count": "17821",
+            "catalog_share_pct": "71.3%",
+            "median_price_usd": "28.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Custom Apparel (Tees, Hoodies & Sweaters); Acrylic Plaques & LED Night Lights"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Custom Apparel (Tees, Hoodies & Sweaters); Fleece, Sherpa & Woven Blankets"
         },
         {
             "slot_tier": "2-3",
             "tier_description": "2-3 Slots (Couple / Small Trio)",
-            "sku_count": "3122",
+            "sku_count": "3309",
             "catalog_share_pct": "13.2%",
-            "median_price_usd": "27.00",
+            "median_price_usd": "28.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Custom Apparel (Tees, Hoodies & Sweaters)"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights; Fleece, Sherpa & Woven Blankets"
         },
         {
             "slot_tier": "4-6",
             "tier_description": "4-6 Slots (Family / Multi-Pet)",
-            "sku_count": "3029",
+            "sku_count": "3210",
             "catalog_share_pct": "12.8%",
-            "median_price_usd": "25.00",
+            "median_price_usd": "25.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Leather Handbags, Totes & Accessories; Acrylic Plaques & LED Night Lights"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Leather Handbags, Totes & Accessories; Custom Apparel (Tees, Hoodies & Sweaters)"
         },
         {
             "slot_tier": "7-12",
             "tier_description": "7-12 Slots (Grandma Garden / Extended Family)",
-            "sku_count": "508",
-            "catalog_share_pct": "2.1%",
-            "median_price_usd": "26.48",
+            "sku_count": "559",
+            "catalog_share_pct": "2.2%",
+            "median_price_usd": "27.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Custom Apparel (Tees, Hoodies & Sweaters); Acrylic Plaques & LED Night Lights"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Custom Apparel (Tees, Hoodies & Sweaters); Fleece, Sherpa & Woven Blankets"
         },
         {
             "slot_tier": "13+",
             "tier_description": "13+ Slots (Large Crossword / Class Roster)",
-            "sku_count": "88",
+            "sku_count": "99",
             "catalog_share_pct": "0.4%",
-            "median_price_usd": "28.95",
+            "median_price_usd": "28.45",
             "extra_slot_fee_usd": "0.00",
-            "top_categories": "Wood & Metal Wall/Door Signs & Doormats; Ornaments (Acrylic, Wood, Ceramic & Glass); Acrylic Plaques & LED Night Lights"
+            "top_categories": "Ornaments (Acrylic, Wood, Ceramic & Glass); Wood & Metal Wall/Door Signs & Doormats; Acrylic Plaques & LED Night Lights"
         }
     ]
 }

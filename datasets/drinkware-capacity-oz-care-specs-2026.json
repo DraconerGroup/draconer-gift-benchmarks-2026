@@ -3,13 +3,22 @@
     "slug": "drinkware-capacity-oz-care-specs-2026",
     "description": "Open CC-BY-4.0 drinkware specification dataset covering 11oz/15oz ceramic, accent, and magic color-changing mugs, 20oz/30oz/40oz insulated tumblers, and whiskey/beer glasses.",
     "source_url": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/drinkware-capacity-oz-care-specs-2026.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/drinkware-capacity-oz-care-specs-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.csv",
     "json_url": "https://draconer.com/datasets/drinkware-capacity-oz-care-specs-2026.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-03",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-23",
     "measurementTechnique": "Studio dimensional and kiln/vacuum QC specifications across vetted US & international partner drinkware facilities",
     "variables": [
         "Drinkware Format",
@@ -39,8 +48,8 @@
             "microwave_safe": "Yes",
             "dishwasher_safe": "Yes (top-rack)",
             "print_method": "400F wrap dye-sublimation (300 DPI)",
-            "base_price_usd": "19.95-24.95",
-            "bulk_4plus_unit_usd": "15.96-19.96"
+            "base_price_usd": "18.95-25.45",
+            "bulk_4plus_unit_usd": "15.16-20.36"
         },
         {
             "drinkware_format": "Two-Tone Color Accent Mug",
@@ -83,8 +92,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree seamless heat-transfer (1200-2400 DPI)",
-            "base_price_usd": "29.95-36.95",
-            "bulk_4plus_unit_usd": "23.96-29.56"
+            "base_price_usd": "28.45-34.99",
+            "bulk_4plus_unit_usd": "22.76-27.99"
         },
         {
             "drinkware_format": "30 oz Insulated Travel Tumbler",
@@ -94,8 +103,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree rotary UV / sublimation",
-            "base_price_usd": "34.95-39.95",
-            "bulk_4plus_unit_usd": "27.96-31.96"
+            "base_price_usd": "31.45-37.95",
+            "bulk_4plus_unit_usd": "25.16-30.36"
         },
         {
             "drinkware_format": "40 oz Handle Quencher Tumbler",
@@ -105,8 +114,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree rotary UV / laser-style print",
-            "base_price_usd": "38.95-44.95",
-            "bulk_4plus_unit_usd": "31.16-35.96"
+            "base_price_usd": "31.45-42.95",
+            "bulk_4plus_unit_usd": "25.16-34.36"
         },
         {
             "drinkware_format": "Heavy-Base Whiskey Rocks Glass",

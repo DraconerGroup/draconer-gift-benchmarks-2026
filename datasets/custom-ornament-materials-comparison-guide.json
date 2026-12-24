@@ -3,13 +3,22 @@
     "slug": "custom-ornament-materials-comparison-guide",
     "description": "Open CC-BY-4.0 material benchmark comparing thickness, weight, print resolution, shatter resistance, care, pricing tiers, and turnaround across custom ornament substrates.",
     "source_url": "https://draconer.com/pages/custom-ornament-materials-comparison-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/custom-ornament-materials-comparison-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-ornament-materials-comparison-guide.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/custom-ornament-materials-comparison-guide.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.csv",
     "json_url": "https://draconer.com/datasets/custom-ornament-materials-comparison-guide.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-11-24",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-18",
     "measurementTechnique": "80-point optical caliper, weight scale, and accelerated UV inspection across vetted US & international fulfillment studios for acrylic, birch wood, ceramic, glass, and shaker ornaments",
     "variables": [
         "Substrate Thickness (mm)",
@@ -39,8 +48,8 @@
             "dpi": "2400 DPI",
             "shatter_resistance": "Very High (kid & pet safe)",
             "care_instructions": "Wipe gently with dry microfiber cloth",
-            "base_price_usd": "19.95",
-            "bulk_4plus_price_usd": "15.96",
+            "base_price_usd": "18.99",
+            "bulk_4plus_price_usd": "15.19",
             "turnaround_business_days": "2-4"
         },
         {
@@ -51,8 +60,8 @@
             "dpi": "2400 DPI",
             "shatter_resistance": "Very High (unbreakable)",
             "care_instructions": "Keep dry; dust with soft cloth",
-            "base_price_usd": "19.95-21.95",
-            "bulk_4plus_price_usd": "15.96-17.56",
+            "base_price_usd": "18.99-20.95",
+            "bulk_4plus_price_usd": "15.19-16.76",
             "turnaround_business_days": "2-4"
         },
         {
@@ -63,8 +72,8 @@
             "dpi": "300 DPI",
             "shatter_resistance": "Moderate (rigid ceramic)",
             "care_instructions": "Wipe with damp soft cloth; store padded",
-            "base_price_usd": "19.95-22.95",
-            "bulk_4plus_price_usd": "15.96-18.36",
+            "base_price_usd": "18.95-21.95",
+            "bulk_4plus_price_usd": "15.16-17.56",
             "turnaround_business_days": "2-4"
         },
         {
@@ -75,8 +84,8 @@
             "dpi": "2400 DPI",
             "shatter_resistance": "Moderate-High (tempered edge)",
             "care_instructions": "Clean with alcohol-free glass cloth",
-            "base_price_usd": "21.95-24.95",
-            "bulk_4plus_price_usd": "17.56-19.96",
+            "base_price_usd": "20.95-23.95",
+            "bulk_4plus_price_usd": "16.76-19.16",
             "turnaround_business_days": "2-4"
         },
         {
@@ -87,8 +96,8 @@
             "dpi": "2400 DPI",
             "shatter_resistance": "High",
             "care_instructions": "Wipe dry; avoid soaking sealed chamber",
-            "base_price_usd": "19.95-24.95",
-            "bulk_4plus_price_usd": "15.96-19.96",
+            "base_price_usd": "18.99-23.95",
+            "bulk_4plus_price_usd": "15.19-19.16",
             "turnaround_business_days": "2-4"
         }
     ]

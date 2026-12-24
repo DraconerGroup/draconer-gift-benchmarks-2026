@@ -3,13 +3,22 @@
     "slug": "custom-gifts-pricing-live-preview-comparison",
     "description": "Open CC-BY-4.0 landed-cost benchmark comparing single-unit (with 5% WELCOME5 first-order code + $4.99 US ship) and 4+ Mix & Match bundle unit pricing ($0 personalization fee and $69+ Free US Shipping) across 6 core custom gift categories.",
     "source_url": "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-gifts-pricing-live-preview-comparison.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/custom-gifts-pricing-live-preview-comparison.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/custom-gifts-pricing-live-preview-comparison.csv",
     "json_url": "https://draconer.com/datasets/custom-gifts-pricing-live-preview-comparison.json",
@@ -33,40 +42,40 @@
     "records": [
         {
             "gift_category": "Personalized Ornaments (Acrylic / Wood / Ceramic)",
-            "base_price_usd": "19.95",
+            "base_price_usd": "18.99",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "23.94",
-            "bulk_4plus_unit_price_usd": "15.96",
+            "single_item_landed_us_usd": "23.03",
+            "bulk_4plus_unit_price_usd": "15.19",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4"
         },
         {
             "gift_category": "Ceramic & Accent Coffee Mugs (11 oz / 15 oz)",
-            "base_price_usd": "22.45",
+            "base_price_usd": "25.45",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "26.32",
-            "bulk_4plus_unit_price_usd": "17.96",
+            "single_item_landed_us_usd": "29.17",
+            "bulk_4plus_unit_price_usd": "20.36",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4"
         },
         {
             "gift_category": "Custom Optical Acrylic Plaques & LED Lights",
-            "base_price_usd": "35.45",
+            "base_price_usd": "31.45",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "38.67",
-            "bulk_4plus_unit_price_usd": "28.36",
+            "single_item_landed_us_usd": "34.87",
+            "bulk_4plus_unit_price_usd": "25.16",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4 (3-5 LED)"
         },
         {
             "gift_category": "Custom Insulated 304 Stainless Tumblers (20-40 oz)",
-            "base_price_usd": "38.95",
+            "base_price_usd": "31.45",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "41.99",
-            "bulk_4plus_unit_price_usd": "31.16",
+            "single_item_landed_us_usd": "34.87",
+            "bulk_4plus_unit_price_usd": "25.16",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4 (3-5 40oz)"

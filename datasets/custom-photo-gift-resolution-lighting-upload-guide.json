@@ -3,13 +3,22 @@
     "slug": "custom-photo-gift-resolution-lighting-upload-guide",
     "description": "Open CC-BY-4.0 photo prepress dataset mapping minimum pixel dimensions, target print DPI, lighting and crop guidance, price tiers, and turnaround by personalized gift substrate.",
     "source_url": "https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/custom-photo-gift-resolution-lighting-upload-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-photo-gift-resolution-lighting-upload-guide.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/custom-photo-gift-resolution-lighting-upload-guide.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/custom-photo-gift-resolution-lighting-upload-guide.csv",
     "json_url": "https://draconer.com/datasets/custom-photo-gift-resolution-lighting-upload-guide.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-03",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-18",
     "measurementTechnique": "Prepress 300 DPI rasterization checks and live-preview crop-margin testing across vetted US & international fulfillment studios",
     "variables": [
         "Minimum Recommended Pixels",
@@ -37,7 +46,7 @@
             "target_print_dpi": "300 DPI source (2400 DPI UV pass)",
             "print_method": "Direct UV LED curing on 3.0 mm acrylic or birch wood",
             "lighting_and_crop_guidance": "Leave 15% top margin around heads and ears for shaped die-cuts",
-            "price_tier_usd": "19.95-24.95",
+            "price_tier_usd": "18.99-24.95",
             "turnaround_business_days": "2-4"
         },
         {
@@ -46,7 +55,7 @@
             "target_print_dpi": "300 DPI source (up to 2400 DPI UV / kiln sub)",
             "print_method": "Reverse UV LED or 400F wrap dye-sublimation",
             "lighting_and_crop_guidance": "Use even daylight; avoid harsh backlighting on dark fur or eyes",
-            "price_tier_usd": "22.45-39.95",
+            "price_tier_usd": "21.45-39.95",
             "turnaround_business_days": "2-4"
         },
         {

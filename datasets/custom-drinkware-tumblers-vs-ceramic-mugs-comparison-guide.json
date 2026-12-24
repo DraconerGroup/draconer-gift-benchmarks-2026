@@ -3,13 +3,22 @@
     "slug": "custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
     "description": "Open CC-BY-4.0 drinkware benchmark comparing 11 oz/15 oz stoneware ceramic mugs against 20 oz-40 oz 304 stainless vacuum tumblers on retention, print method, care, and 4+ bundle cost.",
     "source_url": "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.csv",
     "json_url": "https://draconer.com/datasets/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-03",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-23",
     "measurementTechnique": "18/8 304 stainless vacuum inspection and kiln glaze adhesion testing across vetted US & international fulfillment studios",
     "variables": [
         "Steel Grade / Ceramic Density",
@@ -38,7 +47,7 @@
             "dpi": "300 DPI",
             "thermal_retention": "~45 min warm open-top ceramic",
             "care_instructions": "Microwave safe; top-rack dishwasher safe (hand-wash magic mugs)",
-            "bulk_4plus_unit_usd": "17.96 (base 22.45; range 15.96-21.56)",
+            "bulk_4plus_unit_usd": "20.36 (median 25.45; range 15.16-22.76)",
             "turnaround_business_days": "2-4"
         },
         {
@@ -49,7 +58,7 @@
             "dpi": "1200-2400 DPI",
             "thermal_retention": "Cold up to 24h / Hot up to 12h",
             "care_instructions": "Hand-wash only to preserve vacuum seal and 360-degree print",
-            "bulk_4plus_unit_usd": "31.16 (base 38.95; range 23.96-35.96)",
+            "bulk_4plus_unit_usd": "25.16 (median 31.45; range 22.76-34.36)",
             "turnaround_business_days": "2-4 (3-5 40oz)"
         }
     ]
