@@ -3,13 +3,22 @@
     "slug": "memorial-sympathy-keepsake-materials-2026",
     "description": "Open CC-BY-4.0 bereavement and pet-memorial material specification dataset comparing indoor optical acrylic, stained-glass suncatchers, outdoor weatherproof garden stones, and memorial wind chimes.",
     "source_url": "https://draconer.com/pages/best-personalized-sympathy-bereavement-gifts-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/best-personalized-sympathy-bereavement-gifts-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/memorial-sympathy-keepsake-materials-2026.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/memorial-sympathy-keepsake-materials-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.csv",
     "json_url": "https://draconer.com/datasets/memorial-sympathy-keepsake-materials-2026.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-02",
-    "dateModified": "2026-12-02",
+    "dateModified": "2026-12-16",
     "measurementTechnique": "UV fade resistance, moisture seal, and 80-point QC inspection data across Draconer sympathy and pet-memorial keepsakes",
     "variables": [
         "Memorial Keepsake Type",

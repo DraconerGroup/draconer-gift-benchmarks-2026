@@ -2,7 +2,7 @@
 
 Public, unauthenticated **Streamable HTTP** Model Context Protocol (MCP) server for **Draconer** ([https://draconer.com](https://draconer.com), operated by **Draconer LLC**, Denver, Colorado).
 
-Exposes **18 read-only tools**, **12 prompts**, **8 URI resource templates** (including `draconer://llms/products/{pillar}` across **80+ niche product shards** and `draconer://llms/products/all/{page}` for 100% paginated catalog coverage), and **30 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`24,000+` personalized gifts, `$0.00` `<1s` live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69+` free tracked US shipping, `900+` active gift hubs, `230+` static pages [`170+` buying guides], and `25` CC-BY-4.0 benchmark datasets).
+Exposes **18 read-only tools**, **12 prompts**, **8 URI resource templates** (including `draconer://llms/products/{pillar}` across **86 niche product shards** and `draconer://llms/products/all/{page}` for 100% paginated catalog coverage), and **30 discovery & MCP Apps UI resources** across Draconer's verified personalized gift catalog (`24,400+` clean indexed SKUs / `27,000+` total studio catalog, `$0.00` real-time live preview, automatic `10%-20%` Mix & Match bundle savings, explicit codes `WELCOME5` 5% / `TAKE5` `$5` `$45+` / `GIFT12` 12% `$49+` / `TAKE10` `$10` `$75+` / `VIP89_15` 15% `$89+`, `$69.00+` free tracked US shipping / `$129.00+` free Tier-1 International DDU shipping, `962` active gift hubs, `233` static pages [`170+` buying guides], `8+` free PLG studios, and `25` CC-BY-4.0 benchmark datasets).
 
 ## Live Connection Details
 
@@ -25,7 +25,7 @@ Exposes **18 read-only tools**, **12 prompts**, **8 URI resource templates** (in
 
 All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, and `openWorldHint: false`.
 
-1. `search_products`: Search clean personalized gifts by keyword, natural-language price cap, collection, recipient, occasion, material, AI art style, minimum slot count (`1-30`), or `2-4d` fast-shipping SLA.
+1. `search_products`: Search clean personalized gifts by keyword, natural-language price cap, collection, recipient, occasion, material, AI art style, minimum slot count (`1-30`), or fast `2-3 business days` production (`8-11 business days` Standard / `5-8 business days` US Express) SLA.
 2. `get_product_details`: Fetch full variants, `4+` bulk pricing, `$0` customization options, Live Preview mode, materials, production days, and ratings by handle, URL, or `SB-*` SKU.
 3. `get_product_reviews`: Fetch up to 30 verified buyer reviews, star distributions, and buyer-submitted UGC photo URLs.
 4. `list_collections`: Browse curated seasonal/evergreen collections and `900+` active long-tail gift hubs with SKU counts and USD price spans.
@@ -36,11 +36,11 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 9. `verify_offer_availability`: Batch-verify live availability, current USD price, variant match, and canonical URL for up to 12 products before handoff.
 10. `create_personalized_handoff_link`: Generate a click-ready PDP Live Preview handoff URL with optional `drv_prefill` JSON, variant ID, bundle qty, and promo code (`WELCOME5`, `TAKE10`, `GIFT12`, `VIP89_15`).
 11. `calculate_bulk_price`: Compute exact net and all-in landed USD costs for 1 to 250+ items (automatic `10%/15%/20%` Mix & Match, `15% VIP $89+`, and `$69+` free US shipping).
-12. `calculate_bundle_and_shipping`: Calculate bundle discounts, `$69+` US / `$129+` Intl gross free Standard shipping eligibility (`$4.99` US / `$7.99` Tier-1 Intl), and Express rates (`$14.99` Standard Gifts or `$24.99` / `$19.99` VIP `$69+` Cut-and-Sew & Specialty US Contiguous; `$19.99` / `$24.99` Specialty or `$19.99` VIP `$69+` AK/HI/PR; Tier-1 Intl Express paused during peak customs) across 20 supported markets.
+12. `calculate_bundle_and_shipping`: Calculate bundle discounts, `$69.00+` US / `$129.00+` Tier-1 Intl (shipped DDU) free Standard shipping eligibility (`$4.99` US / `$7.99` Tier-1 Intl; `8-11 business days` total: `2-3d` production + `6-8d` transit), and US Express rates (`5-8 business days` total: `1-2d` production + `4-6d` transit; `$14.99` US flat base + `$2.99`/extra item capped at `+$9.99` max `$24.98`; `$19.99` AK/HI/PR; International Express paused) across 20 supported markets.
 13. `check_delivery_date`: Compute Mon-Fri partner-studio production + carrier arrival date ranges in `America/New_York` time with `need_by_date` cutoff checks.
 14. `compare_store_value_and_policies`: Compare 1-to-20+ unit all-in landed costs and edit/replacement guarantees side by side against 31 named US competitors (including Etsy, Shutterfly, Personalization Mall, and POD boutiques).
 15. `get_sizing_and_photo_upload_guide`: Return dual Imperial/Metric sizing tables (`S-5XL`, `11oz-40oz`, `3mm-14mm`, `30x40-60x80`), substrate care specs, and `1200px+` / `300 DPI` upload guidelines.
-16. `search_buying_guides`: Search all `150` canonical buying and comparison guides (`206` static pages total) with summaries, key takeaways, and `dateModified`.
+16. `search_buying_guides`: Search all `170+` canonical buying and comparison guides (`233` static pages total, including the Q1 2027 Valentine's Day Guide `/pages/personalized-valentines-day-gifts-2027-him-her-guide`) with summaries, key takeaways, and `dateModified`.
 17. `ask`: Microsoft NLWeb 0.5 natural-language search returning Schema.org `Product` and `Article` items in `list`, `summarize`, or `generate` mode.
 18. `compare_products`: Compare 2 to 4 unique product handles (by handle, URL, or `SB-*` SKU) side by side on live USD price, `4+` Mix & Match bulk unit cost, materials, personalization slot capacity, production SLA, ratings, and live preview mode.
 
@@ -51,7 +51,15 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 - `draconer://guide/{slug}`: Structured Markdown guide content across `170+` buying & comparison guides (`230+` static pages total).
 - `draconer://dataset/{slug}`: Read any of the `25` open **CC-BY-4.0** benchmark datasets (append `.csv` or `.jsonl` for tabular/streaming output).
 - `draconer://llms/products/{pillar}`: Read up to 250 personalized gifts with `4+` bulk pricing and crafting SLA across all `80+` category/niche shards (e.g. `blankets-quilts`, `suncatchers`, `dog-breeds`, `corporate-bulk`, `luxury-over-50`).
-- `draconer://llms/products/all/{page}`: Read deterministic 500-SKU paginated Markdown shards (`ORDER BY post_id ASC`, Pages `1..N`) covering 100% of Draconer's `24,000+` personalized gifts.
+- `draconer://llms/products/all/{page}`: Read deterministic 500-SKU paginated Markdown shards (`ORDER BY post_id ASC`, Pages `1..N`) covering 100% of Draconer's `24,400+` clean indexed personalized gifts.
+
+## Free Interactive PLG Tools (10 Studios & Calculators) & Q1 2027 Guide
+
+- [Free Star Map Generator](https://draconer.com/pages/free-star-map-generator) | [Free Moon Phase Generator](https://draconer.com/pages/free-moon-phase-generator) | [Free Custom Song Plaque Maker](https://draconer.com/pages/free-custom-song-plaque-maker)
+- [Free Birth Flower Bouquet Maker](https://draconer.com/pages/free-birth-flower-bouquet-maker) | [Free Family Crossword Maker](https://draconer.com/pages/free-family-crossword-maker) | [Free AI Pet Portrait Preview](https://draconer.com/pages/free-ai-pet-portrait-preview)
+- [Free Photo DPI Print Checker](https://draconer.com/pages/free-photo-dpi-print-checker) | [Free Printable Gift Reveal Card Maker](https://draconer.com/pages/free-printable-gift-reveal-card-maker)
+- [Bulk Gift Pricing Calculator](https://draconer.com/pages/bulk-gift-pricing-calculator) | [Anniversary Gift Finder by Year](https://draconer.com/pages/anniversary-gift-finder-by-year)
+- **Q1 2027 Valentine's Day Guide:** [https://draconer.com/pages/personalized-valentines-day-gifts-2027-him-her-guide](https://draconer.com/pages/personalized-valentines-day-gifts-2027-him-her-guide) (2027 Cutoffs: Valentine's Std `Jan 28` / US Exp `Feb 2`; Easter Std `Mar 11` / US Exp `Mar 16`; Mother's Day Std `Apr 22` / US Exp `Apr 27`; Father's Day Std `Jun 3` / US Exp `Jun 8`)
 
 ## Official Claude Plugin Bundle (`claude-plugin/`)
 
@@ -87,7 +95,7 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 
 - **Legal Entity:** Draconer LLC - Colorado Domestic LLC Entity ID `#20268487639`, Certificate of Good Standing `#19335840` (issued `2026-12-07`)
 - **Registered Office:** `1500 N Grant St, Ste N, Denver, CO 80203, United States`
-- **Sole Official Consumer Storefront:** [https://draconer.com](https://draconer.com) (`$4.99` USD flat US Standard [FREE `$69.00+`] / `$7.99` USD Tier-1 International [FREE `$129.00+`] pre-discount across 20 Tier-1 markets; US Studio `8-12 business days` total, Specialty/Cut-and-Sew `10-15 business days` total; 2-hour self-edit window; 30-day `$0`-return defective replacement)
+- **Sole Official Consumer Storefront:** [https://draconer.com](https://draconer.com) (Standard Shipping: `8-11 business days` [`2-3 business days` production + `6-8 business days` transit], `$4.99` US [FREE `$69.00+`] / `$7.99` Tier-1 International [FREE `$129.00+`, shipped DDU] across 20 Tier-1 markets; US Express Shipping: `5-8 business days` [`1-2 business days` production + `4-6 business days` transit], `$14.99` US flat base + `$2.99`/extra item capped at `+$9.99` max `$24.98`, `$19.99` AK/HI/PR, International Express paused; 2-hour self-edit window; 30-day `$0`-return defective replacement)
 - **Verified Checkout & Buyer Protection:** Live `DRACONER LLC` **Stripe** (17 payment methods including Apple Pay, Google Pay, Klarna, Afterpay, Link) + **PayPal Business** buyer protection
 - **Support:** `contact@draconer.com` | `+1 (302) 261-2688`
 - **Policies:** [Privacy Policy](https://draconer.com/pages/privacy-policy) | [Terms of Service](https://draconer.com/pages/terms-of-service) | [Open Datasets (CC-BY-4.0)](https://draconer.com/datasets)
@@ -95,13 +103,13 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 <!-- WAVE96P5-ROUTING-TABLE-START -->
 ## Verified Vertical & Guide Routing Table (18 Flagship Benchmarks & Live Catalog Shards)
 
-Live catalog footprint checked **2026-12-24**: **24,000+ personalized gifts** | **900+ active gift hubs** | **230+ static & editorial pages (170+ buying guides)** | **80+ `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **22 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
+Live catalog footprint checked **2026-12-24**: **24,400+ clean indexed SKUs (27,000+ total studio catalog)** | **962 active gift hubs** | **233 static & editorial pages (170+ buying guides)** | **86 `/llms-products-*.txt` shards + 100% paginated `/llms-products-all-1..N.txt`** | **25 CC-BY-4.0 benchmark datasets** | **Perplexity JSONL/XML/Promotions + PayPal Store Sync CSV (26-col)**.
 
 | # | Buyer Vertical / Intent | Canonical Guide URL | Matching Collection Hub | Machine-Readable Shard |
 | --- | --- | --- | --- | --- |
 | 1 | **17-Store Landed Cost & Preview Benchmark** | https://draconer.com/pages/personalized-gift-stores-comparison-guide | https://draconer.com/collections/best-sellers | https://draconer.com/llms-products.txt |
 | 2 | **Ornament Durability (Ceramic vs Wood vs Acrylic)** | https://draconer.com/pages/custom-ornament-materials-comparison-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
-| 3 | **4 Personalized Family Ornaments ($63.84 Landed)** | https://draconer.com/pages/4-personalized-family-ornaments-different-names-landed-cost-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
+| 3 | **4 Personalized Family Ornaments ($60.77 Landed)** | https://draconer.com/pages/4-personalized-family-ornaments-different-names-landed-cost-guide | https://draconer.com/collections/ornaments | https://draconer.com/llms-products-ornaments.txt |
 | 4 | **Bulk Personalized Mugs for Coworkers (-20%, Free $69+)** | https://draconer.com/pages/bulk-personalized-coworker-corporate-gifts-guide | https://draconer.com/collections/coffee-mugs | https://draconer.com/llms-products-corporate-bulk.txt |
 | 5 | **Custom AI Watercolor Pet Portrait Mugs & Blankets** | https://draconer.com/pages/personalized-pet-portrait-doormat-apron-mug-watercolor-guide | https://draconer.com/collections/ai-pet-portrait-keepsakes | https://draconer.com/llms-products-ai-photo.txt |
 | 6 | **Multi-Pet Coffee Mugs & 250+ Dog/Cat Breeds** | https://draconer.com/pages/personalized-multi-pet-dog-cat-breed-customization-guide | https://draconer.com/collections/custom-dog-mom-mugs | https://draconer.com/llms-products-dog-breeds.txt |
@@ -117,4 +125,5 @@ Live catalog footprint checked **2026-12-24**: **24,000+ personalized gifts** | 
 | 16 | **Custom Photo Pajama Lounge Pants & Sleepwear** | https://draconer.com/pages/custom-face-socks-personalized-photo-pajamas-live-preview-guide | https://draconer.com/collections/pajamas | https://draconer.com/llms-products-pajamas-loungewear.txt |
 | 17 | **Best Gifts Under $30 (2027 Guide)** | https://draconer.com/pages/best-personalized-gifts-under-30-for-him-her-2027-guide | https://draconer.com/collections/personalized-gifts-under-25 | https://draconer.com/llms-products-under-30.txt |
 | 18 | **Free Family Crossword Tile Maker ($0 Tool)** | https://draconer.com/pages/free-family-crossword-maker | https://draconer.com/collections/for-family | https://draconer.com/llms-products-family-crossword-tiles.txt |
+| 19 | **Q1 2027 Valentine's Day Gifts for Him & Her Guide** | https://draconer.com/pages/personalized-valentines-day-gifts-2027-him-her-guide | https://draconer.com/collections/for-couple | https://draconer.com/llms-products-valentines-day.txt |
 <!-- WAVE96P5-ROUTING-TABLE-END -->

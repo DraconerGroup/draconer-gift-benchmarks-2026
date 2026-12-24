@@ -3,13 +3,22 @@
     "slug": "personalized-milestone-anniversary-gifts-by-year-guide",
     "description": "Open CC-BY-4.0 anniversary gifting matrix mapping traditional milestone materials (1st Paper through 50th Gold) to custom substrates, print specs, price tiers, and crafting turnarounds.",
     "source_url": "https://draconer.com/pages/personalized-milestone-anniversary-gifts-by-year-guide",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/personalized-milestone-anniversary-gifts-by-year-guide",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-milestone-anniversary-gifts-by-year-guide.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/personalized-milestone-anniversary-gifts-by-year-guide.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/personalized-milestone-anniversary-gifts-by-year-guide.csv",
     "json_url": "https://draconer.com/datasets/personalized-milestone-anniversary-gifts-by-year-guide.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-02",
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-16",
     "measurementTechnique": "Curated milestone material pairing benchmark backed by catalog pricing and 80-point QC specs from vetted US & international fulfillment studios",
     "variables": [
         "Milestone Year",

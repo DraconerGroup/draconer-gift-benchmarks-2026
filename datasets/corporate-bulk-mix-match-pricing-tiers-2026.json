@@ -3,13 +3,22 @@
     "slug": "corporate-bulk-mix-match-pricing-tiers-2026",
     "description": "Open CC-BY-4.0 landed-cost pricing table comparing 1-unit no-minimum orders, automatic 2/3/4+ Mix & Match 10%-20% tiers, VIP89_15 (15% OFF $89+), and $69+ Free US Shipping with unique individual names at $0 setup fee.",
     "source_url": "https://draconer.com/pages/bulk-gift-pricing-calculator",
+    "zenodo_doi": "10.5281/zenodo.25153928",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
+    "citation": [
+        "https://draconer.com/pages/bulk-gift-pricing-calculator",
+        {
+            "@type": "CreativeWork",
+            "name": "Draconer Open Personalized Gift Benchmarks (Zenodo Concept DOI)",
+            "url": "https://doi.org/10.5281/zenodo.25153928"
+        }
+    ],
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/corporate-bulk-mix-match-pricing-tiers-2026.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/corporate-bulk-mix-match-pricing-tiers-2026.json",
         "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928",
-        "https://www.wikidata.org/wiki/Q142614771"
+        "https://doi.org/10.5281/zenodo.25153928"
     ],
     "csv_url": "https://draconer.com/datasets/corporate-bulk-mix-match-pricing-tiers-2026.csv",
     "json_url": "https://draconer.com/datasets/corporate-bulk-mix-match-pricing-tiers-2026.json",
@@ -19,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-16",
     "measurementTechnique": "Exact parity audit against Drv_Commerce_Guards::bmsm_pct() and Drv_Shipping_Tax_Terms::compute_quote() checkout formulas",
     "variables": [
         "Quantity & Cart Tier",
