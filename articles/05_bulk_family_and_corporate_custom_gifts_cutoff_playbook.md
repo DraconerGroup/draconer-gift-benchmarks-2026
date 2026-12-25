@@ -34,7 +34,7 @@ Consider a PTA coordinator purchasing 12 personalized teacher appreciation 11oz 
 
 ## Seasonal Cutoff & Production Checklist (2026-2027)
 
-1. Allow `2-4` business days for studio production on ornaments, ceramic mugs, acrylic plaques, and tumblers (`3-5` business days for sewn/knit apparel and blankets), plus standard tracked US transit (or US Express Priority when dates are tight).
+1. Allow `2-3` business days for studio production on ornaments, ceramic mugs, acrylic plaques, and tumblers (`3-5` business days for sewn/knit apparel and blankets), plus standard tracked US transit (or US Express Priority when dates are tight).
 2. Check live holiday cutoff tables updated continuously at https://draconer.com/pages/last-minute-personalized-gifts-shipping-cutoff-guide and archived in our open CC-BY-4.0 dataset (`holiday-shipping-cutoffs-2026-2027.csv`).
 3. Remember the non-stackable best-savings rule: Draconer automatically honors whichever single discount saves you the most (`WELCOME5` 5% off first order, `TAKE10` `$10` off `$75+`, `VIP89_15` 15% off `$89+`, or automatic `20% OFF` on `4+` Mix & Match).
 

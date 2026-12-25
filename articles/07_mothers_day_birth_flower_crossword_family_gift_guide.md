@@ -40,7 +40,7 @@ When customizing a keepsake for a large family, visual balance matters just as m
 
 ## Mother's Day & Grandma Gifting FAQ
 
-- **How early should we order personalized Mother's Day gifts in the US?** Standard studio production is `2-4` business days (`3-5` business days for custom embroidered-look sweatshirts and blankets) plus tracked US transit (`$4.99` flat, Free `$69.00+`). Ordering 10-14 days before Mother's Day keeps standard shipping stress-free.
+- **How early should we order personalized Mother's Day gifts in the US?** Standard studio production is `2-3` business days (`3-5` business days for custom embroidered-look sweatshirts and blankets) plus tracked US transit (`$4.99` flat, Free `$69.00+`). Ordering 10-14 days before Mother's Day keeps standard shipping stress-free.
 - **Can I add a gift box so Mom can open it straight out of the shipping carton?** Yes - optional `$4.99` standard or `$9.99` premium presentation boxes are available right at checkout, with zero prices printed on gift slips.
 - **What if we notice a missing middle initial or birth month after checking out?** Use the 2-hour free edit window immediately after purchase, backed by a 30-day free replacement guarantee for any shipping damage or print issue.
 
