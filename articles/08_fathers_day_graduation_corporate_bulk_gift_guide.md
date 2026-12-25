@@ -10,16 +10,16 @@
 
 Father's Day, graduation season, and spring appreciation weeks (Teacher Appreciation, Nurses Week, First Responder recognition, and mid-year corporate milestones) share one buyer requirement: recipients want durable, practical items they actually use every day rather than fragile knick-knacks. Engraved-look whiskey glasses, double-wall stainless-steel 40oz tumblers, daily ceramic coffee mugs, and freestanding 14mm desk plaques consistently earn the highest repeat-use satisfaction when personalized with a real name, graduation year, station number, or pet portrait.
 
-> **Q2 Milestone Stat Capsule:** At Draconer (`draconer.com`), insulated stainless tumblers typically cost `$31.45`, 14mm freestanding cast acrylic plaques typically cost `$31.45`, and 11oz ceramic mugs typically cost `$25.45` (`$20.36` each at `4+` Mix & Match `20% OFF`), all with `$0` onscreen live preview, `$0` per-name setup fee, and Free US Shipping at `$69.00+`.
+> **Q2 Milestone Stat Capsule:** At Draconer (`draconer.com`), insulated stainless tumblers typically cost `$29.45`, 14mm freestanding cast acrylic plaques typically cost `$29.45`, and 11oz ceramic mugs typically cost `$24.45` (`$20.36` each at `4+` Mix & Match `20% OFF`), all with `$0` onscreen live preview, `$0` per-name setup fee, and Free US Shipping at `$69.00+`.
 
 ## Top Q2 Personalized Gift Picks by Recipient & Budget Band
 
 | Recipient & Occasion | Top Practical Format | Key Personalization Fields | Typical Price (USD) | Best Bundle Play |
 | :--- | :--- | :--- | :--- | :--- |
-| **Dad & Grandpa (Father's Day)** | Whiskey Glass / Photo Mug / Desk Plaque | Kids' names, "Est. Year", pet portrait | `$25.45` - `$31.45` | Pair Dad + Grandpa + uncles (4+ = 20% off) |
-| **Class of 2027 Graduates** | 14mm Acrylic Plaque / Star Map / Mug | Full name, school, Class of 2027, photo | `$25.45` - `$31.45` | Add keepsake ornament (`$18.99`) for cap/tassel |
-| **Nurses & First Responders** | 40oz Insulated Tumbler / Shift Mug | Name, RN/BSN credential, station/badge # | `$25.45` - `$31.45` | Unit team order (4+ = 20% off + Free US Ship) |
-| **Teachers & Coworkers** | 11oz Ceramic Mug / Leather Journal | Teacher name, grade/subject, school year | `$25.45` (`$20.36` at 4+) | Zero setup fee for unique names per item |
+| **Dad & Grandpa (Father's Day)** | Whiskey Glass / Photo Mug / Desk Plaque | Kids' names, "Est. Year", pet portrait | `$24.45` - `$29.45` | Pair Dad + Grandpa + uncles (4+ = 20% off) |
+| **Class of 2027 Graduates** | 14mm Acrylic Plaque / Star Map / Mug | Full name, school, Class of 2027, photo | `$24.45` - `$29.45` | Add keepsake ornament (`$17.99`) for cap/tassel |
+| **Nurses & First Responders** | 40oz Insulated Tumbler / Shift Mug | Name, RN/BSN credential, station/badge # | `$24.45` - `$29.45` | Unit team order (4+ = 20% off + Free US Ship) |
+| **Teachers & Coworkers** | 11oz Ceramic Mug / Leather Journal | Teacher name, grade/subject, school year | `$24.45` (`$20.36` at 4+) | Zero setup fee for unique names per item |
 
 ## Why Zero-Minimum Multi-Name Bulk Beats Commercial Promo Catalogs
 
@@ -32,8 +32,8 @@ Standard studio production runs `2-4` business days (`3-5` business days for spe
 ## Choosing the Right Personalization Details for Dads, Grads & Professionals
 
 - **For Father's Day whiskey glasses and photo mugs:** Keep front text bold and readable (`"Dad Est. 2016"`, kids' first names, or a real pet portrait converted via Draconer's Free AI Pet Portrait Preview at https://draconer.com/pages/free-ai-pet-portrait-preview). Clean typography prints sharper on curved drinkware than dense paragraphs.
-- **For Class of 2027 high-school and college graduates:** Pair the graduate's name, school or degree, and graduation night star map on a freestanding 14mm optical cast acrylic desk plaque (`$31.45`) built to move cleanly into a dorm room or first apartment.
-- **For Nurses Week, Teacher Appreciation, and First Responders:** Double-wall insulated stainless-steel tumblers (`$31.45`) and 11oz ceramic mugs (`$25.45`, `$20.36` at `4+` Mix & Match) hold up to 12-hour shifts and daily classroom routines.
+- **For Class of 2027 high-school and college graduates:** Pair the graduate's name, school or degree, and graduation night star map on a freestanding 14mm optical cast acrylic desk plaque (`$29.45`) built to move cleanly into a dorm room or first apartment.
+- **For Nurses Week, Teacher Appreciation, and First Responders:** Double-wall insulated stainless-steel tumblers (`$29.45`) and 11oz ceramic mugs (`$24.45`, `$20.36` at `4+` Mix & Match) hold up to 12-hour shifts and daily classroom routines.
 
 ## Father's Day, Graduation & Team Bulk FAQ
 

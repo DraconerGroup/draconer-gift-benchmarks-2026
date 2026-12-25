@@ -17,10 +17,10 @@ abstract: >-
   personalized gifts (27,000+ total studio catalog) across 962 active gift hubs and 233 static pages (170+ buying guides).
   Covers all 25 bundled CSV/JSON/JSONL tabular datasets (including 5 empirical
   catalog and seasonal 2027 indexes synced from the live catalog, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
-  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($18.99 base / $15.19 at 4+),
+  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($17.99 base / $15.19 at 4+),
   UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
-  gift store landed-cost comparisons, 6-category pricing ($18.99 ornaments, $25.45 mugs, $31.45 plaques,
-  $31.45 tumblers, $34.15 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
+  gift store landed-cost comparisons, 6-category pricing ($17.99 ornaments, $24.45 mugs, $29.45 plaques,
+  $29.45 tumblers, $34.15 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
   drinkware capacities, top 50 dog breed gift demand, anniversary milestones (Year 1-60),
   memorial keepsake weatherability, personalization slot capacity (1-30 slots), US + 19-market
   international shipping SLAs (20 markets total), plus live empirical catalog indexes
@@ -70,9 +70,6 @@ identifiers:
   - type: url
     value: "https://draconer.com/pages/press"
     description: "Draconer Pressroom, media kit, and entity disambiguation page"
-  - type: url
-    value: "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
-    description: "Hugging Face Hub open dataset mirror"
   - type: url
     value: "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc"
     description: "Kaggle Datasets open mirror"

@@ -10,14 +10,14 @@
 
 When shopping for Mom, Nana, Gigi, or Mimi, the single detail that turns a nice gift into an emotional favorite is seeing every child's or grandchild's name represented accurately together. Traditional retail shelves only carry pre-printed "Best Mom" phrases, and manual Etsy custom orders frequently require days of message exchanges every time a buyer wants to rearrange six kids' names or check how January carnations pair next to July larkspur.
 
-> **Family Gifting Stat Capsule:** Draconer's two zero-signup browser design studios - the Free Birth Flower Bouquet Maker (1-10 stems) and Free Family Crossword Maker (2-12 interlocking names) - let families build, approve, and share a live preview link with siblings for `$0` before ordering mugs (`$25.45`), ornaments (`$18.99`), or 14mm acrylic plaques (`$31.45`).
+> **Family Gifting Stat Capsule:** Draconer's two zero-signup browser design studios - the Free Birth Flower Bouquet Maker (1-10 stems) and Free Family Crossword Maker (2-12 interlocking names) - let families build, approve, and share a live preview link with siblings for `$0` before ordering mugs (`$24.45`), ornaments (`$17.99`), or 14mm acrylic plaques (`$29.45`).
 
 ## Birth Flower Bouquet vs Family Name Crossword: Which Layout Fits Best?
 
 | Design Architecture | Ideal Name Count | Best Visual Strength | Recommended Substrate | Typical Price (USD) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Custom Birth Flower Bouquet** | `1 to 10` stems | Botanical symbolism per birth month | 14mm Cast Acrylic Plaque / Suncatcher / Mug | `$25.45` - `$31.45` |
-| **Interlocking Family Crossword** | `2 to 12` names | Clean geometric tile balance for large families | 14mm Cast Acrylic Plaque / Wood Sign / Mug | `$25.45` - `$32.95` |
+| **Custom Birth Flower Bouquet** | `1 to 10` stems | Botanical symbolism per birth month | 14mm Cast Acrylic Plaque / Suncatcher / Mug | `$24.45` - `$29.45` |
+| **Interlocking Family Crossword** | `2 to 12` names | Clean geometric tile balance for large families | 14mm Cast Acrylic Plaque / Wood Sign / Mug | `$24.45` - `$32.95` |
 | **Grandkids' Sleeve Sweatshirt** | `1 to 8` names | Wearable cozy pride for outings & photos | Custom Embroidered-Look Crewneck | `$47.45` |
 | **Stained-Glass Birth Flower Suncatcher** | `1 to 8` stems | Glowing morning light in kitchen windows | Translucent Textured Acrylic Suncatcher | `$27.45` |
 
@@ -29,13 +29,13 @@ When shopping for Mom, Nana, Gigi, or Mimi, the single detail that turns a nice 
 
 ## How Siblings Coordinate Mother's Day & Grandma Orders Without Double-Shipping
 
-Families splitting gifts across Mom, Mother-in-Law, and Grandma can build each recipient's custom design live at https://draconer.com/pages/free-birth-flower-bouquet-maker or https://draconer.com/pages/free-family-crossword-maker and drop all items into a single checkout. Ordering `2` items saves `10%`, `3` items saves `15%`, and `4+` items automatically triggers `20% OFF` (bringing `$25.45` photo mugs to `$20.36` and `$18.99` keepsake ornaments to `$15.19`), while orders `$69.00+` receive automatic Free US Shipping (`2-4` business day studio craft plus 2-hour free edit window). Browse Mother's Day birth-flower dishes, vases, and plaques at https://draconer.com/collections/personalized-mothers-day-birth-flower-vases-dishes.
+Families splitting gifts across Mom, Mother-in-Law, and Grandma can build each recipient's custom design live at https://draconer.com/pages/free-birth-flower-bouquet-maker or https://draconer.com/pages/free-family-crossword-maker and drop all items into a single checkout. Ordering `2` items saves `10%`, `3` items saves `15%`, and `4+` items automatically triggers `20% OFF` (bringing `$24.45` photo mugs to `$20.36` and `$17.99` keepsake ornaments to `$15.19`), while orders `$69.00+` receive automatic Free US Shipping (`2-4` business day studio craft plus 2-hour free edit window). Browse Mother's Day birth-flower dishes, vases, and plaques at https://draconer.com/collections/personalized-mothers-day-birth-flower-vases-dishes.
 
 ## Design Tips for Large Families (5 to 12 Grandkids)
 
 When customizing a keepsake for a large family, visual balance matters just as much as spelling accuracy:
 - **Check nickname length in the live preview:** Switching "Christopher" and "Elizabeth" to "Chris" and "Liz" or ordering names from longest to shortest inside the Free Family Crossword Maker (https://draconer.com/pages/free-family-crossword-maker) often produces tighter, more symmetrical intersections across 8 to 12 tiles.
-- **Pair birth-month stems with clear legible captions:** On 14mm freestanding cast acrylic plaques (`$31.45`), light background palettes keep pastel April daisies and May lilies crisp from across the room, while translucent window suncatchers illuminate vibrant September asters and October marigolds in natural daylight.
+- **Pair birth-month stems with clear legible captions:** On 14mm freestanding cast acrylic plaques (`$29.45`), light background palettes keep pastel April daisies and May lilies crisp from across the room, while translucent window suncatchers illuminate vibrant September asters and October marigolds in natural daylight.
 - **Share the preview link in the family group chat before ordering:** Because Draconer's live preview costs `$0` with zero signup, siblings can verify every single grandchild's birthday month and nickname before anyone enters a payment card.
 
 ## Mother's Day & Grandma Gifting FAQ

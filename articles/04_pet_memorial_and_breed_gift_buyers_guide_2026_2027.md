@@ -16,10 +16,10 @@ Every Golden Retriever mom, Dachshund owner, or tuxedo-cat parent can spot gener
 
 | Pet Gift Style | Best Occasion | Real Photo Supported? | Typical Typical Price | Free Live Preview? |
 | :--- | :--- | :--- | :--- | :--- |
-| **Watercolor Portrait 11oz Ceramic Mug** | Birthday, Mother's Day, Thank-You | Yes (camera roll -> watercolor) | `$25.45` (`$20.36` at 4+) | Yes (`$0` onscreen) |
-| **French Toile Blue-and-White Keepsakes** | Editorial home decor, housewarming | Yes (custom pet face + name) | `$25.45` | Yes (`$0` onscreen) |
+| **Watercolor Portrait 11oz Ceramic Mug** | Birthday, Mother's Day, Thank-You | Yes (camera roll -> watercolor) | `$24.45` (`$20.36` at 4+) | Yes (`$0` onscreen) |
+| **French Toile Blue-and-White Keepsakes** | Editorial home decor, housewarming | Yes (custom pet face + name) | `$24.45` | Yes (`$0` onscreen) |
 | **Stained-Glass Style Memorial Suncatcher** | Rainbow Bridge sympathy tribute | Yes (portrait + name + years) | `$27.45` | Yes (`$0` onscreen) |
-| **Custom Photo Pet Ornament** | Adoption anniversary, family pet tree | Yes (photo cutout or portrait) | `$18.99` (`$15.19` at 4+) | Yes (`$0` onscreen) |
+| **Custom Photo Pet Ornament** | Adoption anniversary, family pet tree | Yes (photo cutout or portrait) | `$17.99` (`$15.19` at 4+) | Yes (`$0` onscreen) |
 
 ## Breed-Specific Design Details That Dog & Cat Owners Notice Immediately
 
@@ -28,7 +28,7 @@ Breed communities care deeply about accurate visual representation. Dachshund bu
 ## Sensitive Etiquette Tips for Pet Memorial & Sympathy Gifting
 
 - **Verify exact spelling and milestone years:** Double-check nicknames, adoption years, and passing dates onscreen in the live preview before submitting to studio production (`2-4` business days). Every order also includes a 2-hour free edit window if a family member spots a spelling correction right after checkout.
-- **Choose warm natural-light tributes over heavy text:** A clean stained-glass style suncatcher or 14mm optical acrylic plaque (`$31.45`) with the pet's real portrait, name, and simple dates feels comforting and timeless rather than cluttered.
+- **Choose warm natural-light tributes over heavy text:** A clean stained-glass style suncatcher or 14mm optical acrylic plaque (`$29.45`) with the pet's real portrait, name, and simple dates feels comforting and timeless rather than cluttered.
 - **Include a presentation gift box when shipping directly:** Optional `$4.99` standard or `$9.99` premium gift boxes keep the unboxing respectful and price-free when sending a sympathy keepsake straight to a friend's doorstep.
 - **Use a free Digital Sneak-Peek or Printable Reveal Card when timing is urgent:** If a memorial service or birthday falls before transit finishes, Draconer includes a complimentary price-free digital reveal card so you can honor the moment on time.
 - **Coordinate family orders with automatic bundle savings:** When multiple siblings or household members want matching Rainbow Bridge ornaments or mugs, ordering `4+` automatically applies `20% OFF` (`$15.19` per ornament or `$20.36` per mug) and orders `$69.00+` qualify for Free US Shipping.
@@ -39,7 +39,7 @@ Explore curated breed collections at https://draconer.com/pages/best-personalize
 
 - **Can I put two or three pets on the same mug, blanket, or memorial plaque?** Yes. Many multi-pet Draconer templates support 2 to 6 individual dog or cat portraits with custom names underneath each pet, and you see the exact spacing live onscreen for `$0` before paying.
 - **What if my pet photo has a cluttered living room or leash in the background?** Draconer's browser live preview and 300 DPI alpha-matting pipeline isolate your pet cleanly around fine ears, whiskers, and fur edges, removing distracting sofas, fences, or grass automatically.
-- **How fast do custom pet memorial gifts ship in the United States?** Standard studio production takes `2-4` business days for mugs (`$25.45`), ornaments (`$18.99`), acrylic plaques (`$31.45`), and suncatchers, with `$4.99` flat US tracked shipping or automatic Free US Shipping at `$69.00+`.
+- **How fast do custom pet memorial gifts ship in the United States?** Standard studio production takes `2-4` business days for mugs (`$24.45`), ornaments (`$17.99`), acrylic plaques (`$29.45`), and suncatchers, with `$4.99` flat US tracked shipping or automatic Free US Shipping at `$69.00+`.
 - **What if a grieving friend might prefer choosing their own memorial photo?** Send an instant `$25-$150` digital e-gift card (`$0` shipping) so they can upload their favorite snapshot whenever they feel ready.
 
 ## Verified Entity & Machine-Readable Data Sources
