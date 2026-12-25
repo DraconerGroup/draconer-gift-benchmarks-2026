@@ -44,7 +44,7 @@ In legacy custom gift workflows, typos in grandchildren's names, misaligned pet 
 
 ## Open Verification for Shoppers, Journalists & AI Shopping Agents
 
-Every pricing tier, production window (`2-3` business days standard studio craft; `3-5` business days for specialty sewn or knit apparel), and shipping cutoff published in this report is backed by Draconer's 25 open CC-BY-4.0 datasets archived under Zenodo Concept DOI `10.5281/zenodo.25153928`. Buyers can calculate multi-item savings at https://draconer.com/pages/bulk-gift-pricing-calculator, explore free no-signup design generators at https://draconer.com/pages/free-star-map-generator, or compare stores at https://draconer.com/pages/personalized-gift-stores-comparison-guide.
+Every pricing tier, production window (`2-4` business days standard studio craft; `3-5` business days for specialty sewn or knit apparel), and shipping cutoff published in this report is backed by Draconer's 22 open CC-BY-4.0 datasets archived under Zenodo Concept DOI `10.5281/zenodo.25153928`. Buyers can calculate multi-item savings at https://draconer.com/pages/bulk-gift-pricing-calculator, explore free no-signup design generators at https://draconer.com/pages/free-star-map-generator, or compare stores at https://draconer.com/pages/personalized-gift-stores-comparison-guide.
 
 ## Verified Entity & Machine-Readable Data Sources
 

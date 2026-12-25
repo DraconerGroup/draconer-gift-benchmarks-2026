@@ -1,7 +1,7 @@
 {
     "dataset": "Draconer US Domestic (50 States + Territories) & 36 Tier-1 International Transit SLA Dataset",
     "slug": "us-express-vs-standard-transit-sla-18-markets",
-    "description": "Open CC-BY-4.0 global shipping benchmark detailing Standard ($4.99 US FREE $69+ / $7.99 Intl FREE $129+ gross) and US Express Priority ($14.99 US Studio 7-10 bd; $24.99 / $19.99 VIP $69+ Extended Specialty 8-12 bd; $19.99-$24.99 AK/HI/PR) delivery SLAs across the US 50 states, PR/VI/GU/AS/MP, and 19 Tier-1 international markets (12-20 bd Standard, DDU).",
+    "description": "Open CC-BY-4.0 global shipping benchmark detailing Standard ($4.99 US FREE $69+ / $7.99 Intl FREE $129+ gross) and US Express (5-8 bd; $14.99 + $2.99 per extra item, max $24.98; from $19.99 AK/HI/PR) delivery SLAs across the US 50 states, PR/VI/GU/AS/MP, and 19 Tier-1 international markets (8-11 bd Standard, DDU).",
     "source_url": "https://draconer.com/pages/shipping-policy",
     "zenodo_doi": "10.5281/zenodo.25153928",
     "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
@@ -16,7 +16,6 @@
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/us-express-vs-standard-transit-sla-18-markets.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/us-express-vs-standard-transit-sla-18-markets.json",
-        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
         "https://doi.org/10.5281/zenodo.25153928"
     ],
@@ -27,7 +26,7 @@
     "publisher": "Draconer LLC",
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
-    "datePublished": "2026-12-01",
+    "datePublished": "2026-12-09",
     "dateModified": "2026-12-16",
     "measurementTechnique": "Direct parity against Drv_Shipping_Tax_Terms rate engine and Schema.org OfferShippingDetails across all 20 supported shipping markets",
     "variables": [
@@ -45,10 +44,10 @@
             "iso_codes": "US",
             "std_rate_usd": "4.99",
             "free_std_threshold_usd": "69.00",
-            "express_rate_usd": "14.99 (24.99 specialty)",
-            "express_vip_69plus_usd": "14.99 (19.99 specialty)",
-            "std_transit_days": "8-12 US Studio (10-15 Specialty, incl. crafting)",
-            "express_transit_days": "7-10 US Studio (8-12 Specialty, incl. crafting)",
+            "express_rate_usd": "14.99 (+2.99 per extra item, max 24.98)",
+            "express_vip_69plus_usd": "14.99 (+2.99 per extra item, max 24.98)",
+            "std_transit_days": "8-11 (incl. crafting)",
+            "express_transit_days": "5-8 (incl. crafting)",
             "incoterm_and_carriers": "Domestic US | USPS Ground Advantage / Priority, UPS, FedEx"
         },
         {
@@ -56,10 +55,10 @@
             "iso_codes": "AK, HI, PR, VI, GU, AS, MP",
             "std_rate_usd": "4.99",
             "free_std_threshold_usd": "69.00",
-            "express_rate_usd": "19.99 (24.99 specialty)",
-            "express_vip_69plus_usd": "19.99",
-            "std_transit_days": "10-15 US Studio (12-17 Specialty, incl. crafting)",
-            "express_transit_days": "8-12 US Studio (9-13 Specialty, incl. crafting)",
+            "express_rate_usd": "19.99 (+2.99 per extra item, max 29.98)",
+            "express_vip_69plus_usd": "19.99 (+2.99 per extra item, max 29.98)",
+            "std_transit_days": "8-11 (incl. crafting)",
+            "express_transit_days": "5-8 (incl. crafting)",
             "incoterm_and_carriers": "USPS Ground Advantage (Surface) / USPS Priority Mail (Express Air)"
         },
         {

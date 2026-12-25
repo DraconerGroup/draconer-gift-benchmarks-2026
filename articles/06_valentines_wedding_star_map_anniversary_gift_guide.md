@@ -10,7 +10,7 @@
 
 Flowers fade in five days and off-the-shelf jewelry carries no story of the night two people met, got engaged, or walked down the aisle. Personalized couple gifts anchored to a real date, geographic coordinates, or traditional anniversary material turn an everyday shelf or nightstand into a permanent milestone marker. Yet many shoppers avoid custom anniversary keepsakes because traditional custom-frame studios charge `$80-$140` and take two weeks just to email a static proof.
 
-> **Milestone Gifting Stat Capsule:** Draconer lets couples generate an exact date-and-city night sky preview for `$0` with zero signup at https://draconer.com/pages/free-star-map-generator and carry it straight onto a 14mm freestanding cast acrylic plaque (`$31.45`), custom ceramic mug (`$25.45`), or keepsake ornament (`$18.99`) crafted in `2-3` business days with Free US Shipping at `$69.00+`.
+> **Milestone Gifting Stat Capsule:** Draconer lets couples generate an exact date-and-city night sky preview for `$0` with zero signup at https://draconer.com/pages/free-star-map-generator and carry it straight onto a 14mm freestanding cast acrylic plaque (`$31.45`), custom ceramic mug (`$25.45`), or keepsake ornament (`$18.99`) crafted in `2-4` business days with Free US Shipping at `$69.00+`.
 
 ## Traditional vs Modern Anniversary Materials Mapped to Personalized Keepsakes
 

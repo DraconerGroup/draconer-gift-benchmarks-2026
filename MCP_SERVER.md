@@ -6,7 +6,7 @@ Exposes **18 read-only tools**, **12 prompts**, **8 URI resource templates** (in
 
 ## Live Connection Details
 
-- **Server Version:** `1.5.3` (`18` read-only tools)
+- **Server Version:** `1.4.2` (`18` read-only tools)
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
 - **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
@@ -87,9 +87,9 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 
 ## Directory Publishing Quick Notes
 
-- **Official MCP Registry (`com.draconer/ucp-mcp` `v1.5.3`):** Supports both `mcp-publisher login dns --domain draconer.com` and LIVE `HTTP 200` `https://draconer.com/.well-known/mcp-registry-auth` (registry listing: `https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/latest`).
+- **Official MCP Registry (`com.draconer/ucp-mcp` `v1.4.2`):** Supports both `mcp-publisher login dns --domain draconer.com` and LIVE `HTTP 200` `https://draconer.com/.well-known/mcp-registry-auth` (registry listing: `https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/latest`).
 - **Smithery.ai:** Register directly as an external remote server via `smithery mcp publish https://draconer.com/api/ucp/mcp -n draconer/ucp-mcp`. Do **not** copy a container-less `smithery.yaml` into the `DraconerGroup/draconer-gift-benchmarks-2026` dataset repo root.
-- **Glama.ai (Live & Verified):** Published and **Ownership Verified** at [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) with First-party Publisher Trust Center & Restrictions published (`v1.5.3`, `18` read-only tools). Preserve `glama.json` in the GitHub repository root with `"maintainers": ["tungdolarpayment-maker"]`.
+- **Glama.ai (Live & Verified):** Published and **Ownership Verified** at [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) with First-party Publisher Trust Center & Restrictions published (`v1.4.2`, `18` read-only tools). Preserve `glama.json` in the GitHub repository root with `"maintainers": ["tungdolarpayment-maker"]`.
 
 ## Publisher, Verification & Compliance
 

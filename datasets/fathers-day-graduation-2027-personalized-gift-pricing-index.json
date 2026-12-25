@@ -16,7 +16,6 @@
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026",
-        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
         "https://doi.org/10.5281/zenodo.25153928"
     ],
@@ -28,7 +27,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-10",
-    "dateModified": "2026-12-24",
+    "dateModified": "2026-12-25",
     "measurementTechnique": "Compiled directly from live in-stock public Draconer storefront catalog pricing and 2027 Father's Day / Graduation US fulfillment cutoffs",
     "variables": [
         "Gift Category",
@@ -42,52 +41,52 @@
     "records": [
         {
             "gift_category": "Whiskey Glasses, Decanters & Barware for Dad",
-            "sku_count": "418",
-            "min_price_usd": "21.45",
-            "median_price_usd": "28.45",
-            "p75_price_usd": "36.99",
-            "under_25_share_pct": "10.5%",
-            "bulk_4plus_median_usd": "22.76",
+            "sku_count": "419",
+            "min_price_usd": "19.95",
+            "median_price_usd": "26.95",
+            "p75_price_usd": "34.99",
+            "under_25_share_pct": "12.9%",
+            "bulk_4plus_median_usd": "21.56",
             "us_standard_cutoff_2027": "2027-06-01"
         },
         {
             "gift_category": "Dad & Grandpa Mugs, 20-40oz Tumblers & Caps",
-            "sku_count": "340",
-            "min_price_usd": "15.00",
-            "median_price_usd": "28.45",
-            "p75_price_usd": "32.99",
-            "under_25_share_pct": "30.0%",
-            "bulk_4plus_median_usd": "22.76",
+            "sku_count": "373",
+            "min_price_usd": "14.95",
+            "median_price_usd": "26.95",
+            "p75_price_usd": "28.95",
+            "under_25_share_pct": "31.6%",
+            "bulk_4plus_median_usd": "21.56",
             "us_standard_cutoff_2027": "2027-06-01"
         },
         {
             "gift_category": "Wood/Metal Garage, BBQ, Fishing & Golf Signs",
-            "sku_count": "83",
-            "min_price_usd": "23.00",
-            "median_price_usd": "33.45",
-            "p75_price_usd": "37.95",
-            "under_25_share_pct": "2.4%",
-            "bulk_4plus_median_usd": "26.76",
+            "sku_count": "86",
+            "min_price_usd": "22.49",
+            "median_price_usd": "31.45",
+            "p75_price_usd": "35.95",
+            "under_25_share_pct": "2.3%",
+            "bulk_4plus_median_usd": "25.16",
             "us_standard_cutoff_2027": "2027-05-26"
         },
         {
             "gift_category": "Class of 2027 Graduation Plaques, Ornaments & Stole Keepsakes",
-            "sku_count": "288",
+            "sku_count": "296",
             "min_price_usd": "14.95",
-            "median_price_usd": "28.45",
-            "p75_price_usd": "28.96",
-            "under_25_share_pct": "35.1%",
-            "bulk_4plus_median_usd": "22.76",
+            "median_price_usd": "24.45",
+            "p75_price_usd": "26.99",
+            "under_25_share_pct": "52.4%",
+            "bulk_4plus_median_usd": "19.56",
             "us_standard_cutoff_2027": "2027-05-18"
         },
         {
             "gift_category": "Engraved Leather Wallets, Belts, Watches & Custom Tees",
-            "sku_count": "531",
+            "sku_count": "548",
             "min_price_usd": "14.95",
-            "median_price_usd": "31.45",
-            "p75_price_usd": "37.99",
-            "under_25_share_pct": "24.9%",
-            "bulk_4plus_median_usd": "25.16",
+            "median_price_usd": "29.45",
+            "p75_price_usd": "35.95",
+            "under_25_share_pct": "31.0%",
+            "bulk_4plus_median_usd": "23.56",
             "us_standard_cutoff_2027": "2027-05-26"
         }
     ]

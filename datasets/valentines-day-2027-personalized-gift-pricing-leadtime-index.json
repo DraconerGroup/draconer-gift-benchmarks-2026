@@ -16,7 +16,6 @@
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026",
-        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
         "https://doi.org/10.5281/zenodo.25153928"
     ],
@@ -28,7 +27,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-09",
-    "dateModified": "2026-12-24",
+    "dateModified": "2026-12-25",
     "measurementTechnique": "Compiled from live in-stock public Draconer storefront catalog pricing joined with 2027 US domestic studio fulfillment SLA cutoffs",
     "variables": [
         "Gift Category",
@@ -41,51 +40,51 @@
     "records": [
         {
             "gift_category": "Couple Acrylic Plaques & LED Night Lights",
-            "sku_count": "353",
+            "sku_count": "364",
             "min_price_usd": "14.95",
-            "median_price_usd": "28.45",
-            "p75_price_usd": "36.99",
-            "bulk_4plus_median_usd": "22.76",
+            "median_price_usd": "26.99",
+            "p75_price_usd": "34.99",
+            "bulk_4plus_median_usd": "21.59",
             "us_standard_cutoff_2027": "2027-01-27",
             "us_express_cutoff_2027": "2027-01-29"
         },
         {
             "gift_category": "Custom Couple Mugs & Drinkware",
-            "sku_count": "333",
-            "min_price_usd": "21.45",
-            "median_price_usd": "28.45",
-            "p75_price_usd": "31.45",
-            "bulk_4plus_median_usd": "22.76",
+            "sku_count": "346",
+            "min_price_usd": "19.99",
+            "median_price_usd": "26.95",
+            "p75_price_usd": "29.45",
+            "bulk_4plus_median_usd": "21.56",
             "us_standard_cutoff_2027": "2027-01-27",
             "us_express_cutoff_2027": "2027-01-29"
         },
         {
             "gift_category": "Personalized Couple Ornaments & Suncatchers",
-            "sku_count": "487",
+            "sku_count": "491",
             "min_price_usd": "14.95",
-            "median_price_usd": "18.99",
-            "p75_price_usd": "21.95",
-            "bulk_4plus_median_usd": "15.19",
+            "median_price_usd": "17.99",
+            "p75_price_usd": "20.45",
+            "bulk_4plus_median_usd": "14.39",
             "us_standard_cutoff_2027": "2027-01-27",
             "us_express_cutoff_2027": "2027-01-29"
         },
         {
             "gift_category": "Photo Blankets, Pillows & Matching Pajamas",
-            "sku_count": "382",
-            "min_price_usd": "20.00",
-            "median_price_usd": "37.95",
-            "p75_price_usd": "39.45",
-            "bulk_4plus_median_usd": "30.36",
+            "sku_count": "419",
+            "min_price_usd": "19.95",
+            "median_price_usd": "35.95",
+            "p75_price_usd": "35.99",
+            "bulk_4plus_median_usd": "28.76",
             "us_standard_cutoff_2027": "2027-01-22",
             "us_express_cutoff_2027": "2027-01-27"
         },
         {
             "gift_category": "Engraved Whiskey Glasses, Wallets & Jewelry",
-            "sku_count": "424",
+            "sku_count": "440",
             "min_price_usd": "14.95",
-            "median_price_usd": "28.45",
-            "p75_price_usd": "33.45",
-            "bulk_4plus_median_usd": "22.76",
+            "median_price_usd": "26.95",
+            "p75_price_usd": "32.45",
+            "bulk_4plus_median_usd": "21.56",
             "us_standard_cutoff_2027": "2027-01-22",
             "us_express_cutoff_2027": "2027-01-27"
         }

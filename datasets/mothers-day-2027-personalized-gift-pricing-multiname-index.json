@@ -16,7 +16,6 @@
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026",
-        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
         "https://doi.org/10.5281/zenodo.25153928"
     ],
@@ -28,7 +27,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-10",
-    "dateModified": "2026-12-24",
+    "dateModified": "2026-12-25",
     "measurementTechnique": "Compiled from live in-stock public Draconer storefront catalog joined with customizer slot-capacity index and 2027 fulfillment cutoffs",
     "variables": [
         "Gift Format",
@@ -42,51 +41,51 @@
     "records": [
         {
             "gift_format": "Birth-Flower & Grandma Garden Plaques / Suncatchers",
-            "sku_count": "496",
+            "sku_count": "498",
             "min_price_usd": "14.95",
-            "median_price_usd": "32.45",
-            "bulk_4plus_median_usd": "25.96",
+            "median_price_usd": "29.99",
+            "bulk_4plus_median_usd": "23.99",
             "multi_name_4plus_share_pct": "13.9%",
             "extra_name_fee_usd": "0.00",
             "us_standard_cutoff_2027": "2027-04-21"
         },
         {
             "gift_format": "Mom & Grandma Custom Coffee Mugs & 40oz Tumblers",
-            "sku_count": "386",
-            "min_price_usd": "21.45",
-            "median_price_usd": "28.45",
-            "bulk_4plus_median_usd": "22.76",
-            "multi_name_4plus_share_pct": "7.8%",
+            "sku_count": "388",
+            "min_price_usd": "20.45",
+            "median_price_usd": "26.95",
+            "bulk_4plus_median_usd": "21.56",
+            "multi_name_4plus_share_pct": "7.7%",
             "extra_name_fee_usd": "0.00",
             "us_standard_cutoff_2027": "2027-04-21"
         },
         {
             "gift_format": "Family Crossword & Multi-Name Blankets / Pillows",
-            "sku_count": "276",
+            "sku_count": "280",
             "min_price_usd": "17.95",
-            "median_price_usd": "37.99",
-            "bulk_4plus_median_usd": "30.39",
-            "multi_name_4plus_share_pct": "19.9%",
+            "median_price_usd": "35.95",
+            "bulk_4plus_median_usd": "28.76",
+            "multi_name_4plus_share_pct": "20.4%",
             "extra_name_fee_usd": "0.00",
             "us_standard_cutoff_2027": "2027-04-16"
         },
         {
             "gift_format": "Personalized Leather Handbags, Totes & Jewelry Dishes",
-            "sku_count": "469",
-            "min_price_usd": "15.00",
-            "median_price_usd": "28.45",
-            "bulk_4plus_median_usd": "22.76",
-            "multi_name_4plus_share_pct": "4.1%",
+            "sku_count": "474",
+            "min_price_usd": "14.95",
+            "median_price_usd": "26.95",
+            "bulk_4plus_median_usd": "21.56",
+            "multi_name_4plus_share_pct": "4.0%",
             "extra_name_fee_usd": "0.00",
             "us_standard_cutoff_2027": "2027-04-16"
         },
         {
             "gift_format": "Custom Mom & Grandma Apparel (Sweatshirts & Tees)",
-            "sku_count": "325",
-            "min_price_usd": "20.95",
-            "median_price_usd": "31.00",
-            "bulk_4plus_median_usd": "24.80",
-            "multi_name_4plus_share_pct": "13.2%",
+            "sku_count": "337",
+            "min_price_usd": "19.95",
+            "median_price_usd": "29.45",
+            "bulk_4plus_median_usd": "23.56",
+            "multi_name_4plus_share_pct": "12.8%",
             "extra_name_fee_usd": "0.00",
             "us_standard_cutoff_2027": "2027-04-21"
         }

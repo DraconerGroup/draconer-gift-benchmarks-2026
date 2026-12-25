@@ -17,7 +17,7 @@ abstract: >-
   personalized gifts (27,000+ total studio catalog) across 962 active gift hubs and 233 static pages (170+ buying guides).
   Covers all 25 bundled CSV/JSON/JSONL tabular datasets (including 5 empirical
   catalog and seasonal 2027 indexes synced from the live catalog, plus live JSONL endpoints, OpenAPI 3.1 MCP spec
-  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.5.3 tools including compare_products) spanning custom ornament substrates ($18.99 base / $15.19 at 4+),
+  at https://draconer.com/.well-known/openapi-mcp.json, and 18 read-only MCP v1.4.2 tools including compare_products) spanning custom ornament substrates ($18.99 base / $15.19 at 4+),
   UV/sublimation/DTG printing specs, 300 DPI photo upload matrices, 17-brand personalized
   gift store landed-cost comparisons, 6-category pricing ($18.99 ornaments, $25.45 mugs, $31.45 plaques,
   $31.45 tumblers, $34.15 leather bags), Mix & Match bulk multi-name pricing tiers, blanket GSM specs,
@@ -80,8 +80,8 @@ identifiers:
     value: "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026"
     description: "GitLab public dataset and documentation mirror"
   - type: url
-    value: "https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.5.3"
-    description: "Official MCP Registry v1.5.3 listing for com.draconer/ucp-mcp"
+    value: "https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/1.4.2"
+    description: "Official MCP Registry v1.4.2 listing for com.draconer/ucp-mcp"
   - type: url
     value: "https://opentools.com/aur/draconer.com"
     description: "OpenTools Agentic Shopping Readiness (AUR) 94/100 (Shoppable)"

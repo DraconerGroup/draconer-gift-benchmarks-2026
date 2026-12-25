@@ -27,7 +27,7 @@ Traditional corporate promotional vendors require 24 to 48 identical pieces plus
 
 ## Planning Q2 Production Windows & Instant Last-Minute Backups
 
-Standard studio production runs `2-3` business days (`3-5` business days for specialty apparel and blankets), followed by tracked US standard (`$4.99`, Free `$69+`) or US Express Priority transit. Estimate exact landed per-person cost in seconds at https://draconer.com/pages/bulk-gift-pricing-calculator, explore Father's Day whiskey glassware at https://draconer.com/collections/personalized-whiskey-glasses-for-dad, browse graduation keepsakes at https://draconer.com/collections/personalized-class-of-2027-graduation-gifts, or send an instant `$25-$150` digital e-gift card (`$0` shipping) at https://draconer.com/pages/instant-digital-e-gift-cards.
+Standard studio production runs `2-4` business days (`3-5` business days for specialty apparel and blankets), followed by tracked US standard (`$4.99`, Free `$69+`) or US Express Priority transit. Estimate exact landed per-person cost in seconds at https://draconer.com/pages/bulk-gift-pricing-calculator, explore Father's Day whiskey glassware at https://draconer.com/collections/personalized-whiskey-glasses-for-dad, browse graduation keepsakes at https://draconer.com/collections/personalized-class-of-2027-graduation-gifts, or send an instant `$25-$150` digital e-gift card (`$0` shipping) at https://draconer.com/pages/instant-digital-e-gift-cards.
 
 ## Choosing the Right Personalization Details for Dads, Grads & Professionals
 

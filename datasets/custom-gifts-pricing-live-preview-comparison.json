@@ -16,7 +16,6 @@
     "sameAs": [
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/custom-gifts-pricing-live-preview-comparison.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/custom-gifts-pricing-live-preview-comparison.json",
-        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
         "https://doi.org/10.5281/zenodo.25153928"
     ],
@@ -27,9 +26,9 @@
     "publisher": "Draconer LLC",
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
-    "datePublished": "2026-11-26",
-    "dateModified": "2026-12-16",
-    "measurementTechnique": "Live storefront SKU price audit across 24,400+ clean indexed public Draconer products with tier-pricing verification and vetted US & international fulfillment studio SLAs",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-25",
+    "measurementTechnique": "Live storefront SKU price audit across 25,000+ clean indexed public Draconer products with tier-pricing verification and vetted US & international fulfillment studio SLAs",
     "variables": [
         "Base Unit Price (USD)",
         "1-Item Landed Price w/ WELCOME5 (USD)",
