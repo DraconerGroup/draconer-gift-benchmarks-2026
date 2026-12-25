@@ -45,7 +45,7 @@
             "std_rate_usd": "4.99",
             "free_std_threshold_usd": "69.00",
             "express_rate_usd": "14.99 (+2.99 per extra item, max 24.98)",
-            "express_vip_69plus_usd": "14.99 (+2.99 per extra item, max 24.98)",
+            "express_vip_69plus_usd": "12.99 (+2.99 per extra item, max 24.98)",
             "std_transit_days": "8-11 (incl. crafting)",
             "express_transit_days": "5-8 (incl. crafting)",
             "incoterm_and_carriers": "Domestic US | USPS Ground Advantage / Priority, UPS, FedEx"

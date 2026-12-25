@@ -1,5 +1,5 @@
 market_region,iso_codes,std_rate_usd,free_std_threshold_usd,express_rate_usd,express_vip_69plus_usd,std_transit_days,express_transit_days,incoterm_and_carriers
-"United States (Contiguous 48 States + DC)",US,4.99,69.00,"14.99 (+2.99 per extra item, max 24.98)","14.99 (+2.99 per extra item, max 24.98)","8-11 (incl. crafting)","5-8 (incl. crafting)","Domestic US | USPS Ground Advantage / Priority, UPS, FedEx"
+"United States (Contiguous 48 States + DC)",US,4.99,69.00,"14.99 (+2.99 per extra item, max 24.98)","12.99 (+2.99 per extra item, max 24.98)","8-11 (incl. crafting)","5-8 (incl. crafting)","Domestic US | USPS Ground Advantage / Priority, UPS, FedEx"
 "Alaska, Hawaii & US Territories (AK, HI, PR, VI, GU, AS, MP)","AK, HI, PR, VI, GU, AS, MP",4.99,69.00,"19.99 (+2.99 per extra item, max 29.98)","19.99 (+2.99 per extra item, max 29.98)","8-11 (incl. crafting)","5-8 (incl. crafting)","USPS Ground Advantage (Surface) / USPS Priority Mail (Express Air)"
 Canada,CA,7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Canada Post Expedited, UniUni, DHL"
 "United Kingdom",GB,7.99,129.00,"Paused (peak customs)",Paused,"12-20 (incl. crafting)","Standard Tracked only","DDU | Royal Mail Tracked 48/24, Evri, DPD UK"

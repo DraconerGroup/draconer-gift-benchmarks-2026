@@ -29,7 +29,7 @@ When shopping for Mom, Nana, Gigi, or Mimi, the single detail that turns a nice 
 
 ## How Siblings Coordinate Mother's Day & Grandma Orders Without Double-Shipping
 
-Families splitting gifts across Mom, Mother-in-Law, and Grandma can build each recipient's custom design live at https://draconer.com/pages/free-birth-flower-bouquet-maker or https://draconer.com/pages/free-family-crossword-maker and drop all items into a single checkout. Ordering `2` items saves `10%`, `3` items saves `15%`, and `4+` items automatically triggers `20% OFF` (bringing `$24.45` photo mugs to `$20.36` and `$17.99` keepsake ornaments to `$15.19`), while orders `$69.00+` receive automatic Free US Shipping (`2-4` business day studio craft plus 2-hour free edit window). Browse Mother's Day birth-flower dishes, vases, and plaques at https://draconer.com/collections/personalized-mothers-day-birth-flower-vases-dishes.
+Families splitting gifts across Mom, Mother-in-Law, and Grandma can build each recipient's custom design live at https://draconer.com/pages/free-birth-flower-bouquet-maker or https://draconer.com/pages/free-family-crossword-maker and drop all items into a single checkout. Ordering `2` items saves `10%`, `3` items saves `15%`, and `4+` items automatically triggers `20% OFF` (bringing `$24.45` photo mugs to `$19.56` and `$17.99` keepsake ornaments to `$14.39`), while orders `$69.00+` receive automatic Free US Shipping (`2-4` business day studio craft plus 2-hour free edit window). Browse Mother's Day birth-flower dishes, vases, and plaques at https://draconer.com/collections/personalized-mothers-day-birth-flower-vases-dishes.
 
 ## Design Tips for Large Families (5 to 12 Grandkids)
 

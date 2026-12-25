@@ -20,7 +20,7 @@ Flowers fade in five days and off-the-shelf jewelry carries no story of the nigh
 | **2nd & 7th Anniversary** | Cotton / Wool | China / Desk Sets | Custom Couple Photo Sherpa Fleece Blanket | `$37.99` |
 | **4th & 15th Anniversary** | Fruit / Crystal | Appliances / Watches | Stained-Glass Style Window Suncatcher | `$27.45` |
 | **5th & 6th Anniversary** | Wood / Iron | Silverware / Wood | 2-Layered Wooden Family Plaque or Metal Sign | `$32.95` |
-| **8th, 9th & 20th Anniversary** | Bronze / Pottery / China | Linen / Leather / Platinum | 11oz Glazed Ceramic Couple Mug (`$20.36` at 4+) | `$24.45` |
+| **8th, 9th & 20th Anniversary** | Bronze / Pottery / China | Linen / Leather / Platinum | 11oz Glazed Ceramic Couple Mug (`$19.56` at 4+) | `$24.45` |
 | **25th & 50th Milestone** | Silver / Gold | Silver / Gold | Milestone Family Crossword & Star Map Plaque | `$29.45` |
 
 ## 3-Step Wedding & Valentine's Night Sky Star Map Workflow ($0 Preview)

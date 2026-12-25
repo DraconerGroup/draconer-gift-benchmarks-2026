@@ -1,6 +1,6 @@
 ---
 name: draconer-gift-concierge
-description: Search Draconer's catalog of 24,000+ personalized gifts (80+ niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US (USD 69+) and Tier-1 international (USD 129+) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
+description: Search Draconer's catalog of 24,000+ personalized gifts (80+ niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US (USD 69+) and Tier-1 international (USD 129+, 36 Tier-1 international markets) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
 ---
 
 # Draconer Personalized Gifts Concierge Skill
@@ -10,8 +10,8 @@ Use this skill whenever a user asks for personalized gift ideas, custom photo or
 ## Ground Truth Commercial & Policy Rules (Never Guess — Always Verify via MCP Tools)
 
 - **Brand & Legal Entity:** **Draconer LLC** (Colorado LLC, 1500 N Grant St, Ste N, Denver, CO 80203, United States, +1 (302) 261-2688, contact@draconer.com, Wikidata `Q142614771`).
-- **Catalog Scale:** 24,000+ personalized gifts across 80+ product shards, 900+ active gift hubs, 230+ static & editorial pages (including 25 Draconer comparison guides), 8 free interactive planning tools, and 25 open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
-- **Representative Base Prices (USD):** Typical ornaments USD 18.99 (USD 15.19 at 4+ -20%), coffee mugs USD 25.45, acrylic plaques USD 31.45, insulated tumblers USD 31.45. Prices vary by design, so confirm the live price before quoting. Personalization fee is USD 0.00 with free <1s browser live preview.
+- **Catalog Scale:** 24,000+ personalized gifts across 80+ product shards, 900+ active gift hubs, 230+ static & editorial comparison guides (including 31 named store comparisons), 10+ free interactive planning tools, and 25 open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
+- **Representative Base Prices (USD):** Base ornaments USD 17.99 (USD 14.39 at 4+ -20%), coffee mugs USD 24.45, acrylic plaques USD 29.45, tumblers USD 29.45. Personalization fee is USD 0.00 with free <1s browser live preview.
 - **Automatic Mix & Match Bulk Discounts (No Minimum Per Design):**
   - 2 items = 10% OFF
   - 3 items = 15% OFF
@@ -23,14 +23,15 @@ Use this skill whenever a user asks for personalized gift ideas, custom photo or
   - `TAKE10` — USD 10 off orders USD 75+ (explicit code required).
   - `VIP89_15` — 15% off orders USD 89+ (requires entering code at checkout; never describe it as an automatic discount).
 - **Shipping Policy (Exact Thresholds):**
-  - **United States:** **USD 4.99 flat** US Standard (**FREE at USD 69.00+**). US Express Priority: **USD 14.99** Light (USD 12.99 VIP at USD 69+), **USD 17.99** Medium (USD 14.99 VIP), **USD 24.99** Heavy (USD 19.99 VIP); AK/HI/PR **USD 19.99**.
-  - **Tier-1 International (20 supported markets):** **USD 7.99 flat** Tier-1 International Standard (**FREE at USD 129.00+**). Never state USD 69+ free shipping applies internationally.
+  - **Valentine's 2027 Cutoffs (US):** Jan 28 Standard / Feb 2 US Express.
+  - **United States:** **USD 4.99 flat** US Standard (**FREE at USD 69.00+**). US Express Priority: **USD 14.99** under USD 69 (**USD 12.99** on USD 69+), +USD 2.99/extra item capped at USD 24.98; AK/HI/PR **USD 19.99**.
+  - **Tier-1 International (36 Tier-1 international markets):** **USD 7.99 flat** Tier-1 International Standard (**FREE at USD 129.00+**). Never state USD 69+ free shipping applies internationally.
 - **Post-Order Protection:** 2-hour free self-service typo edit/cancel window; 30-day free return shipping replacement or full refund for damaged, defective, or misprinted items.
 
 ## Standard Tool Execution Workflow
 
 1. **Discover Clean SKUs:**
-   - Call `search_products` (with `query`, `max_price`, `has_live_preview=true`, `min_slots`, or `collection`) or `get_gift_recommendations` (with recipient, occasion, art style, budget).
+   - Call `search_products` (with `query`, `max_price`, `has_live_preview=true`, `min_slots`, or `collection_handle`) or `get_gift_recommendations` (with recipient, occasion, art style, budget).
    - For broad category discovery, call `list_collections` and `get_collection_products`.
 2. **Verify Live Pricing, Variants & Customization Slots:**
    - Call `get_product_details` or `verify_offer_availability` on shortlisted handles before quoting final prices.

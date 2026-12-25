@@ -10,17 +10,17 @@
 
 A thoughtful custom design printed on the wrong physical material often ends up stored in a drawer instead of displayed year-round. Heavy ceramic ornaments can droop on thin faux-pine branches, fragile glass shatters in homes with energetic puppies or toddlers, and opaque plaques miss the luminous effect of a sunlit kitchen window. Evaluating substrate physics before picking a layout ensures the gift matches both the room lighting and the recipient's lifestyle.
 
-> **Substrate Selection Stat Capsule:** Matching material to display location doubles long-term gift satisfaction. At Draconer (`draconer.com`), UV cast acrylic ornaments and glazed ceramic ornaments both typically cost `$17.99` (`$15.19` each at `4+` Mix & Match `20% OFF`), while 14mm freestanding cast acrylic plaques typically cost `$29.45` and double-wall insulated tumblers typically cost `$29.45`.
+> **Substrate Selection Stat Capsule:** Matching material to display location doubles long-term gift satisfaction. At Draconer (`draconer.com`), UV cast acrylic ornaments and glazed ceramic ornaments both typically cost `$17.99` (`$14.39` each at `4+` Mix & Match `20% OFF`), while 14mm freestanding cast acrylic plaques typically cost `$29.45` and double-wall insulated tumblers typically cost `$29.45`.
 
 ## Material-by-Material Technical Comparison
 
 | Substrate | Typical Price (USD) | Weight & Drop Durability | Best Display Surface | Ideal Recipient Profile |
 | :--- | :--- | :--- | :--- | :--- |
-| **UV-Printed Cast Acrylic Ornament** | `$17.99` (`$15.19` at 4+) | Featherweight, shatter-resistant | Tree branch, car rearview mirror | Families with kids, pets & multi-gift lists |
-| **Glazed Ceramic Ornament** | `$17.99` (`$15.19` at 4+) | Solid heirloom gloss weight | Traditional tree, ornament stand | Grandparents, weddings & first-home keepsakes |
+| **UV-Printed Cast Acrylic Ornament** | `$17.99` (`$14.39` at 4+) | Featherweight, shatter-resistant | Tree branch, car rearview mirror | Families with kids, pets & multi-gift lists |
+| **Glazed Ceramic Ornament** | `$17.99` (`$14.39` at 4+) | Solid heirloom gloss weight | Traditional tree, ornament stand | Grandparents, weddings & first-home keepsakes |
 | **14mm Cast Acrylic Plaque** | `$29.45` | Freestanding solid optical block | Desk, bookshelf, nightstand | Anniversaries, star maps & milestone dates |
 | **Stained-Glass Style Suncatcher** | `$27.45` | Light-catching translucent panel | Sunny east/south window | Pet memorials, birth flowers & gardeners |
-| **11oz Ceramic Photo Mug** | `$24.45` (`$20.36` at 4+) | Gloss ceramic, daily-use print | Kitchen & office desk | Dog moms, teachers, coworkers & parents |
+| **11oz Ceramic Photo Mug** | `$24.45` (`$19.56` at 4+) | Gloss ceramic, daily-use print | Kitchen & office desk | Dog moms, teachers, coworkers & parents |
 | **Insulated Stainless Tumbler** | `$29.45` | Double-wall vacuum, rugged finish | Commute, hospital shift, outdoors | Nurses, coaches, travelers & anglers |
 
 ## How UV Printing, Sublimation & Translucent Layers Age Over Time
@@ -39,7 +39,7 @@ Longevity depends on how ink bonds to the substrate. On glazed ceramic mugs (`$2
 Because Draconer's Mix & Match tier applies automatically across eligible categories (no coupon code juggling), shoppers buying for siblings, teachers, or bridesmaids can mix different names and substrates in one order:
 - **2+ items:** Automatic `10% OFF`
 - **3+ items:** Automatic `15% OFF`
-- **4+ items:** Automatic `20% OFF` (drops `$17.99` ornaments to `$15.19` each and `$24.45` mugs to `$20.36` each)
+- **4+ items:** Automatic `20% OFF` (drops `$17.99` ornaments to `$14.39` each and `$24.45` mugs to `$19.56` each)
 - **Orders `$69.00+`:** Automatic **Free Tracked US Shipping** (otherwise `$4.99` flat rate US standard shipping)
 
 Compare every keepsake material and finish in detail at https://draconer.com/pages/custom-ornament-materials-comparison-guide and https://draconer.com/pages/custom-drinkware-tumblers-vs-ceramic-mugs-comparison-guide.

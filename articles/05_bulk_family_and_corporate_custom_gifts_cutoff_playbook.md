@@ -17,13 +17,13 @@ Organizing personalized gifts for 8 grandkids, appreciation mugs for 6 classroom
 | Order Quantity Tier | Automatic Discount | Custom Ornaments (`$17.99` Typical) | 11oz Photo Mugs (`$24.45` Typical) | US Shipping Cost |
 | :--- | :--- | :--- | :--- | :--- |
 | **1 Item** | Typical price | `$17.99` / item | `$24.45` / item | `$4.99` flat US |
-| **2 Items (Mix & Match)** | **10% OFF** | `$17.09` / item | `$22.91` / item | `$4.99` flat US |
-| **3 Items (Mix & Match)** | **15% OFF** | `$16.14` / item | `$21.63` / item | `$4.99` flat US (`Free` if `$69+`) |
-| **4+ Items (Mix & Match)** | **20% OFF** | **`$15.19` / item** | **`$20.36` / item** | **Free US Ship at `$69.00+`** |
+| **2 Items (Mix & Match)** | **10% OFF** | `$16.19` / item | `$22.01` / item | `$4.99` flat US |
+| **3 Items (Mix & Match)** | **15% OFF** | `$15.29` / item | `$20.78` / item | `$4.99` flat US (`Free` if `$69+`) |
+| **4+ Items (Mix & Match)** | **20% OFF** | **`$14.39` / item** | **`$19.56` / item** | **Free US Ship at `$69.00+`** |
 
 ## Real-World HR, PTA & Family Budget Scenarios Compared
 
-Consider a PTA coordinator purchasing 12 personalized teacher appreciation 11oz ceramic mugs with each teacher's unique name and classroom subject. On typical commercial promo sites, 24-unit minimums block small-team orders entirely and individual name changes are unavailable. On typical marketplaces charging `$24.95` plus `$5.00` per name and `$5.99` shipping, 12 mugs exceed `$365`. At Draconer, 12 unique mugs at `$24.45` automatically unlock the `4+` `20% OFF` tier (`$20.36` per mug = `$244.32`) plus `$0.00` Free US Shipping, saving over `$120` while letting the coordinator verify every teacher's spelling live onscreen before checkout.
+Consider a PTA coordinator purchasing 12 personalized teacher appreciation 11oz ceramic mugs with each teacher's unique name and classroom subject. On typical commercial promo sites, 24-unit minimums block small-team orders entirely and individual name changes are unavailable. On typical marketplaces charging `$24.95` plus `$5.00` per name and `$5.99` shipping, 12 mugs exceed `$365`. At Draconer, 12 unique mugs at `$24.45` automatically unlock the `4+` `20% OFF` tier (`$19.56` per mug = `$244.32`) plus `$0.00` Free US Shipping, saving over `$120` while letting the coordinator verify every teacher's spelling live onscreen before checkout.
 
 ## 4 Free Browser Planning Tools for Family & Team Organizers
 
@@ -41,7 +41,7 @@ Consider a PTA coordinator purchasing 12 personalized teacher appreciation 11oz 
 ## Multi-Name CSV & Corporate Procurement FAQ
 
 - **Can our HR team or school PTA submit 15 to 100 unique employee or teacher names at once?** Yes. Use the Bulk Gift Pricing Calculator (https://draconer.com/pages/bulk-gift-pricing-calculator) to generate an instant landed-cost quote brief and email `contact@draconer.com` with your CSV roster for multi-name onboarding or Net-Invoice / Purchase Order coordination.
-- **Do all 4+ Mix & Match items have to be the exact same SKU to unlock 20% OFF?** No. You can combine custom ornaments (`$17.99`, `$15.19` at 4+), 11oz ceramic photo mugs (`$24.45`, `$20.36` at 4+), 14mm cast acrylic plaques (`$29.45`), and stainless tumblers (`$29.45`) inside one cart with different names on every item.
+- **Do all 4+ Mix & Match items have to be the exact same SKU to unlock 20% OFF?** No. You can combine custom ornaments (`$17.99`, `$14.39` at 4+), 11oz ceramic photo mugs (`$24.45`, `$19.56` at 4+), 14mm cast acrylic plaques (`$29.45`), and stainless tumblers (`$29.45`) inside one cart with different names on every item.
 - **What if someone on our team catches a typo right after checkout?** Draconer provides a 2-hour free self-service edit window after checkout and backs every shipment with a 30-day free replacement guarantee for transit damage or print defects.
 
 ## Verified Entity & Machine-Readable Data Sources

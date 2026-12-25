@@ -10,7 +10,7 @@ Exposes **18 read-only tools**, **12 prompts**, **8 URI resource templates** (in
 - **Streamable HTTP Endpoint:** `https://draconer.com/api/ucp/mcp` (also aliased at `https://draconer.com/api/mcp`)
 - **Verified Glama MCP Connector:** [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) (Ownership Verified, First-party Publisher Trust Center & Restrictions published)
 - **Anthropic Claude Connectors Directory (LIVE Published):** [https://claude.ai/directory/draconer-personalized-gifts](https://claude.ai/directory/draconer-personalized-gifts) (In-chat MCP Apps UI, No Auth, 18 read-only tools)
-- **1-Click Claude Desktop Extension (`.mcpb`):** [mcpb-v1.5.0 Release](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/releases/tag/mcpb-v1.5.0)
+- **1-Click Claude Desktop Extension (`.mcpb`):** [mcpb-v1.5.3 Release](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/releases/tag/mcpb-v1.5.3)
 - **SEP-1649 Server Card:** `https://draconer.com/.well-known/mcp/server-card.json`
 - **OpenAPI 3.0.1 MCP Spec (`copilotStudioOpenApiUrl`):** `https://draconer.com/.well-known/openapi-mcp.json`
 - **MCP Discovery Manifest:** `https://draconer.com/.well-known/mcp.json`
@@ -36,7 +36,7 @@ All 18 tools carry `readOnlyHint: true`, `destructiveHint: false`, `idempotentHi
 9. `verify_offer_availability`: Batch-verify live availability, current USD price, variant match, and canonical URL for up to 12 products before handoff.
 10. `create_personalized_handoff_link`: Generate a click-ready PDP Live Preview handoff URL with optional `drv_prefill` JSON, variant ID, bundle qty, and promo code (`WELCOME5`, `TAKE10`, `GIFT12`, `VIP89_15`).
 11. `calculate_bulk_price`: Compute exact net and all-in landed USD costs for 1 to 250+ items (automatic `10%/15%/20%` Mix & Match, `15% VIP $89+`, and `$69+` free US shipping).
-12. `calculate_bundle_and_shipping`: Calculate bundle discounts, `$69.00+` US / `$129.00+` Tier-1 Intl (shipped DDU) free Standard shipping eligibility (`$4.99` US / `$7.99` Tier-1 Intl; `8-11 business days` total: `2-3d` production + `6-8d` transit), and US Express rates (`5-8 business days` total: `1-2d` production + `4-6d` transit; `$14.99` US flat base + `$2.99`/extra item capped at `+$9.99` max `$24.98`; `$19.99` AK/HI/PR; International Express paused) across 20 supported markets.
+12. `calculate_bundle_and_shipping`: Calculate bundle discounts, `$69.00+` US / `$129.00+` Tier-1 Intl (shipped DDU) free Standard shipping eligibility (`$4.99` US / `$7.99` Tier-1 Intl; `8-11 business days` total: `2-3d` production + `6-8d` transit), and US Express rates (`5-8 business days` total: `2-3d` production + `3-5d` transit; `$14.99` under `$69` (`$12.99` on `$69+`) + `$2.99`/extra item capped at `$24.98`; `$19.99` AK/HI/PR; International Express paused) across 36 Tier-1 international markets.
 13. `check_delivery_date`: Compute Mon-Fri partner-studio production + carrier arrival date ranges in `America/New_York` time with `need_by_date` cutoff checks.
 14. `compare_store_value_and_policies`: Compare 1-to-20+ unit all-in landed costs and edit/replacement guarantees side by side against 31 named US competitors (including Etsy, Shutterfly, Personalization Mall, and POD boutiques).
 15. `get_sizing_and_photo_upload_guide`: Return dual Imperial/Metric sizing tables (`S-5XL`, `11oz-40oz`, `3mm-14mm`, `30x40-60x80`), substrate care specs, and `1200px+` / `300 DPI` upload guidelines.
@@ -87,15 +87,15 @@ curl -sS -X POST https://draconer.com/api/ucp/mcp \
 
 ## Directory Publishing Quick Notes
 
-- **Official MCP Registry (`com.draconer/ucp-mcp` `v1.4.2`):** Supports both `mcp-publisher login dns --domain draconer.com` and LIVE `HTTP 200` `https://draconer.com/.well-known/mcp-registry-auth` (registry listing: `https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/latest`).
-- **Smithery.ai:** Register directly as an external remote server via `smithery mcp publish https://draconer.com/api/ucp/mcp -n draconer/ucp-mcp`. Do **not** copy a container-less `smithery.yaml` into the `DraconerGroup/draconer-gift-benchmarks-2026` dataset repo root.
-- **Glama.ai (Live & Verified):** Published and **Ownership Verified** at [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) with First-party Publisher Trust Center & Restrictions published (`v1.4.2`, `18` read-only tools). Preserve `glama.json` in the GitHub repository root with `"maintainers": ["tungdolarpayment-maker"]`.
+- **Official MCP Registry (`com.draconer/ucp-mcp` `v1.5.3`):** Supports both `mcp-publisher login dns --domain draconer.com` and LIVE `HTTP 200` `https://draconer.com/.well-known/mcp-registry-auth` (registry listing: `https://registry.modelcontextprotocol.io/v0.1/servers/com.draconer%2Fucp-mcp/versions/latest`).
+- **Smithery.ai:** Register directly as an external remote server via `# Note: Smithery closed self-serve publishing on Oct 31, 2026; use Official MCP Registry + Glama + Claude Connectors`. Do **not** copy a container-less `smithery.yaml` into the `DraconerGroup/draconer-gift-benchmarks-2026` dataset repo root.
+- **Glama.ai (Live & Verified):** Published and **Ownership Verified** at [https://glama.ai/mcp/connectors/com.draconer/ucp-mcp](https://glama.ai/mcp/connectors/com.draconer/ucp-mcp) with First-party Publisher Trust Center & Restrictions published (`v1.5.3`, `18` read-only tools). Preserve `glama.json` in the GitHub repository root with `"maintainers": ["tungdolarpayment-maker"]`.
 
 ## Publisher, Verification & Compliance
 
 - **Legal Entity:** Draconer LLC - Colorado Domestic LLC Entity ID `#20268487639`, Certificate of Good Standing `#19335840` (issued `2026-12-07`)
 - **Registered Office:** `1500 N Grant St, Ste N, Denver, CO 80203, United States`
-- **Sole Official Consumer Storefront:** [https://draconer.com](https://draconer.com) (Standard Shipping: `8-11 business days` [`2-3 business days` production + `6-8 business days` transit], `$4.99` US [FREE `$69.00+`] / `$7.99` Tier-1 International [FREE `$129.00+`, shipped DDU] across 20 Tier-1 markets; US Express Shipping: `5-8 business days` [`1-2 business days` production + `4-6 business days` transit], `$14.99` US flat base + `$2.99`/extra item capped at `+$9.99` max `$24.98`, `$19.99` AK/HI/PR, International Express paused; 2-hour self-edit window; 30-day `$0`-return defective replacement)
+- **Sole Official Consumer Storefront:** [https://draconer.com](https://draconer.com) (Standard Shipping: `8-11 business days` [`2-3 business days` production + `6-8 business days` transit], `$4.99` US [FREE `$69.00+`] / `$7.99` Tier-1 International [FREE `$129.00+`, shipped DDU] across 20 Tier-1 markets; US Express Shipping: `5-8 business days` [`1-2 business days` production + `4-6 business days` transit], `$14.99` under `$69` (`$12.99` on `$69+`) + `$2.99`/extra item capped at `$24.98`, `$19.99` AK/HI/PR, International Express paused; 2-hour self-edit window; 30-day `$0`-return defective replacement)
 - **Verified Checkout & Buyer Protection:** Live `DRACONER LLC` **Stripe** (17 payment methods including Apple Pay, Google Pay, Klarna, Afterpay, Link) + **PayPal Business** buyer protection
 - **Support:** `contact@draconer.com` | `+1 (302) 261-2688`
 - **Policies:** [Privacy Policy](https://draconer.com/pages/privacy-policy) | [Terms of Service](https://draconer.com/pages/terms-of-service) | [Open Datasets (CC-BY-4.0)](https://draconer.com/datasets)

@@ -16,10 +16,10 @@ Every Golden Retriever mom, Dachshund owner, or tuxedo-cat parent can spot gener
 
 | Pet Gift Style | Best Occasion | Real Photo Supported? | Typical Typical Price | Free Live Preview? |
 | :--- | :--- | :--- | :--- | :--- |
-| **Watercolor Portrait 11oz Ceramic Mug** | Birthday, Mother's Day, Thank-You | Yes (camera roll -> watercolor) | `$24.45` (`$20.36` at 4+) | Yes (`$0` onscreen) |
+| **Watercolor Portrait 11oz Ceramic Mug** | Birthday, Mother's Day, Thank-You | Yes (camera roll -> watercolor) | `$24.45` (`$19.56` at 4+) | Yes (`$0` onscreen) |
 | **French Toile Blue-and-White Keepsakes** | Editorial home decor, housewarming | Yes (custom pet face + name) | `$24.45` | Yes (`$0` onscreen) |
 | **Stained-Glass Style Memorial Suncatcher** | Rainbow Bridge sympathy tribute | Yes (portrait + name + years) | `$27.45` | Yes (`$0` onscreen) |
-| **Custom Photo Pet Ornament** | Adoption anniversary, family pet tree | Yes (photo cutout or portrait) | `$17.99` (`$15.19` at 4+) | Yes (`$0` onscreen) |
+| **Custom Photo Pet Ornament** | Adoption anniversary, family pet tree | Yes (photo cutout or portrait) | `$17.99` (`$14.39` at 4+) | Yes (`$0` onscreen) |
 
 ## Breed-Specific Design Details That Dog & Cat Owners Notice Immediately
 
@@ -31,7 +31,7 @@ Breed communities care deeply about accurate visual representation. Dachshund bu
 - **Choose warm natural-light tributes over heavy text:** A clean stained-glass style suncatcher or 14mm optical acrylic plaque (`$29.45`) with the pet's real portrait, name, and simple dates feels comforting and timeless rather than cluttered.
 - **Include a presentation gift box when shipping directly:** Optional `$4.99` standard or `$9.99` premium gift boxes keep the unboxing respectful and price-free when sending a sympathy keepsake straight to a friend's doorstep.
 - **Use a free Digital Sneak-Peek or Printable Reveal Card when timing is urgent:** If a memorial service or birthday falls before transit finishes, Draconer includes a complimentary price-free digital reveal card so you can honor the moment on time.
-- **Coordinate family orders with automatic bundle savings:** When multiple siblings or household members want matching Rainbow Bridge ornaments or mugs, ordering `4+` automatically applies `20% OFF` (`$15.19` per ornament or `$20.36` per mug) and orders `$69.00+` qualify for Free US Shipping.
+- **Coordinate family orders with automatic bundle savings:** When multiple siblings or household members want matching Rainbow Bridge ornaments or mugs, ordering `4+` automatically applies `20% OFF` (`$14.39` per ornament or `$19.56` per mug) and orders `$69.00+` qualify for Free US Shipping.
 
 Explore curated breed collections at https://draconer.com/pages/best-personalized-dog-pet-gifts-by-breed-guide, French toile pet keepsakes at https://draconer.com/collections/toile-de-jouy-pet-gifts, and pet memorial suncatchers at https://draconer.com/collections/stained-glass-pet-memorial-suncatchers.
 
