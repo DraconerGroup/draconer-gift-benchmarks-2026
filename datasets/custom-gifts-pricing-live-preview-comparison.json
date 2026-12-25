@@ -41,40 +41,40 @@
     "records": [
         {
             "gift_category": "Personalized Ornaments (Acrylic / Wood / Ceramic)",
-            "base_price_usd": "18.99",
+            "base_price_usd": "17.99",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "23.03",
-            "bulk_4plus_unit_price_usd": "15.19",
+            "single_item_landed_us_usd": "22.08",
+            "bulk_4plus_unit_price_usd": "14.39",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4"
         },
         {
             "gift_category": "Ceramic & Accent Coffee Mugs (11 oz / 15 oz)",
-            "base_price_usd": "25.45",
+            "base_price_usd": "24.45",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "29.17",
-            "bulk_4plus_unit_price_usd": "20.36",
+            "single_item_landed_us_usd": "28.22",
+            "bulk_4plus_unit_price_usd": "19.56",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4"
         },
         {
             "gift_category": "Custom Optical Acrylic Plaques & LED Lights",
-            "base_price_usd": "31.45",
+            "base_price_usd": "29.45",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "34.87",
-            "bulk_4plus_unit_price_usd": "25.16",
+            "single_item_landed_us_usd": "32.97",
+            "bulk_4plus_unit_price_usd": "23.56",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4 (3-5 LED)"
         },
         {
             "gift_category": "Custom Insulated 304 Stainless Tumblers (20-40 oz)",
-            "base_price_usd": "31.45",
+            "base_price_usd": "29.45",
             "personalization_fee_usd": "0.00",
-            "single_item_landed_us_usd": "34.87",
-            "bulk_4plus_unit_price_usd": "25.16",
+            "single_item_landed_us_usd": "32.97",
+            "bulk_4plus_unit_price_usd": "23.56",
             "free_shipping_threshold_usd": "69.00",
             "live_preview_latency_sec": "<1",
             "turnaround_business_days": "2-4 (3-5 40oz)"

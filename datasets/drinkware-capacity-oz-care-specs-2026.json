@@ -47,8 +47,8 @@
             "microwave_safe": "Yes",
             "dishwasher_safe": "Yes (top-rack)",
             "print_method": "400F wrap dye-sublimation (300 DPI)",
-            "base_price_usd": "18.95-25.45",
-            "bulk_4plus_unit_usd": "15.16-20.36"
+            "base_price_usd": "18.95-24.45",
+            "bulk_4plus_unit_usd": "15.16-19.56"
         },
         {
             "drinkware_format": "Two-Tone Color Accent Mug",
@@ -102,8 +102,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree rotary UV / sublimation",
-            "base_price_usd": "31.45-37.95",
-            "bulk_4plus_unit_usd": "25.16-30.36"
+            "base_price_usd": "29.45-37.95",
+            "bulk_4plus_unit_usd": "23.56-30.36"
         },
         {
             "drinkware_format": "40 oz Handle Quencher Tumbler",
@@ -113,8 +113,8 @@
             "microwave_safe": "No",
             "dishwasher_safe": "Hand-wash recommended",
             "print_method": "360-degree rotary UV / laser-style print",
-            "base_price_usd": "31.45-42.95",
-            "bulk_4plus_unit_usd": "25.16-34.36"
+            "base_price_usd": "29.45-42.95",
+            "bulk_4plus_unit_usd": "23.56-34.36"
         },
         {
             "drinkware_format": "Heavy-Base Whiskey Rocks Glass",

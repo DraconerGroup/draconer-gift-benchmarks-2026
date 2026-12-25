@@ -44,9 +44,9 @@
             "different_names_allowed": "Yes (1 unique name/photo)",
             "setup_fee_per_name_usd": "0.00",
             "auto_discount_pct": "0%",
-            "example_ornament_unit_usd": "18.99",
-            "example_mug_unit_usd": "25.45",
-            "example_tumbler_unit_usd": "31.45",
+            "example_ornament_unit_usd": "17.99",
+            "example_mug_unit_usd": "24.45",
+            "example_tumbler_unit_usd": "29.45",
             "us_shipping_rule": "$4.99 flat US ($0 FREE if gross >= $69)"
         },
         {
@@ -54,9 +54,9 @@
             "different_names_allowed": "Yes (2 different names/SKUs)",
             "setup_fee_per_name_usd": "0.00",
             "auto_discount_pct": "10%",
-            "example_ornament_unit_usd": "17.09",
-            "example_mug_unit_usd": "22.91",
-            "example_tumbler_unit_usd": "28.31",
+            "example_ornament_unit_usd": "16.19",
+            "example_mug_unit_usd": "22.01",
+            "example_tumbler_unit_usd": "26.51",
             "us_shipping_rule": "$4.99 flat US ($0 FREE if gross >= $69)"
         },
         {
@@ -64,9 +64,9 @@
             "different_names_allowed": "Yes (3 different names/SKUs)",
             "setup_fee_per_name_usd": "0.00",
             "auto_discount_pct": "15%",
-            "example_ornament_unit_usd": "16.14",
-            "example_mug_unit_usd": "21.63",
-            "example_tumbler_unit_usd": "26.73",
+            "example_ornament_unit_usd": "15.29",
+            "example_mug_unit_usd": "20.78",
+            "example_tumbler_unit_usd": "25.03",
             "us_shipping_rule": "$4.99 flat US ($0 FREE if gross >= $69)"
         },
         {
@@ -74,9 +74,9 @@
             "different_names_allowed": "Yes (every unit unique)",
             "setup_fee_per_name_usd": "0.00",
             "auto_discount_pct": "20%",
-            "example_ornament_unit_usd": "15.19",
-            "example_mug_unit_usd": "20.36",
-            "example_tumbler_unit_usd": "25.16",
+            "example_ornament_unit_usd": "14.39",
+            "example_mug_unit_usd": "19.56",
+            "example_tumbler_unit_usd": "23.56",
             "us_shipping_rule": "$0.00 FREE US Tracked Shipping at $69+ gross"
         },
         {
@@ -84,9 +84,9 @@
             "different_names_allowed": "Yes (CSV roster supported)",
             "setup_fee_per_name_usd": "0.00",
             "auto_discount_pct": "20%",
-            "example_ornament_unit_usd": "15.19",
-            "example_mug_unit_usd": "20.36",
-            "example_tumbler_unit_usd": "25.16",
+            "example_ornament_unit_usd": "14.39",
+            "example_mug_unit_usd": "19.56",
+            "example_tumbler_unit_usd": "23.56",
             "us_shipping_rule": "$0.00 FREE US Tracked Shipping + itemized PDF invoice"
         }
     ]
