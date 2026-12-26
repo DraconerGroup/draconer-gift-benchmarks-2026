@@ -14,10 +14,11 @@
         }
     ],
     "sameAs": [
-        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
-        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026",
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/valentines-day-2027-personalized-gift-pricing-leadtime-index.json",
+        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/valentines-day-2027-personalized-gift-pricing-leadtime-index.json",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928"
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     ],
     "csv_url": "https://draconer.com/datasets/valentines-day-2027-personalized-gift-pricing-leadtime-index.csv",
     "json_url": "https://draconer.com/datasets/valentines-day-2027-personalized-gift-pricing-leadtime-index.json",
@@ -50,7 +51,7 @@
         },
         {
             "gift_category": "Custom Couple Mugs & Drinkware",
-            "sku_count": "346",
+            "sku_count": "347",
             "min_price_usd": "19.99",
             "median_price_usd": "26.95",
             "p75_price_usd": "29.45",
@@ -70,7 +71,7 @@
         },
         {
             "gift_category": "Photo Blankets, Pillows & Matching Pajamas",
-            "sku_count": "419",
+            "sku_count": "420",
             "min_price_usd": "19.95",
             "median_price_usd": "35.95",
             "p75_price_usd": "35.99",
@@ -80,7 +81,7 @@
         },
         {
             "gift_category": "Engraved Whiskey Glasses, Wallets & Jewelry",
-            "sku_count": "440",
+            "sku_count": "441",
             "min_price_usd": "14.95",
             "median_price_usd": "26.95",
             "p75_price_usd": "32.45",

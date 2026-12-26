@@ -17,7 +17,8 @@
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-gift-stores-comparison-guide.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/personalized-gift-stores-comparison-guide.json",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928"
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     ],
     "csv_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-stores-comparison-guide.json",

@@ -1,7 +1,7 @@
 {
     "dataset": "Draconer Live US Personalized Gift Pricing Index (2026-2027)",
     "slug": "us-personalized-gift-pricing-index-2026",
-    "description": "Live CC-BY-4.0 empirical pricing distribution compiled across 25,569 live in-stock public personalized gifts on draconer.com (min, P25, median, P75, max, under-$25 share, 4+ Mix & Match -20% median, under-$20 share, and 4+ bulk <=$15 share).",
+    "description": "Live CC-BY-4.0 empirical pricing distribution compiled across 25,592 live in-stock public personalized gifts on draconer.com (min, P25, median, P75, max, under-$25 share, 4+ Mix & Match -20% median, under-$20 share, and 4+ bulk <=$15 share).",
     "source_url": "https://draconer.com/pages/custom-gifts-pricing-live-preview-comparison",
     "zenodo_doi": "10.5281/zenodo.25153928",
     "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
@@ -17,7 +17,8 @@
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/us-personalized-gift-pricing-index-2026.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/us-personalized-gift-pricing-index-2026.json",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928"
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     ],
     "csv_url": "https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.csv",
     "json_url": "https://draconer.com/datasets/us-personalized-gift-pricing-index-2026.json",
@@ -28,7 +29,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-07",
     "dateModified": "2026-12-25",
-    "measurementTechnique": "Compiled directly from live in-stock public Draconer storefront catalog pricing across 25,569 active SKUs",
+    "measurementTechnique": "Compiled directly from live in-stock public Draconer storefront catalog pricing across 25,592 active SKUs",
     "variables": [
         "Category SKU Count",
         "Min / P25 / Median / P75 / Max Price (USD)",
@@ -67,7 +68,7 @@
         },
         {
             "product_category": "Ceramic, Accent & Magic Coffee Mugs",
-            "sku_count": "1455",
+            "sku_count": "1459",
             "min_price_usd": "14.95",
             "p25_price_usd": "22.45",
             "median_price_usd": "24.45",
@@ -119,7 +120,7 @@
         },
         {
             "product_category": "Wood & Metal Wall/Door Signs & Doormats",
-            "sku_count": "962",
+            "sku_count": "963",
             "min_price_usd": "14.95",
             "p25_price_usd": "26.95",
             "median_price_usd": "30.95",
@@ -132,7 +133,7 @@
         },
         {
             "product_category": "Custom Apparel (Tees, Hoodies & Sweaters)",
-            "sku_count": "2151",
+            "sku_count": "2154",
             "min_price_usd": "16.95",
             "p25_price_usd": "24.45",
             "median_price_usd": "29.45",
@@ -145,20 +146,20 @@
         },
         {
             "product_category": "Leather Handbags, Totes & Accessories",
-            "sku_count": "1797",
+            "sku_count": "1803",
             "min_price_usd": "14.95",
             "p25_price_usd": "22.49",
             "median_price_usd": "26.95",
-            "p75_price_usd": "31.45",
+            "p75_price_usd": "30.45",
             "max_price_usd": "82.45",
-            "under_25_share_pct": "36.2%",
+            "under_25_share_pct": "36.1%",
             "bulk_4plus_median_usd": "21.56",
-            "under_20_share_pct": "18.9%",
-            "bulk_4plus_under_15_share_pct": "13.1%"
+            "under_20_share_pct": "18.8%",
+            "bulk_4plus_under_15_share_pct": "13.0%"
         },
         {
             "product_category": "Whiskey Glasses, Decanters & Barware",
-            "sku_count": "534",
+            "sku_count": "535",
             "min_price_usd": "16.95",
             "p25_price_usd": "26.95",
             "median_price_usd": "26.95",

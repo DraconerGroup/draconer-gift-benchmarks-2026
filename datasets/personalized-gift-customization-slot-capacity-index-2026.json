@@ -1,7 +1,7 @@
 {
     "dataset": "Draconer Live Personalization Slot Capacity Index (2026-2027)",
     "slug": "personalized-gift-customization-slot-capacity-index-2026",
-    "description": "Live CC-BY-4.0 distribution of personalization slot capacities (1, 2-3, 4-6, 7-12, 13+ custom names/pets/photos) across 25,569 public Draconer SKUs with $0.00 extra-slot fees.",
+    "description": "Live CC-BY-4.0 distribution of personalization slot capacities (1, 2-3, 4-6, 7-12, 13+ custom names/pets/photos) across 25,592 public Draconer SKUs with $0.00 extra-slot fees.",
     "source_url": "https://draconer.com/pages/personalized-star-map-crossword-birth-flower-customizer-guide",
     "zenodo_doi": "10.5281/zenodo.25153928",
     "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25153928",
@@ -17,7 +17,8 @@
         "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
         "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928"
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     ],
     "csv_url": "https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.csv",
     "json_url": "https://draconer.com/datasets/personalized-gift-customization-slot-capacity-index-2026.json",
@@ -41,7 +42,7 @@
         {
             "slot_tier": "1",
             "tier_description": "1 Slot (Solo Name / Photo)",
-            "sku_count": "18169",
+            "sku_count": "18185",
             "catalog_share_pct": "71.1%",
             "median_price_usd": "26.95",
             "extra_slot_fee_usd": "0.00",
@@ -50,7 +51,7 @@
         {
             "slot_tier": "2-3",
             "tier_description": "2-3 Slots (Couple / Small Trio)",
-            "sku_count": "3442",
+            "sku_count": "3448",
             "catalog_share_pct": "13.5%",
             "median_price_usd": "26.95",
             "extra_slot_fee_usd": "0.00",
@@ -59,7 +60,7 @@
         {
             "slot_tier": "4-6",
             "tier_description": "4-6 Slots (Family / Multi-Pet)",
-            "sku_count": "3294",
+            "sku_count": "3295",
             "catalog_share_pct": "12.9%",
             "median_price_usd": "24.45",
             "extra_slot_fee_usd": "0.00",

@@ -14,10 +14,11 @@
         }
     ],
     "sameAs": [
-        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
-        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026",
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/fathers-day-graduation-2027-personalized-gift-pricing-index.json",
+        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/fathers-day-graduation-2027-personalized-gift-pricing-index.json",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928"
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     ],
     "csv_url": "https://draconer.com/datasets/fathers-day-graduation-2027-personalized-gift-pricing-index.csv",
     "json_url": "https://draconer.com/datasets/fathers-day-graduation-2027-personalized-gift-pricing-index.json",
@@ -51,11 +52,11 @@
         },
         {
             "gift_category": "Dad & Grandpa Mugs, 20-40oz Tumblers & Caps",
-            "sku_count": "373",
+            "sku_count": "374",
             "min_price_usd": "14.95",
             "median_price_usd": "26.95",
             "p75_price_usd": "28.95",
-            "under_25_share_pct": "31.6%",
+            "under_25_share_pct": "31.8%",
             "bulk_4plus_median_usd": "21.56",
             "us_standard_cutoff_2027": "2027-06-01"
         },

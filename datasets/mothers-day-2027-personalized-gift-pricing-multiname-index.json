@@ -14,10 +14,11 @@
         }
     ],
     "sameAs": [
-        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026",
-        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026",
+        "https://github.com/DraconerGroup/draconer-gift-benchmarks-2026/blob/main/datasets/mothers-day-2027-personalized-gift-pricing-multiname-index.json",
+        "https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026/-/blob/main/datasets/mothers-day-2027-personalized-gift-pricing-multiname-index.json",
         "https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc",
-        "https://doi.org/10.5281/zenodo.25153928"
+        "https://doi.org/10.5281/zenodo.25153928",
+        "https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026"
     ],
     "csv_url": "https://draconer.com/datasets/mothers-day-2027-personalized-gift-pricing-multiname-index.csv",
     "json_url": "https://draconer.com/datasets/mothers-day-2027-personalized-gift-pricing-multiname-index.json",
@@ -51,7 +52,7 @@
         },
         {
             "gift_format": "Mom & Grandma Custom Coffee Mugs & 40oz Tumblers",
-            "sku_count": "388",
+            "sku_count": "389",
             "min_price_usd": "20.45",
             "median_price_usd": "26.95",
             "bulk_4plus_median_usd": "21.56",
@@ -71,7 +72,7 @@
         },
         {
             "gift_format": "Personalized Leather Handbags, Totes & Jewelry Dishes",
-            "sku_count": "474",
+            "sku_count": "478",
             "min_price_usd": "14.95",
             "median_price_usd": "26.95",
             "bulk_4plus_median_usd": "21.56",
