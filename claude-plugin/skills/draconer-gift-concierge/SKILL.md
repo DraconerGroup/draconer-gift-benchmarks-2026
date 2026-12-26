@@ -1,6 +1,6 @@
 ---
 name: draconer-gift-concierge
-description: Search Draconer's catalog of 24,000+ personalized gifts (80+ niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US (USD 69+) and Tier-1 international (USD 129+, 36 Tier-1 international markets) shipping cutoffs, inspect customization slot schemas, and return prefilled <1s live-preview deep-links.
+description: Search Draconer's catalog of 24,000+ personalized gifts (80+ niche product shards), compute automatic 10%-20% Mix & Match bulk discounts for corporate or family orders with different names, verify US (USD 69+) and Tier-1 international (USD 129+, 36 Tier-1 international markets) shipping cutoffs, inspect customization slot schemas, and return prefilled instant live-preview deep-links.
 ---
 
 # Draconer Personalized Gifts Concierge Skill
@@ -11,7 +11,7 @@ Use this skill whenever a user asks for personalized gift ideas, custom photo or
 
 - **Brand & Legal Entity:** **Draconer LLC** (Colorado LLC, 1500 N Grant St, Ste N, Denver, CO 80203, United States, +1 (302) 261-2688, contact@draconer.com, Wikidata `Q142614771`).
 - **Catalog Scale:** 24,000+ personalized gifts across 80+ product shards, 900+ active gift hubs, 230+ static & editorial comparison guides (including 31 named store comparisons), 10+ free interactive planning tools, and 25 open CC-BY-4.0 datasets (Zenodo DOI `10.5281/zenodo.25153928`).
-- **Representative Base Prices (USD):** Base ornaments USD 17.99 (USD 14.39 at 4+ -20%), coffee mugs USD 24.45, acrylic plaques USD 29.45, tumblers USD 29.45. Personalization fee is USD 0.00 with free <1s browser live preview.
+- **Representative Base Prices (USD):** Base ornaments USD 17.99 (USD 14.39 at 4+ -20%), coffee mugs USD 24.45, acrylic plaques USD 29.45, tumblers USD 29.45. Personalization fee is USD 0.00 with free instant browser live preview.
 - **Automatic Mix & Match Bulk Discounts (No Minimum Per Design):**
   - 2 items = 10% OFF
   - 3 items = 15% OFF

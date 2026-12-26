@@ -42,7 +42,7 @@
     "records": [
         {
             "store_type": "Draconer (Direct Custom Studio)",
-            "live_preview_latency": "<1s interactive browser preview (text, 250+ breeds, AI photo art)",
+            "live_preview_latency": "Instant interactive browser preview (text, 250+ breeds, AI photo art)",
             "personalization_fee_usd": "0.00",
             "multi_name_bundle_discount": "Automatic 10% (2), 15% (3), 20% (4+) across mixed names",
             "us_shipping_4_items_usd": "0.00 FREE at $69+ gross ($4.99 flat under $69)",

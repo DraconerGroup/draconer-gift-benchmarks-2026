@@ -1,7 +1,7 @@
 {
   "name": "draconer-gift-concierge",
   "version": "1.5.3",
-  "description": "Official Draconer Personalized Gifts plugin for Claude: 18 read-only MCP tools, Mix & Match bulk discount calculator, US & international shipping SLA verifier, and free <1s live-preview handoff skill.",
+  "description": "Official Draconer Personalized Gifts plugin for Claude: 18 read-only MCP tools, Mix & Match bulk discount calculator, US & international shipping SLA verifier, and free instant live-preview handoff skill.",
   "author": {
     "name": "Draconer LLC",
     "email": "contact@draconer.com",
