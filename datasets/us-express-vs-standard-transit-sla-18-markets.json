@@ -29,7 +29,7 @@
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-09",
     "dateModified": "2026-11-15",
-    "measurementTechnique": "Direct parity against Drv_Shipping_Tax_Terms rate engine and Schema.org OfferShippingDetails across all 37 supported shipping markets (US + 36 Tier-1 international)",
+    "measurementTechnique": "Direct parity against Drv_Shipping_Tax_Terms rate engine and Schema.org OfferShippingDetails across all 20 supported shipping markets",
     "variables": [
         "Destination Market & ISO Codes",
         "Standard Rate & Free Threshold (USD)",

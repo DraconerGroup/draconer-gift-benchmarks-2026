@@ -28,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-10",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-26",
     "measurementTechnique": "Compiled from live in-stock public Draconer storefront catalog joined with customizer slot-capacity index and 2027 fulfillment cutoffs",
     "variables": [
         "Gift Format",
@@ -42,33 +42,33 @@
     "records": [
         {
             "gift_format": "Birth-Flower & Grandma Garden Plaques / Suncatchers",
-            "sku_count": "498",
+            "sku_count": "501",
             "min_price_usd": "14.95",
             "median_price_usd": "29.99",
             "bulk_4plus_median_usd": "23.99",
-            "multi_name_4plus_share_pct": "13.9%",
+            "multi_name_4plus_share_pct": "13.8%",
             "extra_name_fee_usd": "0.00",
-            "us_standard_cutoff_2027": "2027-04-21"
+            "us_standard_cutoff_2027": "2027-04-22"
         },
         {
             "gift_format": "Mom & Grandma Custom Coffee Mugs & 40oz Tumblers",
-            "sku_count": "389",
+            "sku_count": "397",
             "min_price_usd": "20.45",
             "median_price_usd": "26.95",
             "bulk_4plus_median_usd": "21.56",
-            "multi_name_4plus_share_pct": "7.7%",
+            "multi_name_4plus_share_pct": "8.3%",
             "extra_name_fee_usd": "0.00",
-            "us_standard_cutoff_2027": "2027-04-21"
+            "us_standard_cutoff_2027": "2027-04-22"
         },
         {
             "gift_format": "Family Crossword & Multi-Name Blankets / Pillows",
-            "sku_count": "280",
+            "sku_count": "282",
             "min_price_usd": "17.95",
             "median_price_usd": "35.95",
             "bulk_4plus_median_usd": "28.76",
-            "multi_name_4plus_share_pct": "20.4%",
+            "multi_name_4plus_share_pct": "20.6%",
             "extra_name_fee_usd": "0.00",
-            "us_standard_cutoff_2027": "2027-04-16"
+            "us_standard_cutoff_2027": "2027-04-22"
         },
         {
             "gift_format": "Personalized Leather Handbags, Totes & Jewelry Dishes",
@@ -78,17 +78,17 @@
             "bulk_4plus_median_usd": "21.56",
             "multi_name_4plus_share_pct": "4.0%",
             "extra_name_fee_usd": "0.00",
-            "us_standard_cutoff_2027": "2027-04-16"
+            "us_standard_cutoff_2027": "2027-04-22"
         },
         {
             "gift_format": "Custom Mom & Grandma Apparel (Sweatshirts & Tees)",
-            "sku_count": "336",
-            "min_price_usd": "19.95",
-            "median_price_usd": "29.45",
-            "bulk_4plus_median_usd": "23.56",
+            "sku_count": "344",
+            "min_price_usd": "17.95",
+            "median_price_usd": "29.20",
+            "bulk_4plus_median_usd": "23.36",
             "multi_name_4plus_share_pct": "12.8%",
             "extra_name_fee_usd": "0.00",
-            "us_standard_cutoff_2027": "2027-04-21"
+            "us_standard_cutoff_2027": "2027-04-22"
         }
     ]
 }

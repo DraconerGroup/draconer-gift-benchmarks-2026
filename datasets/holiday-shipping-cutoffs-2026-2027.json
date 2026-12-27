@@ -160,14 +160,14 @@
         {
             "holiday_event": "Graduation Season 2027",
             "event_date": "2027-06-05",
-            "std_2_3d_cutoff_us": "2027-05-18",
-            "express_1499_2_3d_cutoff_us": "2027-05-23",
-            "studio_2_4d_std_cutoff_us": "2027-05-18",
-            "studio_2_4d_express_cutoff_us": "2027-05-23",
-            "sewn_3_4d_std_cutoff_us": "2027-05-18",
-            "sewn_3_4d_express_cutoff_us": "2027-05-23",
-            "bespoke_4_6d_std_cutoff_us": "2027-05-18",
-            "bespoke_4_6d_express_cutoff_us": "2027-05-23",
+            "std_2_3d_cutoff_us": "2027-05-19",
+            "express_1499_2_3d_cutoff_us": "2027-05-24",
+            "studio_2_4d_std_cutoff_us": "2027-05-19",
+            "studio_2_4d_express_cutoff_us": "2027-05-24",
+            "sewn_3_4d_std_cutoff_us": "2027-05-19",
+            "sewn_3_4d_express_cutoff_us": "2027-05-24",
+            "bespoke_4_6d_std_cutoff_us": "2027-05-19",
+            "bespoke_4_6d_express_cutoff_us": "2027-05-24",
             "instant_fallback_url": "/pages/instant-digital-e-gift-cards"
         },
         {
