@@ -28,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-09",
-    "dateModified": "2026-12-26",
+    "dateModified": "2026-12-28",
     "measurementTechnique": "Compiled from live in-stock public Draconer storefront catalog pricing joined with 2027 US domestic studio fulfillment SLA cutoffs",
     "variables": [
         "Gift Category",
@@ -41,7 +41,7 @@
     "records": [
         {
             "gift_category": "Couple Acrylic Plaques & LED Night Lights",
-            "sku_count": "387",
+            "sku_count": "432",
             "min_price_usd": "14.95",
             "median_price_usd": "26.99",
             "p75_price_usd": "34.99",
@@ -51,7 +51,7 @@
         },
         {
             "gift_category": "Custom Couple Mugs & Drinkware",
-            "sku_count": "356",
+            "sku_count": "379",
             "min_price_usd": "17.95",
             "median_price_usd": "26.95",
             "p75_price_usd": "29.45",
@@ -61,7 +61,7 @@
         },
         {
             "gift_category": "Personalized Couple Ornaments & Suncatchers",
-            "sku_count": "489",
+            "sku_count": "550",
             "min_price_usd": "14.95",
             "median_price_usd": "17.99",
             "p75_price_usd": "20.45",
@@ -71,7 +71,7 @@
         },
         {
             "gift_category": "Photo Blankets, Pillows & Matching Pajamas",
-            "sku_count": "444",
+            "sku_count": "475",
             "min_price_usd": "19.95",
             "median_price_usd": "35.95",
             "p75_price_usd": "35.99",
@@ -81,10 +81,10 @@
         },
         {
             "gift_category": "Engraved Whiskey Glasses, Wallets & Jewelry",
-            "sku_count": "470",
+            "sku_count": "513",
             "min_price_usd": "14.95",
             "median_price_usd": "26.95",
-            "p75_price_usd": "31.45",
+            "p75_price_usd": "30.45",
             "bulk_4plus_median_usd": "21.56",
             "us_standard_cutoff_2027": "2027-01-28",
             "us_express_cutoff_2027": "2027-02-02"

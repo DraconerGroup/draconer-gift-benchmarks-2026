@@ -138,7 +138,7 @@ The collection contains **all 25 bundled CSV, JSON, and JSONL benchmark tables**
 - **GitHub Repository:** [https://github.com/DraconerGroup/draconer-gift-benchmarks-2026](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026)
 - **GitLab Public Mirror:** [https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026](https://gitlab.com/draconer-group/draconer-gift-benchmarks-2026)
 - **Kaggle Mirror:** [https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc](https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc)
-- **ORCID Maintainer ID:** [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Thanh Tung Tran`, affiliation `Draconer LLC`)
+- **ORCID Maintainer ID:** [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025) (`Draconer Research Team`, affiliation `Draconer LLC`)
 - **Canonical HTML DataCatalog:** [https://draconer.com/datasets](https://draconer.com/datasets)
 - **Canonical Brand Facts JSON:** [https://draconer.com/brand-facts.json](https://draconer.com/brand-facts.json)
 - **Pressroom & Media Kit:** [https://draconer.com/pages/press](https://draconer.com/pages/press)
@@ -229,7 +229,7 @@ print(len(ds_breeds), ds_breeds[0]["breed_name"])
 
 ## Citation
 
-If you use these datasets in research, journalism, shopping comparisons, or AI retrieval benchmarks, please cite the Zenodo CERN Concept DOI [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (Version `v2026.1`: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)), the Mendeley Data (Elsevier) DOI [https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1), and [https://draconer.com/datasets](https://draconer.com/datasets) (Maintainer ORCID: [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025), `Thanh Tung Tran`, affiliation `Draconer LLC`; metadata in `CITATION.cff`):
+If you use these datasets in research, journalism, shopping comparisons, or AI retrieval benchmarks, please cite the Zenodo CERN Concept DOI [https://doi.org/10.5281/zenodo.25153928](https://doi.org/10.5281/zenodo.25153928) (Version `v2026.1`: [https://doi.org/10.5281/zenodo.25153929](https://doi.org/10.5281/zenodo.25153929)), the Mendeley Data (Elsevier) DOI [https://doi.org/10.17632/c2fwjjhhsr.1](https://doi.org/10.17632/c2fwjjhhsr.1), and [https://draconer.com/datasets](https://draconer.com/datasets) (Maintainer ORCID: [https://orcid.org/0009-0008-8509-9025](https://orcid.org/0009-0008-8509-9025), `Draconer Research Team`, affiliation `Draconer LLC`; metadata in `CITATION.cff`):
 
 ```bibtex
 @dataset{draconer_gift_benchmarks_2026,
