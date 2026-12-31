@@ -28,7 +28,7 @@
     "legal_name": "Draconer LLC",
     "address": "1500 N Grant St, Ste N, Denver, CO 80203, United States",
     "datePublished": "2026-12-09",
-    "dateModified": "2026-12-28",
+    "dateModified": "2026-12-31",
     "measurementTechnique": "Compiled from live in-stock public Draconer storefront catalog pricing joined with 2027 US domestic studio fulfillment SLA cutoffs",
     "variables": [
         "Gift Category",
@@ -41,7 +41,7 @@
     "records": [
         {
             "gift_category": "Couple Acrylic Plaques & LED Night Lights",
-            "sku_count": "432",
+            "sku_count": "447",
             "min_price_usd": "14.95",
             "median_price_usd": "26.99",
             "p75_price_usd": "34.99",
@@ -51,7 +51,7 @@
         },
         {
             "gift_category": "Custom Couple Mugs & Drinkware",
-            "sku_count": "379",
+            "sku_count": "386",
             "min_price_usd": "17.95",
             "median_price_usd": "26.95",
             "p75_price_usd": "29.45",
@@ -61,7 +61,7 @@
         },
         {
             "gift_category": "Personalized Couple Ornaments & Suncatchers",
-            "sku_count": "550",
+            "sku_count": "569",
             "min_price_usd": "14.95",
             "median_price_usd": "17.99",
             "p75_price_usd": "20.45",
@@ -71,7 +71,7 @@
         },
         {
             "gift_category": "Photo Blankets, Pillows & Matching Pajamas",
-            "sku_count": "475",
+            "sku_count": "487",
             "min_price_usd": "19.95",
             "median_price_usd": "35.95",
             "p75_price_usd": "35.99",
@@ -81,7 +81,7 @@
         },
         {
             "gift_category": "Engraved Whiskey Glasses, Wallets & Jewelry",
-            "sku_count": "513",
+            "sku_count": "529",
             "min_price_usd": "14.95",
             "median_price_usd": "26.95",
             "p75_price_usd": "30.45",
